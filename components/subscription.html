@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Choose your subscription</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="subscription.css">
+</head>
+
+<body>
+    <section class="plans" aria-labelledby="plans-title">
+        <header class="plans__header">
+            <p class="eyebrow">Find your plan</p>
+            <h1 id="plans-title">Choose your subscription</h1>
+            <p class="plans__intro">Every plan includes unlimited access to stories you can read or listen to.</p>
+        </header>
+
+        <div class="plans__grid">
+            <!-- Monthly -->
+            <article class="plan">
+                <span class="badge badge--soft">Flexible</span>
+                <h2 class="plan__name">Monthly</h2>
+                <p class="plan__desc">For one little reader.</p>
+                <p class="plan__price"><span class="plan__amount">$4.99</span> / month</p>
+                <ul class="plan__features">
+                    <li>Unlimited reading and listening</li>
+                    <li>One child profile</li>
+                    <li>Cancel anytime</li>
+                </ul>
+                <a href="#" class="btn">Choose Monthly <span aria-hidden="true">&rarr;</span></a>
+            </article>
+
+            <!-- Family (featured) -->
+            <article class="plan plan--featured">
+                <span class="badge badge--solid">Most popular</span>
+                <h2 class="plan__name">Family</h2>
+                <p class="plan__desc">For a house full of little readers.</p>
+                <p class="plan__price"><span class="plan__amount">$7.99</span> / month</p>
+                <ul class="plan__features">
+                    <li>Unlimited reading and listening</li>
+                    <li>Up to four child profiles</li>
+                    <li>Save favorite stories</li>
+                    <li>Listen on multiple devices</li>
+                </ul>
+                <a href="#" class="btn">Choose Family <span aria-hidden="true">&rarr;</span></a>
+            </article>
+
+            <!-- Yearly -->
+            <article class="plan">
+                <span class="badge badge--soft">Annual billing</span>
+                <h2 class="plan__name">Yearly</h2>
+                <p class="plan__desc">A year of stories in one payment.</p>
+                <p class="plan__price"><span class="plan__amount">$49.99</span> / year</p>
+                <ul class="plan__features">
+                    <li>All Family plan features</li>
+                    <li>One payment per year</li>
+                </ul>
+                <a href="#" class="btn">Choose Yearly <span aria-hidden="true">&rarr;</span></a>
+            </article>
+        </div>
+
+        <aside class="guide">
+            <div class="guide__title">
+                <p class="eyebrow">Quick guide</p>
+                <h2>Which plan fits?</h2>
+            </div>
+            <p class="guide__text">Choose Monthly for one child profile, or Family and Yearly for up to four. Monthly
+                and Family are billed each month; Yearly is billed once a year.</p>
+        </aside>
+    </section>
+</body>
+
+</html>
