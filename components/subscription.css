@@ -1,0 +1,226 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #fdf7f0;
+    color: #2b2140;
+    font-family: "Nunito", system-ui, sans-serif;
+    line-height: 1.5;
+}
+
+.plans {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+}
+
+/* Header */
+.eyebrow {
+    margin: 0 0 4px;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #98392a;
+}
+
+.plans__header h1 {
+    margin: 0;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    font-weight: 700;
+    line-height: 1.15;
+}
+
+.plans__intro {
+    margin: 8px 0 28px;
+    color: #6b6478;
+    font-size: 0.95rem;
+}
+
+/* Grid */
+.plans__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+/* Card */
+.plan {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 22px 22px 24px;
+    background: #ffffff;
+    border: 1px solid #ebe3da;
+    border-radius: 14px;
+}
+
+.plan--featured {
+    background: #f9ebe0;
+    border: 2px solid #98392a;
+    margin-top: -6px;
+    padding-bottom: 28px;
+    box-shadow: 0 8px 24px rgba(152, 57, 42, 0.12);
+}
+
+.badge {
+    align-self: flex-start;
+    margin-bottom: 8px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.badge--soft {
+    background: #ece6f6;
+    color: #5b4a82;
+}
+
+.badge--solid {
+    background: #98392a;
+    color: #fff;
+}
+
+.plan__name {
+    margin: 0;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.plan__desc {
+    margin: 2px 0 10px;
+    color: #6b6478;
+    font-size: 0.85rem;
+}
+
+.plan__price {
+    margin: 0 0 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #ebe3da;
+    font-size: 0.85rem;
+    color: #6b6478;
+}
+
+.plan--featured .plan__price {
+    border-bottom-color: #e6cfc0;
+}
+
+.plan__amount {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #2b2140;
+}
+
+/* Features */
+.plan__features {
+    list-style: none;
+    margin: 0 0 24px;
+    padding: 0;
+    flex: 1;
+    font-size: 0.88rem;
+}
+
+.plan__features li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 8px;
+}
+
+.plan__features li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 0.3em;
+    width: 5px;
+    height: 9px;
+    border: solid #2b2140;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.plan--featured .plan__features li::before {
+    border-color: #98392a;
+}
+
+/* Button */
+.btn {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    background: #98392a;
+    color: #fff;
+    font-weight: 800;
+    font-size: 0.82rem;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background 0.15s ease;
+}
+
+.btn:hover {
+    background: #7e2d20;
+}
+
+.btn:focus-visible {
+    outline: 3px solid #2b2140;
+    outline-offset: 3px;
+}
+
+/* Quick guide */
+.guide {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    margin-top: 28px;
+    padding: 18px 26px;
+    background: #f4eadd;
+    border-radius: 12px;
+}
+
+.guide__title h2 {
+    margin: 0;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.25rem;
+    white-space: nowrap;
+}
+
+.guide__text {
+    margin: 0;
+    color: #6b6478;
+    font-size: 0.85rem;
+    max-width: 62ch;
+}
+
+/* Responsive */
+@media (max-width: 860px) {
+    .plans__grid {
+        grid-template-columns: 1fr;
+        max-width: 440px;
+        margin: 0 auto;
+    }
+
+    .plan--featured {
+        margin-top: 0;
+    }
+
+    .guide {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        max-width: 440px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
