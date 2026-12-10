@@ -3,12 +3,72 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Categories</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Browse by category</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="Categories.css">
 </head>
 
 <body>
+    <main>
+        <section aria-labelledby="categories-title">
+            <header>
+                <p>Find your next tale</p>
+                <h2 id="categories-title">Browse by category</h2>
+            </header>
 
+            <nav aria-label="Story categories">
+                <ul>
+                    <li>
+                        <a href="#bedtime">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" />
+                            </svg>
+                            <h3>Bedtime</h3>
+                            <p>Soft stories to end the day.</p>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#magic">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M9.9 4.5 11 8l3.5 1.1L11 10.2 9.9 13.7 8.8 10.2 5.3 9.1 8.8 8z" />
+                                <path d="M18 3v4M16 5h4" />
+                                <path d="M17.5 14v6M14.5 17h6" />
+                            </svg>
+                            <h3>Magic</h3>
+                            <p>A sprinkle of the impossible.</p>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#adventure">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="m3 19 6-11 4 7 2-3 6 7z" />
+                                <path d="M8.2 9.8 10 12l1.5-1.5" />
+                            </svg>
+                            <h3>Adventure</h3>
+                            <p>Big quests for little readers.</p>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#kindness">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 20s-7-4.4-7-10a4.2 4.2 0 0 1 7-3.1A4.2 4.2 0 0 1 19 10c0 5.6-7 10-7 10z" />
+                            </svg>
+                            <h3>Kindness</h3>
+                            <p>Gentle tales about caring.</p>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </section>
+    </main>
 </body>
 
 </html>
