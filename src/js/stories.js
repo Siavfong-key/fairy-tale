@@ -1,20 +1,8 @@
-// Fetch, search and filter story data.
-export async function loadStories(url = "data/stories.json") {
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Could not load stories (${res.status})`);
-  return res.json();
+// Story data lives in data/stories.json (loaded with fetch)
+const CAT={fairy:{e:'🧚',en:'Fairy Tales',km:'រឿងនិទាន',zh:'童话'},animals:{e:'🐾',en:'Animals',km:'សត្វ',zh:'动物'},adventure:{e:'🧭',en:'Adventure',km:'ដំណើរផ្សងព្រេង',zh:'冒险'},learning:{e:'🎓',en:'Learning',km:'ការរៀនសូត្រ',zh:'学习'},bedtime:{e:'🌙',en:'Bedtime',km:'មុនចូលដំណេក',zh:'睡前故事'}};
+let ST=[];
+async function loadStories(){
+  const r=await fetch('data/stories.json');
+  if(!r.ok)throw new Error('stories.json '+r.status);
+  ST=await r.json();
 }
-
-export function filterStories(stories, { query = "", category = "all", age = "all" } = {}) {
-  const q = query.trim().toLowerCase();
-  return stories.filter((s) => {
-    const matchesQuery = !q || `${s.title} ${s.titleZh} ${s.summary}`.toLowerCase().includes(q);
-    const matchesCategory = category === "all" || s.category === category;
-    const matchesAge = age === "all" || s.ages === age;
-    return matchesQuery && matchesCategory && matchesAge;
-  });
-}
-
-export const getStory = (stories, id) => stories.find((s) => s.id === id);
-export const getCategories = (stories) => [...new Set(stories.map((s) => s.category))];
-export const getAges = (stories) => [...new Set(stories.map((s) => s.ages))].sort();
