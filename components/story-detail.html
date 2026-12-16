@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Listen to and read The Fox and the Moon on Little Tales.">
+  <title>The Fox and the Moon | Little Tales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="story-detail.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Little Tales home">
+      <span class="brand-mark" aria-hidden="true">▣</span>
+      <span>Little Tales</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="navigation" id="navigation">
+      <a href="#home">Home</a>
+      <a class="active" href="#stories">Explore Stories</a>
+      <a href="#subscription">Subscription</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <a class="back-link" href="#stories">← &nbsp; Back to Explore Stories</a>
+
+    <section class="story-hero" aria-labelledby="story-title">
+      <img class="cover-image" src="assets/fox-and-moon.webp"
+        alt="A little fox looking at a bright moon beside a quiet forest lake">
+      <div class="story-intro">
+        <div class="story-meta">
+          <span class="tag">BEDTIME</span>
+          <span>Age 5–7</span>
+          <span>•</span>
+          <span>6 min read</span>
+        </div>
+        <h1 id="story-title">The Fox and the Moon</h1>
+        <p class="story-description">A curious fox follows a silver glow into the quiet woods.</p>
+
+        <div class="audio-card">
+          <div class="audio-top">
+            <button class="play-button" id="playButton" aria-label="Play story">▶</button>
+            <div class="audio-copy">
+              <strong id="audioLabel">Listen to the story</strong>
+              <span>Narrated in English</span>
+            </div>
+          </div>
+          <div class="audio-track" aria-hidden="true"><span id="audioProgress"></span></div>
+          <div class="audio-times"><span id="audioStatus">Ready to play</span><span>6:00</span></div>
+        </div>
+        <p class="audio-note">Audio uses your browser's built-in voice. For a recorded narration, connect an MP3 file in
+          <code>script.js</code>.</p>
+      </div>
+    </section>
+
+    <article class="story-content" id="stories">
+      <p class="eyebrow">READ THE STORY</p>
+      <h2>A silver light</h2>
+      <p>One evening, when the woods had gone quiet, a little fox named Fern saw a silver light trembling between the
+        trees. She stepped over a mossy log to get a better look. The light slipped away.</p>
+      <p>“Wait for me!” she called, following it down a path she had never taken before. At the end of the path was a
+        pond, still and dark as a bowl of ink. Right in the middle floated the moon.</p>
+
+      <h2>A moon in the water</h2>
+      <p>“You’ve fallen in,” said Fern. She pushed a long twig into the water to help the moon climb out. At once the
+        silver circle broke into a hundred little pieces.</p>
+      <p>Fern held very still. Slowly, the ripples settled. Piece by piece, the moon came back together. Then she heard
+        an owl laugh softly from the branch above.</p>
+      <p>“Look up, little fox,” said the owl. Fern tipped back her head. There, above the pines, hung a moon so bright
+        that the tips of her ears shone. The one in the pond was only its reflection.</p>
+
+      <h2>The way home</h2>
+      <p>Fern walked home beneath the silver trees. At every puddle she stopped to see if the moon was still following
+        her. It always was.</p>
+      <p>When she reached her nest, Fern curled her tail around her paws. “Goodnight, moon,” she whispered. And though
+        the moon didn’t answer, the whole wood seemed a little less dark.</p>
+
+      <div class="story-ending">✦ &nbsp; THE END &nbsp; ✦</div>
+      <a class="another-story" href="#stories" id="anotherStory">Find another story <span>→</span></a>
+    </article>
+  </main>
+
+  <footer class="site-footer" id="subscription">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">▣</span><span>Little
+        Tales</span></a>
+    <p>A little wonder for little ones.</p>
+    <nav aria-label="Footer navigation">
+      <a href="#home">Home</a>
+      <a href="#stories">Explore Stories</a>
+      <a href="#subscription">Subscription</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

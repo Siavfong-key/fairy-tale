@@ -1,6 +1,6 @@
 # Little Tales
 
-Kids & parents story website (HTML, Tailwind CSS via CDN, JavaScript, JSON, Fetch API).
+Kids & parents story website (HTML, compiled Tailwind CSS, JavaScript, JSON, Fetch API).
 
 ## Run
 Stories load with `fetch`, so open the site through a local server (not by double-clicking):
@@ -14,7 +14,7 @@ Stories load with `fetch`, so open the site through a local server (not by doubl
 - src/js/stories.js - categories + loads stories.json
 - src/js/ui.js - page templates, reader, audio, quiz
 - src/js/app.js - language strings, state, routing, start-up
-- style.css - colors (light/dark) and small components
+- tailwind.css - compiled Tailwind CSS (utilities + our colors and components). Do not edit by hand
 - assets/images, assets/audio - put pictures and recorded audio here
 
 Favorites, reading progress, text size, language and theme are saved in localStorage on the device only.
@@ -25,3 +25,12 @@ Home with story of the day + random story Â· categories, search and age filter Â
 Navbar: Home, Explore Stories, Favorites, Subscription. About, Contact and Progress are linked from the footer.
 
 Home hero image: assets/images/hero.jpg (replace with your own picture).
+
+## Tailwind CSS
+The site uses a compiled Tailwind CSS file (`tailwind.css`), not the Tailwind CDN. It is already built, so just open the site.
+To change styles, edit `src/css/input.css` (or the classes in `index.html` / `src/js/*.js`), then rebuild:
+
+    npm install
+    npm run build      # writes tailwind.css  (use `npm run watch` while editing)
+
+Tailwind settings are in `tailwind.config.js`.

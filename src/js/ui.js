@@ -1,98 +1,99 @@
 // Page templates and reader/audio controls
-const isFav = id => favs.includes(id);
-const heart = s => `<button class="chip absolute top-2 right-2" aria-label="${t('fav')}" aria-pressed="${isFav(s.id)}" onclick="fav(event,'${s.id}')">${isFav(s.id) ? '❤️' : '🤍'}</button>`;
-const card = s => `<a href="#read-${s.id}" class="card block overflow-hidden hover:shadow-lg transition"><div class="h-32 flex items-center justify-center text-6xl relative" style="background:linear-gradient(135deg,${s.c[0]},${s.c[1]})">${s.e}${heart(s)}${doneTag(s)}</div><div class="p-4"><h3 class="font-bold">${pick(s.title)}</h3><p class="mut text-sm mt-1">${CAT[s.cat][lang]} · ${t('age')} ${s.age} · ${s.min} ${t('min')}</p></div></a>`;
-const list = a => a.length ? `<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">${a.map(card).join('')}</div>` : `<p class="mut py-8 text-center">${t('none')}</p>`;
-function fav(e, id) { e.preventDefault(); e.stopPropagation(); favs = isFav(id) ? favs.filter(x => x !== id) : [...favs, id]; LS.s('lt_favs', favs); render() }
-function grid() { const k = q.trim().toLowerCase(); const a = ST.filter(s => (cat === 'all' || s.cat === cat) && (age === 'all' || (+s.age.split('–')[0] <= +age && +age <= +s.age.split('–')[1])) && (!k || Object.values(s.title).concat(CAT[s.cat][lang]).join(' ').toLowerCase().includes(k))); return `<p class="mut text-sm">${a.length} ${t('cnt')}</p>` + list(a) }
-function chips() { return `<button class="chip ${cat === 'all' ? 'on' : ''}" onclick="setCat('all')">${t('all')}</button> ` + Object.keys(CAT).map(c => `<button class="chip ${cat === c ? 'on' : ''}" onclick="setCat('${c}')">${CAT[c].e} ${CAT[c][lang]}</button>`).join(' ') }
-function setCat(c) { cat = c; $('#chips').innerHTML = chips(); $('#grid').innerHTML = grid() }
-function goCat(c) { cat = c; if (location.hash === '#stories') render(); else location.hash = 'stories' }
-const searchBox = (h) => `<input id="sq" type="search" value="${q}" placeholder="${t('search')}" aria-label="${t('search')}" class="w-full px-4 py-3" ${h}>`;
-function home() {
-    const l = last && ST.find(s => s.id === last.id);
-    return `<section class="hero card overflow-hidden"><div class="grid md:grid-cols-2 gap-6 items-center p-6 sm:p-10"><div><p class="text-xs font-bold uppercase tracking-widest" style="color:var(--pri)">${t('heroE')}</p><h1 class="display text-4xl sm:text-5xl font-bold mt-3">${t('heroH')}</h1><p class="mut mt-4 max-w-md">${t('heroP')}</p><div class="flex gap-2 mt-5 max-w-md"><input id="sq" type="search" value="${q}" placeholder="${t('search')}" aria-label="${t('search')}" class="w-full px-4 py-3" oninput="homeSearch(this.value)" onkeydown="if(event.key===\'Enter\'){q=this.value;location.hash=\'stories\'}"><button class="btn" aria-label="${t('search')}" onclick="q=$(\'#sq\').value;location.hash=\'stories\'">🔍</button></div><a href="#stories" class="btn inline-block mt-4">${t('heroB')} →</a></div><img src="assets/images/hero.jpg" alt="${t('heroA')}" class="w-full rounded-2xl object-cover" style="aspect-ratio:5/4"></div></section><div id="hres" class="mt-6">${q.trim() ? hres(q) : ''}</div>
- ${sotd()}${l ? `<a href="#read-${l.id}" class="card flex items-center gap-4 p-4 mt-6"><span class="text-4xl">${l.e}</span><span class="mr-auto"><b>${t('cont')}</b><br><span class="mut text-sm">${pick(l.title)} · ${t('pg')} ${last.page + 1}</span></span><span class="btn">▶</span></a>` : ''}
- <h2 class="text-xl font-bold mt-8 mb-3">${t('featured')}</h2>${list(ST.slice(0, 3))}
- <h2 class="text-xl font-bold mt-8 mb-3">${t('cats')}</h2><div class="grid grid-cols-2 sm:grid-cols-5 gap-3">${Object.keys(CAT).map(c => `<button class="card p-4 text-center" onclick="goCat('${c}')"><span class="text-3xl block">${CAT[c].e}</span><span class="font-semibold text-sm">${CAT[c][lang]}</span></button>`).join('')}</div>
- <h2 class="text-xl font-bold mt-8 mb-3">${t('popular')}</h2>${list(ST.filter(s => s.pop).slice(0, 6))}`
-}
-function browse() { return `<h1 class="text-2xl font-bold mb-4">${t('stories')}</h1>${searchBox('oninput="q=this.value;$(\'#grid\').innerHTML=grid()"')}<div id="chips" class="flex flex-wrap gap-2 mt-4">${chips()}</div><div id="achips" class="flex flex-wrap gap-2 my-3">${achips()}</div><div id="grid">${grid()}</div>` }
-function favView() { const a = ST.filter(s => isFav(s.id)); return `<h1 class="text-2xl font-bold mb-4">❤️ ${t('favs')}</h1>${a.length ? list(a) : `<p class="mut py-8 text-center">${t('nofav')}</p>`}` }
-function about() { return `<div class="card p-6 max-w-2xl"><h1 class="text-2xl font-bold">🛡️ ${t('abT')}</h1><p class="mt-3 leading-7">${t('abB')}</p><p class="mt-4"><span class="chip">${t('foot')}</span></p></div>` }
-function contact() { return `<div class="card p-6 max-w-2xl"><h1 class="text-2xl font-bold">💌 ${t('ctT')}</h1><p class="mut mt-2">${t('ctP')}</p><textarea id="fb" rows="5" class="w-full p-3 mt-4" aria-label="${t('ctT')}"></textarea><button class="btn mt-3" onclick="$('#fb').value='';$('#fbR').textContent='💚 '+t('thanks')">${t('send')}</button><p id="fbR" class="mt-3 font-semibold" role="status"></p></div>` }
-function nf() { return `<p class="py-16 text-center text-lg">🔎 ${t('nf')}<br><a class="btn inline-block mt-4" href="#home">${t('home')}</a></p>` }
-function reader(id) {
-    const s = ST.find(x => x.id === id); if (!s) return nf();
-    const has = !!(s.text[lang]); const pages = s.text[lang] || s.text.en, n = pages.length;
-    if (cur !== id) { cur = id; p = (last && last.id === id && last.page < n) ? last.page : 0; stopAudio() }
-    p = Math.min(p, n - 1); last = { id, page: p }; LS.s('lt_last', last);
-    const end = p === n - 1, m = pick(s.m);
-    if (end && !done.includes(id)) { done.push(id); LS.s('lt_done', done) }
-    return `<a href="#stories" class="mut font-semibold">${t('back')}</a>
- <div class="flex items-start gap-3 mt-3"><h1 class="serif text-2xl sm:text-3xl font-bold mr-auto">${pick(s.title)}</h1><button class="chip" aria-pressed="${isFav(id)}" onclick="fav(event,'${id}')">${isFav(id) ? '❤️' : '🤍'} ${t('fav')}</button><button class="chip noprint" onclick="copyLink()">🔗 ${t('share')}</button><button class="chip noprint" onclick="window.print()">🖨️ ${t('print')}</button></div><p id="shr" class="text-sm mut" role="status"></p>
+const isFav=id=>favs.includes(id);
+const heart=s=>`<button class="chip absolute top-2 right-2" aria-label="${t('fav')}" aria-pressed="${isFav(s.id)}" onclick="fav(event,'${s.id}')">${isFav(s.id)?'❤️':'🤍'}</button>`;
+const card=s=>`<article class="card story overflow-hidden flex flex-col"><a href="#read-${s.id}" class="story-art relative" style="background:linear-gradient(135deg,${s.c[0]},${s.c[1]})" aria-label="${pick(s.title)}"><span class="orb"></span><span class="story-emoji">${s.e}</span>${doneTag(s)}</a><div class="story-body flex flex-col grow"><div class="flex items-center justify-between text-sm"><b style="color:var(--pri)">${CAT[s.cat][lang]}</b><span class="mut">${s.min} ${t('min')}${lang==='en'?' read':''}</span></div><h3 class="display text-2xl font-bold mt-2"><a href="#read-${s.id}">${pick(s.title)}</a></h3><p class="mut mt-2">${s.d||''}</p><div class="flex flex-wrap gap-2 mt-3"><span class="chip" style="background:var(--acc);color:#17332f;font-weight:600">${t('age')} ${s.age}</span>${s.tg?`<span class="chip">${s.tg}</span>`:''}</div><div class="flex items-center justify-between gap-3 mt-auto pt-4"><a href="#read-${s.id}" class="rd-btn">${t('rd')} →</a><button class="fav-sq" aria-label="${t('fav')}" aria-pressed="${isFav(s.id)}" onclick="fav(event,'${s.id}')">${isFav(s.id)?'❤️':'🤍'}</button></div></div></article>`;
+const list=a=>a.length?`<div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">${a.map(card).join('')}</div>`:`<p class="mut py-8 text-center">${t('none')}</p>`;
+function fav(e,id){e.preventDefault();e.stopPropagation();favs=isFav(id)?favs.filter(x=>x!==id):[...favs,id];LS.s('lt_favs',favs);render()}
+function grid(){const k=q.trim().toLowerCase();const a=ST.filter(s=>(cat==='all'||s.cat===cat)&&(age==='all'||(+s.age.split('–')[0]<=+age&&+age<=+s.age.split('–')[1]))&&(!k||Object.values(s.title).concat(CAT[s.cat][lang]).join(' ').toLowerCase().includes(k)));return `<p class="mut text-sm">${a.length} ${t('cnt')}</p>`+list(a)}
+function chips(){return `<button class="chip ${cat==='all'?'on':''}" onclick="setCat('all')">${t('all')}</button> `+Object.keys(CAT).map(c=>`<button class="chip ${cat===c?'on':''}" onclick="setCat('${c}')">${CAT[c].e} ${CAT[c][lang]}</button>`).join(' ')}
+function setCat(c){cat=c;$('#chips').innerHTML=chips();$('#grid').innerHTML=grid()}
+function goCat(c){cat=c;if(location.hash==='#stories')render();else location.hash='stories'}
+const searchBox=(h)=>`<input id="sq" type="search" value="${q}" placeholder="${t('search')}" aria-label="${t('search')}" class="w-full px-4 py-3" ${h}>`;
+function home(){
+ const l=last&&ST.find(s=>s.id===last.id);
+ return `<section class="hero card overflow-hidden"><div class="grid md:grid-cols-2 gap-6 items-center p-6 sm:p-10"><div><p class="text-xs font-bold uppercase tracking-widest" style="color:var(--pri)">${t('heroE')}</p><h1 class="display text-4xl sm:text-5xl font-bold mt-3">${t('heroH')}</h1><p class="mut mt-4 max-w-md">${t('heroP')}</p><div class="flex gap-2 mt-5 max-w-md"><input id="sq" type="search" value="${q}" placeholder="${t('search')}" aria-label="${t('search')}" class="w-full px-4 py-3" oninput="homeSearch(this.value)" onkeydown="if(event.key===\'Enter\'){q=this.value;location.hash=\'stories\'}"><button class="btn" aria-label="${t('search')}" onclick="q=$(\'#sq\').value;location.hash=\'stories\'">🔍</button></div><a href="#stories" class="btn inline-block mt-4">${t('heroB')} →</a></div><img src="assets/images/hero.jpg" alt="${t('heroA')}" class="w-full rounded-2xl object-cover" style="aspect-ratio:5/4"></div></section><div id="hres" class="mt-6">${q.trim()?hres(q):''}</div>
+ ${sotd()}${l?`<a href="#read-${l.id}" class="card flex items-center gap-4 p-4 mt-6"><span class="text-4xl">${l.e}</span><span class="mr-auto"><b>${t('cont')}</b><br><span class="mut text-sm">${pick(l.title)} · ${t('pg')} ${last.page+1}</span></span><span class="btn">▶</span></a>`:''}
+ ${featHead()}${list(ST.slice(0,3))}<div class="text-center"><a href="#stories" class="btn inline-block" onclick="cat='all';age='all';q=''">${t('seeAll')} →</a></div>
+ <h2 class="text-xl font-bold mt-8 mb-3">${t('cats')}</h2><div class="grid grid-cols-2 sm:grid-cols-5 gap-3">${Object.keys(CAT).map(c=>`<button class="card p-4 text-center" onclick="goCat('${c}')"><span class="text-3xl block">${CAT[c].e}</span><span class="font-semibold text-sm">${CAT[c][lang]}</span></button>`).join('')}</div>
+ ${secHead('popular')}${list(ST.filter(s=>s.pop).slice(0,6))}`}
+function browse(){return `<h1 class="text-2xl font-bold mb-4">${t('stories')}</h1>${searchBox('oninput="q=this.value;$(\'#grid\').innerHTML=grid()"')}<div id="chips" class="flex flex-wrap gap-2 mt-4">${chips()}</div><div id="achips" class="flex flex-wrap gap-2 my-3">${achips()}</div><div id="grid">${grid()}</div>`}
+function favView(){const a=ST.filter(s=>isFav(s.id));return `<h1 class="text-2xl font-bold mb-4">❤️ ${t('favs')}</h1>${a.length?list(a):`<p class="mut py-8 text-center">${t('nofav')}</p>`}`}
+function about(){return `<div class="card p-6 max-w-2xl"><h1 class="text-2xl font-bold">🛡️ ${t('abT')}</h1><p class="mt-3 leading-7">${t('abB')}</p><p class="mt-4"><span class="chip">${t('foot')}</span></p></div>`}
+function contact(){return `<div class="card p-6 max-w-2xl"><h1 class="text-2xl font-bold">💌 ${t('ctT')}</h1><p class="mut mt-2">${t('ctP')}</p><textarea id="fb" rows="5" class="w-full p-3 mt-4" aria-label="${t('ctT')}"></textarea><button class="btn mt-3" onclick="$('#fb').value='';$('#fbR').textContent='💚 '+t('thanks')">${t('send')}</button><p id="fbR" class="mt-3 font-semibold" role="status"></p></div>`}
+function nf(){return `<p class="py-16 text-center text-lg">🔎 ${t('nf')}<br><a class="btn inline-block mt-4" href="#home">${t('home')}</a></p>`}
+function reader(id){
+ const s=ST.find(x=>x.id===id);if(!s)return nf();
+ const has=!!(s.text[lang]);const pages=s.text[lang]||s.text.en,n=pages.length;
+ if(cur!==id){cur=id;p=(last&&last.id===id&&last.page<n)?last.page:0;stopAudio()}
+ p=Math.min(p,n-1);last={id,page:p};LS.s('lt_last',last);
+ const end=p===n-1,m=pick(s.m);
+ if(end&&!done.includes(id)){done.push(id);LS.s('lt_done',done)}
+ return `<a href="#stories" class="mut font-semibold">${t('back')}</a>
+ <div class="flex items-start gap-3 mt-3"><h1 class="serif text-2xl sm:text-3xl font-bold mr-auto">${pick(s.title)}</h1><button class="chip" aria-pressed="${isFav(id)}" onclick="fav(event,'${id}')">${isFav(id)?'❤️':'🤍'} ${t('fav')}</button><button class="chip noprint" onclick="copyLink()">🔗 ${t('share')}</button><button class="chip noprint" onclick="window.print()">🖨️ ${t('print')}</button></div><p id="shr" class="text-sm mut" role="status"></p>
  <p class="mt-2 flex flex-wrap gap-2"><span class="chip">${CAT[s.cat][lang]}</span><span class="chip">${t('age')} ${s.age}</span><span class="chip">${s.min} ${t('min')}</span></p>
- ${(!has && lang !== 'en') ? `<p class="card p-3 mt-3 text-sm" role="status">ℹ️ ${t('nolang')}</p>` : ''}
+ ${(!has&&lang!=='en')?`<p class="card p-3 mt-3 text-sm" role="status">ℹ️ ${t('nolang')}</p>`:''}
  <article class="card mt-4 overflow-hidden"><div class="h-40 flex items-center justify-center text-7xl" style="background:linear-gradient(135deg,${s.c[0]},${s.c[1]})">${s.e}</div>
- <div class="p-5 sm:p-8"><div class="h-2 rounded-full mb-5" style="background:var(--sec)"><div class="h-2 rounded-full" style="width:${(p + 1) / n * 100}%;background:var(--pri)"></div></div>
+ <div class="p-5 sm:p-8"><div class="h-2 rounded-full mb-5" style="background:var(--sec)"><div class="h-2 rounded-full" style="width:${(p+1)/n*100}%;background:var(--pri)"></div></div>
  <p style="font-size:${SZ[size]};line-height:1.7">${pages[p]}</p>
- <div class="flex items-center gap-3 mt-6"><button class="btn" ${p ? '' : 'disabled style="opacity:.4"'} onclick="go(-1)">← ${t('prev')}</button><span class="mut mx-auto text-sm">${t('pg')} ${p + 1} ${t('of')} ${n}</span><button class="btn" ${end ? 'disabled style="opacity:.4"' : ''} onclick="go(1)">${t('next')} →</button></div></div></article>
- <div class="card p-4 mt-4 flex flex-wrap items-center gap-3 noprint">${window.speechSynthesis ? `<button class="btn" onclick="playAudio()">🔊 ${t('listen')}</button><button class="chip" onclick="pauseAudio()">⏯ ${t('pause')}</button><button class="chip" onclick="stopAudio()">⏹ ${t('stop')}</button><label class="text-sm flex items-center gap-2">${t('vol')}<input id="vol" type="range" min="0" max="1" step="0.1" value="1" onchange="playAudio()"></label>` : `<span class="mut text-sm">${t('noaudio')}</span>`}<span class="ml-auto flex items-center gap-2 text-sm">${t('size')}<button class="chip" aria-label="A−" onclick="sz(-1)">A−</button><button class="chip" aria-label="A+" onclick="sz(1)">A+</button></span></div>
- ${end ? `<div class="card p-5 mt-4"><p class="text-lg font-bold">🎉 ${t('done')}</p><h2 class="font-bold mt-4">💡 ${t('moral')}</h2><p>${m}</p><h2 class="font-bold mt-4">📚 ${t('vocab')}</h2><ul class="list-disc ml-6">${s.v.map(w => `<li><b>${w[0]}</b>: ${w[1]}</li>`).join('')}</ul><h2 class="font-bold mt-4">❓ ${t('quiz')}</h2><p>${s.qz.q}</p>${s.qz.o.map((o, i) => `<button class="opt" onclick="ans(${i})">${o}</button>`).join('')}<p id="qr" class="mt-3 font-bold" role="status"></p></div><h2 class="text-xl font-bold mt-8 mb-3">${t('more')}</h2>${list(ST.filter(x => x.id !== id && x.cat === s.cat).concat(ST.filter(x => x.id !== id && x.cat !== s.cat)).slice(0, 3))}` : ''}`
-}
-function go(d) { stopAudio(); p = Math.max(0, p + d); render() }
-function sz(d) { size = Math.max(0, Math.min(3, size + d)); LS.s('lt_size', size); render() }
-function ans(i) { const s = ST.find(x => x.id === cur); const ok = i === s.qz.a; if (ok && !qok.includes(cur)) { qok.push(cur); LS.s('lt_qok', qok) } $('#qr').textContent = ok ? '✅ ' + t('good') : '🔁 ' + t('again') }
-function playAudio() { if (!window.speechSynthesis) return; audTok++; const tok = audTok; speechSynthesis.cancel(); const s = ST.find(x => x.id === cur); const has = !!s.text[lang]; const u = new SpeechSynthesisUtterance((s.text[lang] || s.text.en)[p]); u.lang = has ? VOICE[lang] : 'en-US'; u.rate = opt.speed; u.onend = () => { if (tok !== audTok || !opt.auto) return; const n = (s.text[lang] || s.text.en).length; if (p < n - 1) { p++; render(); playAudio() } }; const v = $('#vol'); u.volume = v ? +v.value : 1; speechSynthesis.speak(u) }
-function pauseAudio() { if (!window.speechSynthesis) return; speechSynthesis.paused ? speechSynthesis.resume() : speechSynthesis.pause() }
-function stopAudio() { audTok++; if (window.speechSynthesis) speechSynthesis.cancel() }
+ <div class="flex items-center gap-3 mt-6"><button class="btn" ${p?'':'disabled style="opacity:.4"'} onclick="go(-1)">← ${t('prev')}</button><span class="mut mx-auto text-sm">${t('pg')} ${p+1} ${t('of')} ${n}</span><button class="btn" ${end?'disabled style="opacity:.4"':''} onclick="go(1)">${t('next')} →</button></div></div></article>
+ <div class="card p-4 mt-4 flex flex-wrap items-center gap-3 noprint">${window.speechSynthesis?`<button class="btn" onclick="playAudio()">🔊 ${t('listen')}</button><button class="chip" onclick="pauseAudio()">⏯ ${t('pause')}</button><button class="chip" onclick="stopAudio()">⏹ ${t('stop')}</button><label class="text-sm flex items-center gap-2">${t('vol')}<input id="vol" type="range" min="0" max="1" step="0.1" value="1" onchange="playAudio()"></label>`:`<span class="mut text-sm">${t('noaudio')}</span>`}<span class="ml-auto flex items-center gap-2 text-sm">${t('size')}<button class="chip" aria-label="A−" onclick="sz(-1)">A−</button><button class="chip" aria-label="A+" onclick="sz(1)">A+</button></span></div>
+ ${end?`<div class="card p-5 mt-4"><p class="text-lg font-bold">🎉 ${t('done')}</p><h2 class="font-bold mt-4">💡 ${t('moral')}</h2><p>${m}</p><h2 class="font-bold mt-4">📚 ${t('vocab')}</h2><ul class="list-disc ml-6">${s.v.map(w=>`<li><b>${w[0]}</b>: ${w[1]}</li>`).join('')}</ul><h2 class="font-bold mt-4">❓ ${t('quiz')}</h2><p>${s.qz.q}</p>${s.qz.o.map((o,i)=>`<button class="opt" onclick="ans(${i})">${o}</button>`).join('')}<p id="qr" class="mt-3 font-bold" role="status"></p></div><h2 class="text-xl font-bold mt-8 mb-3">${t('more')}</h2>${list(ST.filter(x=>x.id!==id&&x.cat===s.cat).concat(ST.filter(x=>x.id!==id&&x.cat!==s.cat)).slice(0,3))}`:''}`}
+function go(d){stopAudio();p=Math.max(0,p+d);render()}
+function sz(d){size=Math.max(0,Math.min(3,size+d));LS.s('lt_size',size);render()}
+function ans(i){const s=ST.find(x=>x.id===cur);const ok=i===s.qz.a;if(ok&&!qok.includes(cur)){qok.push(cur);LS.s('lt_qok',qok)}$('#qr').textContent=ok?'✅ '+t('good'):'🔁 '+t('again')}
+function playAudio(){if(!window.speechSynthesis)return;audTok++;const tok=audTok;speechSynthesis.cancel();const s=ST.find(x=>x.id===cur);const has=!!s.text[lang];const u=new SpeechSynthesisUtterance((s.text[lang]||s.text.en)[p]);u.lang=has?VOICE[lang]:'en-US';u.rate=opt.speed;u.onend=()=>{if(tok!==audTok||!opt.auto)return;const n=(s.text[lang]||s.text.en).length;if(p<n-1){p++;render();playAudio()}};const v=$('#vol');u.volume=v?+v.value:1;speechSynthesis.speak(u)}
+function pauseAudio(){if(!window.speechSynthesis)return;speechSynthesis.paused?speechSynthesis.resume():speechSynthesis.pause()}
+function stopAudio(){audTok++;if(window.speechSynthesis)speechSynthesis.cancel()}
 
 // ---- extra features ----
-let audTok = 0;
-const doneTag = s => done.includes(s.id) ? `<span class="chip absolute top-2 left-2">✅ ${t('fin')}</span>` : '';
-function achips() { return ['all', '4', '6', '8'].map(a => `<button class="chip ${age === a ? 'on' : ''}" onclick="setAge('${a}')">${a === 'all' ? t('ages') : t('age') + ' ' + a}</button>`).join(' ') }
-function setAge(a) { age = a; $('#achips').innerHTML = achips(); $('#grid').innerHTML = grid() }
-function sotd() { const d = new Date(), s = ST[(d.getFullYear() * 372 + d.getMonth() * 31 + d.getDate()) % ST.length]; return `<div class="card p-4 mt-6 flex flex-wrap items-center gap-4"><span class="text-4xl">${s.e}</span><span class="mr-auto"><span class="chip">⭐ ${t('sotd')}</span><br><a class="font-bold" href="#read-${s.id}">${pick(s.title)}</a></span><button class="btn" onclick="randomStory()">🎲 ${t('random')}</button></div>` }
-function randomStory() { location.hash = 'read-' + ST[Math.floor(Math.random() * ST.length)].id }
-function copyLink() { const el = $('#shr'); try { navigator.clipboard.writeText(location.href).then(() => { el.textContent = '✅ ' + t('copied') }).catch(() => { el.textContent = location.href }) } catch (e) { el.textContent = location.href } }
-function setOpt(k, v) { opt[k] = v; LS.s('lt_opt', opt); applyOpt(); render() }
-function resetAll() { if (!confirm(t('resetQ'))) return;['lt_done', 'lt_qok', 'lt_favs', 'lt_last', 'lt_opt'].forEach(k => { try { localStorage.removeItem(k) } catch (e) { } }); done = []; qok = []; favs = []; last = null; opt = { auto: 0, easy: 0, speed: .9, rest: 20 }; applyOpt(); render() }
-function progress() {
-    const n = done.length, B = [[n >= 1, '🌟', t('b1')], [n >= 3, '🏅', t('b2')], [n >= ST.length, '🏆', t('b3')], [qok.length >= 3, '🧠', t('b4')]];
-    const S = (v, l, e) => `<div class="card p-4 text-center"><div class="text-3xl">${e}</div><div class="text-2xl font-bold">${v}</div><div class="mut text-sm">${l}</div></div>`;
-    const sel = (k, vals) => `<select class="px-2 py-1" onchange="setOpt('${k}',+this.value)">${vals.map(v => `<option value="${v[0]}" ${opt[k] == v[0] ? 'selected' : ''}>${v[1]}</option>`).join('')}</select>`;
-    const tog = (k, l) => `<label class="flex items-center gap-3 py-2"><input type="checkbox" class="w-5 h-5" ${opt[k] ? 'checked' : ''} onchange="setOpt('${k}',this.checked?1:0)"> ${l}</label>`;
-    return `<h1 class="text-2xl font-bold mb-4">🏆 ${t('prg')}</h1><div class="grid grid-cols-3 gap-3">${S(n + '/' + ST.length, t('stat1'), '📗')}${S(favs.length, t('stat2'), '❤️')}${S(qok.length, t('stat3'), '⭐')}</div>
- <h2 class="font-bold mt-6 mb-2">${t('badges')}</h2><div class="grid grid-cols-2 sm:grid-cols-4 gap-3">${B.map(b => `<div class="card p-4 text-center" style="opacity:${b[0] ? 1 : .35}"><div class="text-3xl">${b[1]}</div><div class="text-sm font-semibold">${b[2]}</div></div>`).join('')}</div>
- <h2 class="font-bold mt-6 mb-2">⚙️ ${t('set')}</h2><div class="card p-4">${tog('auto', t('auto'))}${tog('easy', t('easy'))}<div class="flex items-center gap-3 py-2">${t('speed')} ${sel('speed', [[.7, t('slow')], [.9, t('normal')], [1.1, t('fast')]])}</div><div class="flex items-center gap-3 py-2">${t('screen')} ${sel('rest', [[0, t('off')], [10, '10 ' + t('min')], [20, '20 ' + t('min')], [30, '30 ' + t('min')]])}</div></div>
- <button class="chip mt-6" onclick="resetAll()">🗑️ ${t('reset')}</button>`
-}
+let audTok=0;
+const doneTag=s=>done.includes(s.id)?`<span class="chip absolute top-2 left-2">✅ ${t('fin')}</span>`:'';
+function achips(){return ['all','4','6','8'].map(a=>`<button class="chip ${age===a?'on':''}" onclick="setAge('${a}')">${a==='all'?t('ages'):t('age')+' '+a}</button>`).join(' ')}
+function setAge(a){age=a;$('#achips').innerHTML=achips();$('#grid').innerHTML=grid()}
+function sotd(){const d=new Date(),s=ST[(d.getFullYear()*372+d.getMonth()*31+d.getDate())%ST.length];return `<div class="card p-4 mt-6 flex flex-wrap items-center gap-4"><span class="text-4xl">${s.e}</span><span class="mr-auto"><span class="chip">⭐ ${t('sotd')}</span><br><a class="font-bold" href="#read-${s.id}">${pick(s.title)}</a></span><button class="btn" onclick="randomStory()">🎲 ${t('random')}</button></div>`}
+function randomStory(){location.hash='read-'+ST[Math.floor(Math.random()*ST.length)].id}
+function copyLink(){const el=$('#shr');try{navigator.clipboard.writeText(location.href).then(()=>{el.textContent='✅ '+t('copied')}).catch(()=>{el.textContent=location.href})}catch(e){el.textContent=location.href}}
+function setOpt(k,v){opt[k]=v;LS.s('lt_opt',opt);applyOpt();render()}
+function resetAll(){if(!confirm(t('resetQ')))return;['lt_done','lt_qok','lt_favs','lt_last','lt_opt'].forEach(k=>{try{localStorage.removeItem(k)}catch(e){}});done=[];qok=[];favs=[];last=null;opt={auto:0,easy:0,speed:.9,rest:20};applyOpt();render()}
+function progress(){
+ const n=done.length,B=[[n>=1,'🌟',t('b1')],[n>=3,'🏅',t('b2')],[n>=ST.length,'🏆',t('b3')],[qok.length>=3,'🧠',t('b4')]];
+ const S=(v,l,e)=>`<div class="card p-4 text-center"><div class="text-3xl">${e}</div><div class="text-2xl font-bold">${v}</div><div class="mut text-sm">${l}</div></div>`;
+ const sel=(k,vals)=>`<select class="px-2 py-1" onchange="setOpt('${k}',+this.value)">${vals.map(v=>`<option value="${v[0]}" ${opt[k]==v[0]?'selected':''}>${v[1]}</option>`).join('')}</select>`;
+ const tog=(k,l)=>`<label class="flex items-center gap-3 py-2"><input type="checkbox" class="w-5 h-5" ${opt[k]?'checked':''} onchange="setOpt('${k}',this.checked?1:0)"> ${l}</label>`;
+ return `<h1 class="text-2xl font-bold mb-4">🏆 ${t('prg')}</h1><div class="grid grid-cols-3 gap-3">${S(n+'/'+ST.length,t('stat1'),'📗')}${S(favs.length,t('stat2'),'❤️')}${S(qok.length,t('stat3'),'⭐')}</div>
+ <h2 class="font-bold mt-6 mb-2">${t('badges')}</h2><div class="grid grid-cols-2 sm:grid-cols-4 gap-3">${B.map(b=>`<div class="card p-4 text-center" style="opacity:${b[0]?1:.35}"><div class="text-3xl">${b[1]}</div><div class="text-sm font-semibold">${b[2]}</div></div>`).join('')}</div>
+ <h2 class="font-bold mt-6 mb-2">⚙️ ${t('set')}</h2><div class="card p-4">${tog('auto',t('auto'))}${tog('easy',t('easy'))}<div class="flex items-center gap-3 py-2">${t('speed')} ${sel('speed',[[.7,t('slow')],[.9,t('normal')],[1.1,t('fast')]])}</div><div class="flex items-center gap-3 py-2">${t('screen')} ${sel('rest',[[0,t('off')],[10,'10 '+t('min')],[20,'20 '+t('min')],[30,'30 '+t('min')]])}</div></div>
+ <button class="chip mt-6" onclick="resetAll()">🗑️ ${t('reset')}</button>`}
 
-function subs() {
-    const L = a => a.map(x => `<li class="py-1">✔️ ${x}</li>`).join('');
-    return `<h1 class="serif text-3xl font-bold text-center">${t('subT')}</h1><p class="mut text-center mt-2">${t('subP')}</p>
- <div class="grid gap-4 md:grid-cols-2 max-w-3xl mx-auto mt-6"><div class="card p-6"><h2 class="text-xl font-bold">${t('free')}</h2><p class="text-3xl font-bold mt-2">$0</p><ul class="mt-4">${L([t('fa'), t('fb'), t('fc')])}</ul></div>
- <div class="card p-6" style="border:2px solid var(--acc)"><span class="chip" style="background:var(--acc);color:#17332f">⭐ ${t('plus')}</span><p class="text-3xl font-bold mt-2">$2.99 <span class="text-base mut">${t('per')}</span></p><ul class="mt-4">${L([t('pa'), t('pb'), t('pc'), t('pd')])}</ul>
- <input id="em" type="email" placeholder="${t('em')}" aria-label="${t('em')}" class="w-full px-4 py-3 mt-4"><button class="sub-btn mt-3 font-bold" onclick="$('#sr').textContent='💚 '+t('thanksub')">${t('subBtn')}</button><p id="sr" class="mt-3 font-semibold" role="status"></p></div></div>`
-}
+function pickPlan(k){const n={m:t('pm'),f:t('pf'),y:t('py')}[k];$('#planMsg').textContent='💚 '+t('planOk').replace('{p}',n)}
+function subs(){
+ const L=a=>a.map(x=>`<li class="flex gap-2 py-1"><span style="color:var(--pri);font-weight:700" aria-hidden="true">✓</span><span>${t(x)}</span></li>`).join('');
+ const P=(k,badge,name,desc,price,per,feats,pop)=>`<div class="card plan flex flex-col ${pop?'pop':''}"><span class="plan-badge ${pop?'on':''}">${t(badge)}</span><h2 class="display text-2xl font-bold mt-3">${t(name)}</h2><p class="mut text-sm mt-1">${t(desc)}</p><p class="mt-3"><b class="display text-4xl">${price}</b> <span class="mut">${t(per)}</span></p><ul class="plan-list">${L(feats)}</ul><button class="btn mt-auto self-start" onclick="pickPlan('${k}')">${t('c'+k.toUpperCase())} →</button></div>`;
+ return `<div class="plans-head"><p class="eyebrow">${t('fy')}</p><h1 class="display text-3xl sm:text-4xl font-bold mt-2">${t('subT2')}</h1><p class="mut mt-2">${t('subP2')}</p></div>
+ <div class="grid md:grid-cols-3 items-stretch">${P('m','bFlex','pm','dM','$4.99','per',['fe1','fe2','fe3'])}${P('f','bPop','pf','dF','$7.99','per',['fe1','fe4','fe5','fe6'],1)}${P('y','bAnn','py','dY','$49.99','peryr',['fe7','fe8'])}</div>
+ <div id="planMsg" class="font-semibold" role="status"></div>
+ <div class="guide card grid md:grid-cols-[auto_1fr] items-center"><div><p class="eyebrow">${t('qg')}</p><h2 class="display text-2xl font-bold">${t('qgT')}</h2></div><p class="mut">${t('qgP')}</p></div>`}
 
-function matches(s, k) { return Object.values(s.title).concat(CAT[s.cat][lang]).join(' ').toLowerCase().includes(k) }
-function hres(v) { const k = v.trim().toLowerCase(); return `<h2 class="text-xl font-bold mb-3">🔍 ${t('search').replace('…', '')}</h2>` + list(ST.filter(x => matches(x, k))) }
-function homeSearch(v) { q = v; $('#hres').innerHTML = v.trim() ? hres(v) : '' }
+function matches(s,k){return Object.values(s.title).concat(CAT[s.cat][lang]).join(' ').toLowerCase().includes(k)}
+function hres(v){const k=v.trim().toLowerCase();return `<h2 class="text-xl font-bold mb-3">🔍 ${t('search').replace('…','')}</h2>`+list(ST.filter(x=>matches(x,k)))}
+function homeSearch(v){q=v;$('#hres').innerHTML=v.trim()?hres(v):''}
 
-function setLang(l) { lang = l; LS.s('lt_lang', lang); render() }
-function guide() { return `<div class="card p-6 max-w-2xl"><h1 class="text-2xl font-bold">📚 ${t('guideT')}</h1><ol class="list-decimal ml-6 mt-4 leading-8">${['g1', 'g2', 'g3', 'g4'].map(k => `<li>${t(k)}</li>`).join('')}</ol></div>` }
-function footerHTML() {
-    const A = (h, l) => `<a href="${h}" class="ftl">${l}</a>`;
-    const cats = ['bedtime', 'adventure', 'animals', 'fairy', 'learning'].map(c => `<a href="#stories" class="ftl" onclick="event.preventDefault();goCat('${c}')">${CAT[c][lang]}</a>`).join('');
-    const svg = p => `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
-    const soc = [['Facebook', '<path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v6h3v-6h3l.5-3H13v-2c0-.6.4-1 1-1z"/>'], ['Instagram', '<rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="7" r="1" fill="currentColor"/>'], ['YouTube', '<rect x="3" y="6" width="18" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/>']].map(s => `<button class="soc" aria-label="${s[0]}">${svg(s[1])}</button>`).join('');
-    const pill = [['en', 'EN'], ['km', 'ខ្មែរ'], ['zh', '中文']].map(l => `<button class="${lang === l[0] ? 'on' : ''}" onclick="setLang('${l[0]}')">${l[1]}</button>`).join('');
-    return `<div class="max-w-6xl mx-auto px-6 pt-10"><div class="grid gap-8 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
+function setLang(l){lang=l;LS.s('lt_lang',lang);render()}
+function guide(){return `<div class="card p-6 max-w-2xl"><h1 class="text-2xl font-bold">📚 ${t('guideT')}</h1><ol class="list-decimal ml-6 mt-4 leading-8">${['g1','g2','g3','g4'].map(k=>`<li>${t(k)}</li>`).join('')}</ol></div>`}
+function footerHTML(){
+ const A=(h,l)=>`<a href="${h}" class="ftl">${l}</a>`;
+ const cats=['bedtime','adventure','animals','fairy','learning'].map(c=>`<a href="#stories" class="ftl" onclick="event.preventDefault();goCat('${c}')">${CAT[c][lang]}</a>`).join('');
+ const svg=p=>`<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
+ const soc=[['Facebook','<path fill="currentColor" d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v6h3v-6h3l.5-3H13v-2c0-.6.4-1 1-1z"/>'],['Instagram','<rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17" cy="7" r="1" fill="currentColor"/>'],['YouTube','<rect x="3" y="6" width="18" height="12" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/>']].map(s=>`<button class="soc" aria-label="${s[0]}">${svg(s[1])}</button>`).join('');
+ const pill=[['en','EN'],['km','ខ្មែរ'],['zh','中文']].map(l=>`<button class="${lang===l[0]?'on':''}" onclick="setLang('${l[0]}')">${l[1]}</button>`).join('');
+ return `<div class="max-w-6xl mx-auto px-6 pt-10"><div class="grid gap-8 md:grid-cols-[1.5fr_1fr_1fr_1fr]">
  <div><div class="flex items-center gap-3"><span class="inline-flex items-center justify-center rounded-xl" style="width:44px;height:44px;background:#F4FAF7"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9a3 3 0 013 3v13H9a3 3 0 01-3-3z" fill="none" stroke="#1C645D" stroke-width="2" stroke-linejoin="round"/><path d="M12 8v6M9 11h6" stroke="#1C645D" stroke-width="2" stroke-linecap="round"/></svg></span><b class="serif text-2xl text-white">Little Tales</b></div>
  <p class="mt-4 font-semibold" style="color:#fff">${t('tag')}</p><p class="mt-2 text-sm max-w-xs" style="color:rgba(255,255,255,.7)">${t('fdesc')}</p><div class="flex gap-3 mt-5">${soc}</div></div>
- <div><p class="ft-h">${t('fx')}</p>${A('#home', t('home'))}${A('#stories', t('explore'))}${A('#subscription', t('subs'))}${A('#progress', t('prg'))}</div>
+ <div><p class="ft-h">${t('fx')}</p>${A('#home',t('home'))}${A('#stories',t('explore'))}${A('#subscription',t('subs'))}${A('#progress',t('prg'))}</div>
  <div><p class="ft-h">${t('fc')}</p>${cats}</div>
- <div><p class="ft-h">${t('fp')}</p>${A('#guide', t('guideT'))}${A('#about', t('about'))}${A('#contact', t('contact'))}${A('#about', t('privacy'))}</div></div>
- <div class="flex flex-wrap items-center gap-4 mt-10 py-5 text-sm" style="border-top:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.75)"><span class="mr-auto">${t('copy')}</span><span class="lp">${pill}</span><button class="top" aria-label="${t('top')}" onclick="window.scrollTo({top:0,behavior:'smooth'})">${svg('<path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')}</button></div></div>`
-}
+ <div><p class="ft-h">${t('fp')}</p>${A('#guide',t('guideT'))}${A('#about',t('about'))}${A('#contact',t('contact'))}${A('#about',t('privacy'))}</div></div>
+ <div class="flex flex-wrap items-center gap-4 mt-10 py-5 text-sm" style="border-top:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.75)"><span class="mr-auto">${t('copy')}</span><span class="lp">${pill}</span><button class="top" aria-label="${t('top')}" onclick="window.scrollTo({top:0,behavior:'smooth'})">${svg('<path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>')}</button></div></div>`}
+
+function secHead(k){return `<h2 class="text-xl font-bold">${t(k)}</h2>`}
+
+function featHead(){return `<div class="feat-head flex flex-wrap items-end justify-between gap-3"><div><h2 class="display text-3xl sm:text-4xl font-bold">${t('featured')}</h2><p class="mut mt-2">${t('featSub')}</p></div><a href="#stories" class="btn see">${t('seeall')} →</a></div>`}
