@@ -1,934 +1,974 @@
 [
-    {
-        "id": "moon-rabbit",
-        "e": "🐰",
-        "c": [
-            "#DEF0E9",
-            "#bfe3da"
-        ],
-        "cat": "bedtime",
-        "age": "3–6",
-        "min": 2,
-        "pop": 1,
-        "title": {
-            "en": "The Rabbit and the Moon",
-            "km": "ទន្សាយនិងព្រះច័ន្ទ",
-            "zh": "小兔子和月亮"
-        },
-        "text": {
-            "en": [
-                "Little Rabbit could not sleep. He looked out of his window and saw a big, round moon.",
-                "“Moon, why are you so bright?” he asked. “I share my light so that everyone can feel safe at night,” said the Moon.",
-                "Rabbit smiled. Now he knew that sharing makes the night warm. He closed his eyes and slept well."
-            ],
-            "km": [
-                "ទន្សាយតូចដេកមិនលក់ទេ។ វាក្រឡេកមើលតាមបង្អួច ហើយឃើញព្រះច័ន្ទមូលធំ។",
-                "«ព្រះច័ន្ទអើយ ហេតុអ្វីបានជាអ្នកភ្លឺម្ល៉េះ?» ទន្សាយសួរ។ ព្រះច័ន្ទឆ្លើយថា «ខ្ញុំចែករំលែកពន្លឺ ដើម្បីឲ្យអ្នកគ្រប់គ្នាមានអារម្មណ៍សុវត្ថិភាពនៅពេលយប់»។",
-                "ទន្សាយញញឹម។ ឥឡូវវាដឹងហើយថា ការចែករំលែកធ្វើឲ្យយប់កក់ក្តៅ។ វាបិទភ្នែក ហើយដេកលក់ស្រួល។"
-            ],
-            "zh": [
-                "小兔子睡不着。他看着窗外，看见一轮又大又圆的月亮。",
-                "“月亮，你为什么这么亮？”他问。月亮说：“我分享光亮，让大家在夜里都感到安全。”",
-                "小兔子笑了。他明白了，分享会让夜晚变得温暖。他闭上眼睛，睡得很香。"
-            ]
-        },
-        "m": {
-            "en": "Sharing makes the world warmer.",
-            "km": "ការចែករំលែកធ្វើឲ្យពិភពលោកកក់ក្តៅជាងមុន។",
-            "zh": "分享让世界更温暖。"
-        },
-        "v": [
-            [
-                "bright",
-                "giving a lot of light"
-            ],
-            [
-                "share",
-                "to give some to others"
-            ]
-        ],
-        "qz": {
-            "q": "Why is the Moon so bright?",
-            "o": [
-                "To be seen by everyone",
-                "To share light so everyone feels safe",
-                "To scare the rabbit"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "tiny-turtle",
-        "e": "🐢",
-        "c": [
-            "#fdf0cf",
-            "#f6dc9a"
-        ],
-        "cat": "animals",
-        "age": "4–7",
-        "min": 2,
-        "pop": 1,
-        "title": {
-            "en": "Tiny Turtle and the River",
-            "km": "អណ្តើកតូចនិងទន្លេ",
-            "zh": "小乌龟和大河"
-        },
-        "text": {
-            "en": [
-                "Tiny Turtle wanted to cross the wide river to see the sunny hill on the other side. The river looked very big.",
-                "“I can’t swim that far,” sighed Tiny Turtle. A friendly duck said, “Take one small paddle at a time, and I will swim beside you.”",
-                "Paddle by paddle, Tiny Turtle reached the other side. He learned that big journeys are made of small steps."
-            ]
-        },
-        "m": {
-            "en": "Big goals are reached one small step at a time."
-        },
-        "v": [
-            [
-                "wide",
-                "far from one side to the other"
-            ],
-            [
-                "paddle",
-                "to push water with your legs or arms"
-            ]
-        ],
-        "qz": {
-            "q": "How did Tiny Turtle cross the river?",
-            "o": [
-                "By flying",
-                "One paddle at a time",
-                "By sleeping"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "magic-seed",
-        "e": "🌱",
-        "c": [
-            "#e4f5d8",
-            "#c3e6a8"
-        ],
-        "cat": "fairy",
-        "age": "5–8",
-        "min": 3,
-        "pop": 0,
-        "title": {
-            "en": "The Magic Seed",
-            "km": "គ្រាប់ពូជវេទមន្ត",
-            "zh": "神奇的种子"
-        },
-        "text": {
-            "en": [
-                "A little fairy gave Mina a tiny seed. “Be kind to it, and it will grow something wonderful,” she whispered.",
-                "Every day Mina gave the seed water, sunshine and a gentle song. Weeks passed, but nothing seemed to happen.",
-                "One morning a golden flower opened, and butterflies danced around it. Mina smiled. Patience and kindness had made magic."
-            ]
-        },
-        "m": {
-            "en": "Patience and kindness help good things grow."
-        },
-        "v": [
-            [
-                "seed",
-                "the tiny start of a plant"
-            ],
-            [
-                "patience",
-                "waiting calmly"
-            ]
-        ],
-        "qz": {
-            "q": "What made the seed grow?",
-            "o": [
-                "A loud noise",
-                "Water, sunshine and kindness",
-                "A bigger pot"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "treasure-map",
-        "e": "🗺️",
-        "c": [
-            "#d9ecff",
-            "#b5d6f7"
-        ],
-        "cat": "adventure",
-        "age": "6–10",
-        "min": 3,
-        "pop": 0,
-        "title": {
-            "en": "The Treasure Map",
-            "km": "ផែនទីកំណប់",
-            "zh": "藏宝图"
-        },
-        "text": {
-            "en": [
-                "Sam and his sister Lina found an old map under the stairs. A red X marked a spot near the big oak tree.",
-                "They followed the path past the pond and over the little bridge, helping each other at every step.",
-                "Under the oak they found a box of old books. “The real treasure,” laughed Lina, “is stories, and finding them together.”"
-            ]
-        },
-        "m": {
-            "en": "Working together makes every adventure better."
-        },
-        "v": [
-            [
-                "map",
-                "a drawing that shows where places are"
-            ],
-            [
-                "treasure",
-                "something very special"
-            ]
-        ],
-        "qz": {
-            "q": "What did they find under the oak tree?",
-            "o": [
-                "Gold coins",
-                "A box of old books",
-                "A sleeping cat"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "count-stars",
-        "e": "🦉",
-        "c": [
-            "#e6dcf7",
-            "#cdbbee"
-        ],
-        "cat": "learning",
-        "age": "3–6",
-        "min": 2,
-        "pop": 1,
-        "title": {
-            "en": "Counting Stars with Owl",
-            "km": "រាប់ផ្កាយជាមួយទីទុយ",
-            "zh": "和猫头鹰数星星"
-        },
-        "text": {
-            "en": [
-                "Owl sat on a branch and looked up at the night sky. “Let’s count the stars together,” he said.",
-                "Three stars twinkled near the moon. Two more shone over the hills. “How many is that?” asked Owl. “Five!” cried the little mouse.",
-                "They counted until the sky turned pink. Counting together was fun, and the night did not feel lonely."
-            ]
-        },
-        "m": {
-            "en": "Counting is more fun when we do it together."
-        },
-        "v": [
-            [
-                "twinkle",
-                "to shine with tiny flashes"
-            ],
-            [
-                "branch",
-                "a part of a tree that grows out"
-            ]
-        ],
-        "qz": {
-            "q": "How many stars did they count in total?",
-            "o": [
-                "Three",
-                "Five",
-                "Ten"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "dragon-tea",
-        "e": "🐉",
-        "c": [
-            "#e4f5d8",
-            "#c3e6a8"
-        ],
-        "cat": "fairy",
-        "age": "4–7",
-        "min": 3,
-        "pop": 1,
-        "title": {
-            "en": "The Dragon Who Loved Tea",
-            "km": "នាគដែលចូលចិត្តតែ",
-            "zh": "爱喝茶的小龙"
-        },
-        "text": {
-            "en": [
-                "Little Dragon was shy about his fire. Whenever he sneezed, sparks flew and the villagers ran away.",
-                "One day a kind girl named Sopha offered him a warm cup of tea. “Tea is gentle,” she smiled. “Maybe fire can be gentle too.”",
-                "Dragon learned to puff small, warm breaths that lit the village lanterns. Soon everyone welcomed him."
-            ]
-        },
-        "m": {
-            "en": "Being gentle with our gifts helps everyone."
-        },
-        "v": [
-            [
-                "shy",
-                "nervous around others"
-            ],
-            [
-                "lantern",
-                "a light you can carry"
-            ]
-        ],
-        "qz": {
-            "q": "How did Dragon help the village?",
-            "o": [
-                "He lit the lanterns with warm breaths",
-                "He ate all the tea",
-                "He flew away"
-            ],
-            "a": 0
-        }
-    },
-    {
-        "id": "cloud-castle",
-        "e": "☁️",
-        "c": [
-            "#fde3ee",
-            "#f6bfd6"
-        ],
-        "cat": "fairy",
-        "age": "5–8",
-        "min": 3,
-        "pop": 0,
-        "title": {
-            "en": "The Castle in the Clouds",
-            "km": "ប្រាសាទលើពពក",
-            "zh": "云端的城堡"
-        },
-        "text": {
-            "en": [
-                "Every night Princess Lina saw a shining castle in the clouds. “I want to visit it,” she said. A friendly wind whispered, “Follow me.”",
-                "The wind lifted her on a soft cloud. Inside the castle, the stars were busy polishing themselves. “We shine for those who look up,” they said.",
-                "Lina returned home before sunrise. Whenever she felt small, she looked up and remembered she was part of something big and bright."
-            ]
-        },
-        "m": {
-            "en": "Look up: even small things can shine."
-        },
-        "v": [
-            [
-                "polish",
-                "to rub until shiny"
-            ],
-            [
-                "whisper",
-                "to speak very quietly"
-            ]
-        ],
-        "qz": {
-            "q": "What were the stars doing?",
-            "o": [
-                "Playing hide and seek",
-                "Polishing themselves to shine",
-                "Sleeping"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "wishing-well",
-        "e": "⛲",
-        "c": [
-            "#e9e2fb",
-            "#cfc2f2"
-        ],
-        "cat": "fairy",
-        "age": "5–8",
-        "min": 3,
-        "pop": 0,
-        "title": {
-            "en": "The Wishing Well",
-            "km": "អណ្តូងសុំពរ",
-            "zh": "许愿井"
-        },
-        "text": {
-            "en": [
-                "At the edge of the village was an old wishing well. People tossed coins and wished for toys and sweets.",
-                "A boy named Dara wished instead for his sick neighbour to feel better. He carried her soup every day.",
-                "The well glowed softly. The best wishes, it seemed, come true when we help them along."
-            ]
-        },
-        "m": {
-            "en": "The best wishes come true when we help."
-        },
-        "v": [
-            [
-                "wish",
-                "something you hope for"
-            ],
-            [
-                "neighbour",
-                "someone who lives near you"
-            ]
-        ],
-        "qz": {
-            "q": "How did Dara help his neighbour?",
-            "o": [
-                "He bought toys",
-                "He threw more coins",
-                "He carried soup every day"
-            ],
-            "a": 2
-        }
-    },
-    {
-        "id": "frog-lily",
-        "e": "🐸",
-        "c": [
-            "#fdf0cf",
-            "#f6dc9a"
-        ],
-        "cat": "animals",
-        "age": "3–6",
-        "min": 2,
-        "pop": 0,
-        "title": {
-            "en": "The Frog and the Lily Pad",
-            "km": "កង្កែបនិងស្លឹកឈូក",
-            "zh": "青蛙和荷叶"
-        },
-        "text": {
-            "en": [
-                "A little frog had a lily pad as his boat. “Plop!” went the water when he jumped.",
-                "A storm came and the wind pushed the pad far away. Frog held on tight and sang a brave song.",
-                "When the sun returned, he floated home, singing. Even storms pass, he thought."
-            ]
-        },
-        "m": {
-            "en": "Storms pass, and brave hearts keep singing."
-        },
-        "v": [
-            [
-                "lily pad",
-                "a big floating leaf"
-            ],
-            [
-                "brave",
-                "not giving up when scared"
-            ]
-        ],
-        "qz": {
-            "q": "What did Frog do in the storm?",
-            "o": [
-                "Held on and sang a brave song",
-                "Hid underwater",
-                "Ran away"
-            ],
-            "a": 0
-        }
-    },
-    {
-        "id": "sleepy-bear",
-        "e": "🐻",
-        "c": [
-            "#e1f1da",
-            "#bfe0aa"
-        ],
-        "cat": "animals",
-        "age": "3–6",
-        "min": 2,
-        "pop": 1,
-        "title": {
-            "en": "The Bear Who Could Not Wake Up",
-            "km": "ខ្លាឃ្មុំដែលក្រោកមិនកើត",
-            "zh": "醒不过来的小熊"
-        },
-        "text": {
-            "en": [
-                "Winter was over, but Little Bear kept sleeping. The birds sang, but he only snored.",
-                "A tiny bee buzzed in his ear. “Spring is here! The flowers are waiting!” Bear opened one sleepy eye.",
-                "He stretched, yawned, and followed the bee to a field of flowers. Spring was worth waking up for."
-            ]
-        },
-        "m": {
-            "en": "New days bring new things to enjoy."
-        },
-        "v": [
-            [
-                "snore",
-                "a noisy sound when sleeping"
-            ],
-            [
-                "stretch",
-                "to make your body long"
-            ]
-        ],
-        "qz": {
-            "q": "Who woke up Bear?",
-            "o": [
-                "The wind",
-                "A bee",
-                "A bird"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "elephant-rain",
-        "e": "🐘",
-        "c": [
-            "#e6eefc",
-            "#c4d6f5"
-        ],
-        "cat": "animals",
-        "age": "4–7",
-        "min": 2,
-        "pop": 0,
-        "title": {
-            "en": "Ellie Elephant and the Rain",
-            "km": "ដំរីនិងភ្លៀង",
-            "zh": "大象艾莉和雨"
-        },
-        "text": {
-            "en": [
-                "Ellie Elephant loved to splash. When the rain finally came after a long dry season, she danced.",
-                "She used her trunk like a fountain and sprayed her friends. The monkeys giggled and the birds took a shower.",
-                "Soon the river was full again. Everyone shared the water, and no one was thirsty."
-            ]
-        },
-        "m": {
-            "en": "Sharing water, and joy, makes everyone happy."
-        },
-        "v": [
-            [
-                "trunk",
-                "an elephant’s long nose"
-            ],
-            [
-                "thirsty",
-                "needing water"
-            ]
-        ],
-        "qz": {
-            "q": "What did Ellie use her trunk for?",
-            "o": [
-                "Carrying logs",
-                "Playing a drum",
-                "Spraying water like a fountain"
-            ],
-            "a": 2
-        }
-    },
-    {
-        "id": "jungle-bridge",
-        "e": "🌉",
-        "c": [
-            "#d9ecff",
-            "#b5d6f7"
-        ],
-        "cat": "adventure",
-        "age": "6–10",
-        "min": 3,
-        "pop": 1,
-        "title": {
-            "en": "The Bridge Over the Jungle",
-            "km": "ស្ពានលើព្រៃ",
-            "zh": "丛林上的桥"
-        },
-        "text": {
-            "en": [
-                "Mia and her cousin Rith had to cross a swaying rope bridge to reach the waterfall.",
-                "Halfway across, Mia froze. “Don’t look down,” said Rith. “Look at me, and take one step at a time.”",
-                "They reached the other side and cheered. The waterfall sparkled, and Mia’s fear felt very small."
-            ]
-        },
-        "m": {
-            "en": "Courage grows when we take one step at a time."
-        },
-        "v": [
-            [
-                "sway",
-                "to move gently from side to side"
-            ],
-            [
-                "courage",
-                "being brave when afraid"
-            ]
-        ],
-        "qz": {
-            "q": "What did Rith tell Mia to do?",
-            "o": [
-                "Take one step at a time",
-                "Run fast",
-                "Turn back"
-            ],
-            "a": 0
-        }
-    },
-    {
-        "id": "boat-to-island",
-        "e": "⛵",
-        "c": [
-            "#d7f2ee",
-            "#a9e0d8"
-        ],
-        "cat": "adventure",
-        "age": "6–10",
-        "min": 3,
-        "pop": 0,
-        "title": {
-            "en": "The Boat to Secret Island",
-            "km": "ទូកទៅកោះសម្ងាត់",
-            "zh": "开往秘密岛的船"
-        },
-        "text": {
-            "en": [
-                "Captain Nari had a small blue boat and a big wish: to find Secret Island.",
-                "She sailed past whales and rainbow fish. When the fog came, she listened to the waves and kept going.",
-                "At last she saw palm trees. On the sand was a sign: “Welcome, brave sailor.” She had found it by never giving up."
-            ]
-        },
-        "m": {
-            "en": "Never giving up helps dreams come true."
-        },
-        "v": [
-            [
-                "fog",
-                "thick cloud near the ground or sea"
-            ],
-            [
-                "sailor",
-                "a person who travels by boat"
-            ]
-        ],
-        "qz": {
-            "q": "What did Nari do in the fog?",
-            "o": [
-                "Fell asleep",
-                "Listened to the waves and kept going",
-                "Went home"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "mountain-lantern",
-        "e": "🏔️",
-        "c": [
-            "#e8e4d8",
-            "#d3cbb2"
-        ],
-        "cat": "adventure",
-        "age": "7–10",
-        "min": 3,
-        "pop": 0,
-        "title": {
-            "en": "The Lantern on the Mountain",
-            "km": "ចង្កៀងលើភ្នំ",
-            "zh": "山上的灯笼"
-        },
-        "text": {
-            "en": [
-                "Every evening, old Grandpa Chan lit a lantern on the mountain path so travelers would not get lost.",
-                "One night a storm blew it out. His grandson Vuth climbed up in the rain and lit it again with a small match.",
-                "The next morning, grateful travelers brought bread. Vuth learned that small lights guide many people."
-            ]
-        },
-        "m": {
-            "en": "A small light can guide many people."
-        },
-        "v": [
-            [
-                "traveler",
-                "a person on a journey"
-            ],
-            [
-                "grateful",
-                "feeling thankful"
-            ]
-        ],
-        "qz": {
-            "q": "Why did Vuth climb the mountain?",
-            "o": [
-                "To play",
-                "To find food",
-                "To light the lantern again"
-            ],
-            "a": 2
-        }
-    },
-    {
-        "id": "shapes-fox",
-        "e": "🦊",
-        "c": [
-            "#e6dcf7",
-            "#cdbbee"
-        ],
-        "cat": "learning",
-        "age": "3–6",
-        "min": 2,
-        "pop": 0,
-        "title": {
-            "en": "Fox Finds the Shapes",
-            "km": "កញ្ជ្រោងស្វែងរករូបរាង",
-            "zh": "狐狸找形状"
-        },
-        "text": {
-            "en": [
-                "Fox went for a walk to find shapes. “A circle!” he said, pointing to the sun.",
-                "He saw a square window, a triangle roof and a rectangle door. Each shape was part of a little house.",
-                "Fox drew them all in the sand. A circle, a square, a triangle: shapes are everywhere!"
-            ]
-        },
-        "m": {
-            "en": "Shapes are all around us."
-        },
-        "v": [
-            [
-                "triangle",
-                "a shape with three sides"
-            ],
-            [
-                "rectangle",
-                "a shape with four sides, two of them long"
-            ]
-        ],
-        "qz": {
-            "q": "What shape is the sun?",
-            "o": [
-                "Circle",
-                "Square",
-                "Triangle"
-            ],
-            "a": 0
-        }
-    },
-    {
-        "id": "rainbow-colors",
-        "e": "🌈",
-        "c": [
-            "#ffe6e0",
-            "#f8c3b8"
-        ],
-        "cat": "learning",
-        "age": "4–7",
-        "min": 3,
-        "pop": 1,
-        "title": {
-            "en": "Why the Rainbow Has Colors",
-            "km": "ពណ៌នៃឥន្ទធនូ",
-            "zh": "彩虹的颜色"
-        },
-        "text": {
-            "en": [
-                "After the rain, Pim saw a rainbow. “Why does it have so many colors?” she asked her teacher.",
-                "“Sunlight looks white, but it is made of many colors,” said the teacher. “Raindrops split the light into red, orange, yellow, green, blue and violet.”",
-                "Pim smiled. Now every rainbow felt like a little bit of science magic."
-            ]
-        },
-        "m": {
-            "en": "Curious questions lead to wonderful answers."
-        },
-        "v": [
-            [
-                "rainbow",
-                "an arch of colors in the sky"
-            ],
-            [
-                "split",
-                "to divide into parts"
-            ]
-        ],
-        "qz": {
-            "q": "What splits sunlight into colors?",
-            "o": [
-                "The wind",
-                "Raindrops",
-                "Clouds"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "bee-numbers",
-        "e": "🐝",
-        "c": [
-            "#fff3cf",
-            "#f4dd8f"
-        ],
-        "cat": "learning",
-        "age": "3–6",
-        "min": 2,
-        "pop": 0,
-        "title": {
-            "en": "Bee Counts to Ten",
-            "km": "ឃ្មុំរាប់ដល់ដប់",
-            "zh": "小蜜蜂数到十"
-        },
-        "text": {
-            "en": [
-                "Little Bee flew to the garden. One flower, two flowers, three flowers! She counted every petal.",
-                "Four ladybugs, five butterflies, six snails. The garden was full of friends.",
-                "Seven, eight, nine, ten! Bee counted all the way to ten and buzzed a happy song."
-            ]
-        },
-        "m": {
-            "en": "Counting is fun, one number at a time."
-        },
-        "v": [
-            [
-                "petal",
-                "a soft part of a flower"
-            ],
-            [
-                "buzz",
-                "the sound a bee makes"
-            ]
-        ],
-        "qz": {
-            "q": "How high did Bee count?",
-            "o": [
-                "Five",
-                "Twenty",
-                "Ten"
-            ],
-            "a": 2
-        }
-    },
-    {
-        "id": "sleepy-star",
-        "e": "⭐",
-        "c": [
-            "#DEF0E9",
-            "#bfe3da"
-        ],
-        "cat": "bedtime",
-        "age": "3–6",
-        "min": 2,
-        "pop": 1,
-        "title": {
-            "en": "The Star Who Wanted a Nap",
-            "km": "ផ្កាយដែលចង់គេង",
-            "zh": "想睡觉的小星星"
-        },
-        "text": {
-            "en": [
-                "Little Star was tired. “All night I shine,” she yawned. “When can I rest?”",
-                "The Moon smiled. “Rest during the day, when the sun shines for us.” Star curled up inside a soft cloud.",
-                "Now every night she wakes up fresh and sparkles brightly for children who are falling asleep."
-            ]
-        },
-        "m": {
-            "en": "Rest helps us shine."
-        },
-        "v": [
-            [
-                "yawn",
-                "to open your mouth wide when sleepy"
-            ],
-            [
-                "sparkle",
-                "to shine with tiny flashes"
-            ]
-        ],
-        "qz": {
-            "q": "Where did Star rest?",
-            "o": [
-                "In a soft cloud",
-                "In the sea",
-                "In a tree"
-            ],
-            "a": 0
-        }
-    },
-    {
-        "id": "lullaby-whale",
-        "e": "🐋",
-        "c": [
-            "#e0e4f8",
-            "#bcc5ee"
-        ],
-        "cat": "bedtime",
-        "age": "3–6",
-        "min": 2,
-        "pop": 0,
-        "title": {
-            "en": "The Whale’s Lullaby",
-            "km": "បទចម្រៀងរបស់ត្រីបាឡែន",
-            "zh": "鲸鱼的摇篮曲"
-        },
-        "text": {
-            "en": [
-                "Far under the sea, a big blue whale sang a slow, soft song.",
-                "The fish stopped swimming. The turtles closed their eyes. Even the waves became quiet.",
-                "The whale’s lullaby floated up to the shore, and the children by the sea fell fast asleep."
-            ]
-        },
-        "m": {
-            "en": "A gentle song brings peaceful dreams."
-        },
-        "v": [
-            [
-                "lullaby",
-                "a soft song for sleep"
-            ],
-            [
-                "shore",
-                "the land next to the sea"
-            ]
-        ],
-        "qz": {
-            "q": "What did the whale sing?",
-            "o": [
-                "A birthday song",
-                "A lullaby",
-                "A loud rock song"
-            ],
-            "a": 1
-        }
-    },
-    {
-        "id": "night-firefly",
-        "e": "✨",
-        "c": [
-            "#e9e0f4",
-            "#cdbde6"
-        ],
-        "cat": "bedtime",
-        "age": "3–6",
-        "min": 2,
-        "pop": 0,
-        "title": {
-            "en": "The Firefly Night Light",
-            "km": "ពន្លឺតូចៗនៃរាត្រី",
-            "zh": "萤火虫小夜灯"
-        },
-        "text": {
-            "en": [
-                "Nok was afraid of the dark. “I can’t see anything,” she whispered.",
-                "A firefly floated over. “I will be your night light,” it said, glowing softly.",
-                "Nok watched the little light dance until her eyes grew heavy. The dark was not so scary after all."
-            ]
-        },
-        "m": {
-            "en": "Even a tiny light can chase fear away."
-        },
-        "v": [
-            [
-                "firefly",
-                "an insect that glows at night"
-            ],
-            [
-                "dark",
-                "without light"
-            ]
-        ],
-        "qz": {
-            "q": "Who helped Nok?",
-            "o": [
-                "A bird",
-                "A cat",
-                "A firefly"
-            ],
-            "a": 2
-        }
-    }
+ {
+  "id": "moon-rabbit",
+  "e": "🐰",
+  "c": [
+   "#DEF0E9",
+   "#bfe3da"
+  ],
+  "cat": "bedtime",
+  "age": "3–6",
+  "min": 2,
+  "pop": 1,
+  "title": {
+   "en": "The Rabbit and the Moon",
+   "km": "ទន្សាយនិងព្រះច័ន្ទ",
+   "zh": "小兔子和月亮"
+  },
+  "text": {
+   "en": [
+    "Little Rabbit could not sleep. He looked out of his window and saw a big, round moon.",
+    "“Moon, why are you so bright?” he asked. “I share my light so that everyone can feel safe at night,” said the Moon.",
+    "Rabbit smiled. Now he knew that sharing makes the night warm. He closed his eyes and slept well."
+   ],
+   "km": [
+    "ទន្សាយតូចដេកមិនលក់ទេ។ វាក្រឡេកមើលតាមបង្អួច ហើយឃើញព្រះច័ន្ទមូលធំ។",
+    "«ព្រះច័ន្ទអើយ ហេតុអ្វីបានជាអ្នកភ្លឺម្ល៉េះ?» ទន្សាយសួរ។ ព្រះច័ន្ទឆ្លើយថា «ខ្ញុំចែករំលែកពន្លឺ ដើម្បីឲ្យអ្នកគ្រប់គ្នាមានអារម្មណ៍សុវត្ថិភាពនៅពេលយប់»។",
+    "ទន្សាយញញឹម។ ឥឡូវវាដឹងហើយថា ការចែករំលែកធ្វើឲ្យយប់កក់ក្តៅ។ វាបិទភ្នែក ហើយដេកលក់ស្រួល។"
+   ],
+   "zh": [
+    "小兔子睡不着。他看着窗外，看见一轮又大又圆的月亮。",
+    "“月亮，你为什么这么亮？”他问。月亮说：“我分享光亮，让大家在夜里都感到安全。”",
+    "小兔子笑了。他明白了，分享会让夜晚变得温暖。他闭上眼睛，睡得很香。"
+   ]
+  },
+  "m": {
+   "en": "Sharing makes the world warmer.",
+   "km": "ការចែករំលែកធ្វើឲ្យពិភពលោកកក់ក្តៅជាងមុន។",
+   "zh": "分享让世界更温暖。"
+  },
+  "v": [
+   [
+    "bright",
+    "giving a lot of light"
+   ],
+   [
+    "share",
+    "to give some to others"
+   ]
+  ],
+  "qz": {
+   "q": "Why is the Moon so bright?",
+   "o": [
+    "To be seen by everyone",
+    "To share light so everyone feels safe",
+    "To scare the rabbit"
+   ],
+   "a": 1
+  },
+  "d": "A sleepless rabbit asks the Moon why it shines so bright.",
+  "tg": "Sharing"
+ },
+ {
+  "id": "tiny-turtle",
+  "e": "🐢",
+  "c": [
+   "#fdf0cf",
+   "#f6dc9a"
+  ],
+  "cat": "animals",
+  "age": "4–7",
+  "min": 2,
+  "pop": 1,
+  "title": {
+   "en": "Tiny Turtle and the River",
+   "km": "អណ្តើកតូចនិងទន្លេ",
+   "zh": "小乌龟和大河"
+  },
+  "text": {
+   "en": [
+    "Tiny Turtle wanted to cross the wide river to see the sunny hill on the other side. The river looked very big.",
+    "“I can’t swim that far,” sighed Tiny Turtle. A friendly duck said, “Take one small paddle at a time, and I will swim beside you.”",
+    "Paddle by paddle, Tiny Turtle reached the other side. He learned that big journeys are made of small steps."
+   ]
+  },
+  "m": {
+   "en": "Big goals are reached one small step at a time."
+  },
+  "v": [
+   [
+    "wide",
+    "far from one side to the other"
+   ],
+   [
+    "paddle",
+    "to push water with your legs or arms"
+   ]
+  ],
+  "qz": {
+   "q": "How did Tiny Turtle cross the river?",
+   "o": [
+    "By flying",
+    "One paddle at a time",
+    "By sleeping"
+   ],
+   "a": 1
+  },
+  "d": "A tiny turtle finds a way to cross a very big river.",
+  "tg": "Perseverance"
+ },
+ {
+  "id": "magic-seed",
+  "e": "🌱",
+  "c": [
+   "#e4f5d8",
+   "#c3e6a8"
+  ],
+  "cat": "fairy",
+  "age": "5–8",
+  "min": 3,
+  "pop": 0,
+  "title": {
+   "en": "The Magic Seed",
+   "km": "គ្រាប់ពូជវេទមន្ត",
+   "zh": "神奇的种子"
+  },
+  "text": {
+   "en": [
+    "A little fairy gave Mina a tiny seed. “Be kind to it, and it will grow something wonderful,” she whispered.",
+    "Every day Mina gave the seed water, sunshine and a gentle song. Weeks passed, but nothing seemed to happen.",
+    "One morning a golden flower opened, and butterflies danced around it. Mina smiled. Patience and kindness had made magic."
+   ]
+  },
+  "m": {
+   "en": "Patience and kindness help good things grow."
+  },
+  "v": [
+   [
+    "seed",
+    "the tiny start of a plant"
+   ],
+   [
+    "patience",
+    "waiting calmly"
+   ]
+  ],
+  "qz": {
+   "q": "What made the seed grow?",
+   "o": [
+    "A loud noise",
+    "Water, sunshine and kindness",
+    "A bigger pot"
+   ],
+   "a": 1
+  },
+  "d": "A fairy’s tiny seed grows into something wonderful with patience and care.",
+  "tg": "Patience"
+ },
+ {
+  "id": "treasure-map",
+  "e": "🗺️",
+  "c": [
+   "#d9ecff",
+   "#b5d6f7"
+  ],
+  "cat": "adventure",
+  "age": "6–10",
+  "min": 3,
+  "pop": 0,
+  "title": {
+   "en": "The Treasure Map",
+   "km": "ផែនទីកំណប់",
+   "zh": "藏宝图"
+  },
+  "text": {
+   "en": [
+    "Sam and his sister Lina found an old map under the stairs. A red X marked a spot near the big oak tree.",
+    "They followed the path past the pond and over the little bridge, helping each other at every step.",
+    "Under the oak they found a box of old books. “The real treasure,” laughed Lina, “is stories, and finding them together.”"
+   ]
+  },
+  "m": {
+   "en": "Working together makes every adventure better."
+  },
+  "v": [
+   [
+    "map",
+    "a drawing that shows where places are"
+   ],
+   [
+    "treasure",
+    "something very special"
+   ]
+  ],
+  "qz": {
+   "q": "What did they find under the oak tree?",
+   "o": [
+    "Gold coins",
+    "A box of old books",
+    "A sleeping cat"
+   ],
+   "a": 1
+  },
+  "d": "Two siblings follow an old map and find a treasure that is not gold.",
+  "tg": "Teamwork"
+ },
+ {
+  "id": "count-stars",
+  "e": "🦉",
+  "c": [
+   "#e6dcf7",
+   "#cdbbee"
+  ],
+  "cat": "learning",
+  "age": "3–6",
+  "min": 2,
+  "pop": 1,
+  "title": {
+   "en": "Counting Stars with Owl",
+   "km": "រាប់ផ្កាយជាមួយទីទុយ",
+   "zh": "和猫头鹰数星星"
+  },
+  "text": {
+   "en": [
+    "Owl sat on a branch and looked up at the night sky. “Let’s count the stars together,” he said.",
+    "Three stars twinkled near the moon. Two more shone over the hills. “How many is that?” asked Owl. “Five!” cried the little mouse.",
+    "They counted until the sky turned pink. Counting together was fun, and the night did not feel lonely."
+   ]
+  },
+  "m": {
+   "en": "Counting is more fun when we do it together."
+  },
+  "v": [
+   [
+    "twinkle",
+    "to shine with tiny flashes"
+   ],
+   [
+    "branch",
+    "a part of a tree that grows out"
+   ]
+  ],
+  "qz": {
+   "q": "How many stars did they count in total?",
+   "o": [
+    "Three",
+    "Five",
+    "Ten"
+   ],
+   "a": 1
+  },
+  "d": "Owl and a little mouse count the stars until the sky turns pink.",
+  "tg": "Counting"
+ },
+ {
+  "id": "dragon-tea",
+  "e": "🐉",
+  "c": [
+   "#e4f5d8",
+   "#c3e6a8"
+  ],
+  "cat": "fairy",
+  "age": "4–7",
+  "min": 3,
+  "pop": 1,
+  "title": {
+   "en": "The Dragon Who Loved Tea",
+   "km": "នាគដែលចូលចិត្តតែ",
+   "zh": "爱喝茶的小龙"
+  },
+  "text": {
+   "en": [
+    "Little Dragon was shy about his fire. Whenever he sneezed, sparks flew and the villagers ran away.",
+    "One day a kind girl named Sopha offered him a warm cup of tea. “Tea is gentle,” she smiled. “Maybe fire can be gentle too.”",
+    "Dragon learned to puff small, warm breaths that lit the village lanterns. Soon everyone welcomed him."
+   ]
+  },
+  "m": {
+   "en": "Being gentle with our gifts helps everyone."
+  },
+  "v": [
+   [
+    "shy",
+    "nervous around others"
+   ],
+   [
+    "lantern",
+    "a light you can carry"
+   ]
+  ],
+  "qz": {
+   "q": "How did Dragon help the village?",
+   "o": [
+    "He lit the lanterns with warm breaths",
+    "He ate all the tea",
+    "He flew away"
+   ],
+   "a": 0
+  },
+  "d": "A shy dragon learns that fire can be as gentle as a cup of tea.",
+  "tg": "Gentleness"
+ },
+ {
+  "id": "cloud-castle",
+  "e": "☁️",
+  "c": [
+   "#fde3ee",
+   "#f6bfd6"
+  ],
+  "cat": "fairy",
+  "age": "5–8",
+  "min": 3,
+  "pop": 0,
+  "title": {
+   "en": "The Castle in the Clouds",
+   "km": "ប្រាសាទលើពពក",
+   "zh": "云端的城堡"
+  },
+  "text": {
+   "en": [
+    "Every night Princess Lina saw a shining castle in the clouds. “I want to visit it,” she said. A friendly wind whispered, “Follow me.”",
+    "The wind lifted her on a soft cloud. Inside the castle, the stars were busy polishing themselves. “We shine for those who look up,” they said.",
+    "Lina returned home before sunrise. Whenever she felt small, she looked up and remembered she was part of something big and bright."
+   ]
+  },
+  "m": {
+   "en": "Look up: even small things can shine."
+  },
+  "v": [
+   [
+    "polish",
+    "to rub until shiny"
+   ],
+   [
+    "whisper",
+    "to speak very quietly"
+   ]
+  ],
+  "qz": {
+   "q": "What were the stars doing?",
+   "o": [
+    "Playing hide and seek",
+    "Polishing themselves to shine",
+    "Sleeping"
+   ],
+   "a": 1
+  },
+  "d": "A princess follows the wind to a castle where the stars shine.",
+  "tg": "Wonder"
+ },
+ {
+  "id": "wishing-well",
+  "e": "⛲",
+  "c": [
+   "#e9e2fb",
+   "#cfc2f2"
+  ],
+  "cat": "fairy",
+  "age": "5–8",
+  "min": 3,
+  "pop": 0,
+  "title": {
+   "en": "The Wishing Well",
+   "km": "អណ្តូងសុំពរ",
+   "zh": "许愿井"
+  },
+  "text": {
+   "en": [
+    "At the edge of the village was an old wishing well. People tossed coins and wished for toys and sweets.",
+    "A boy named Dara wished instead for his sick neighbour to feel better. He carried her soup every day.",
+    "The well glowed softly. The best wishes, it seemed, come true when we help them along."
+   ]
+  },
+  "m": {
+   "en": "The best wishes come true when we help."
+  },
+  "v": [
+   [
+    "wish",
+    "something you hope for"
+   ],
+   [
+    "neighbour",
+    "someone who lives near you"
+   ]
+  ],
+  "qz": {
+   "q": "How did Dara help his neighbour?",
+   "o": [
+    "He bought toys",
+    "He threw more coins",
+    "He carried soup every day"
+   ],
+   "a": 2
+  },
+  "d": "A boy uses his wish to help a neighbour, not himself.",
+  "tg": "Helping others"
+ },
+ {
+  "id": "frog-lily",
+  "e": "🐸",
+  "c": [
+   "#fdf0cf",
+   "#f6dc9a"
+  ],
+  "cat": "animals",
+  "age": "3–6",
+  "min": 2,
+  "pop": 0,
+  "title": {
+   "en": "The Frog and the Lily Pad",
+   "km": "កង្កែបនិងស្លឹកឈូក",
+   "zh": "青蛙和荷叶"
+  },
+  "text": {
+   "en": [
+    "A little frog had a lily pad as his boat. “Plop!” went the water when he jumped.",
+    "A storm came and the wind pushed the pad far away. Frog held on tight and sang a brave song.",
+    "When the sun returned, he floated home, singing. Even storms pass, he thought."
+   ]
+  },
+  "m": {
+   "en": "Storms pass, and brave hearts keep singing."
+  },
+  "v": [
+   [
+    "lily pad",
+    "a big floating leaf"
+   ],
+   [
+    "brave",
+    "not giving up when scared"
+   ]
+  ],
+  "qz": {
+   "q": "What did Frog do in the storm?",
+   "o": [
+    "Held on and sang a brave song",
+    "Hid underwater",
+    "Ran away"
+   ],
+   "a": 0
+  },
+  "d": "A little frog rides out a storm on his lily pad boat.",
+  "tg": "Bravery"
+ },
+ {
+  "id": "sleepy-bear",
+  "e": "🐻",
+  "c": [
+   "#e1f1da",
+   "#bfe0aa"
+  ],
+  "cat": "animals",
+  "age": "3–6",
+  "min": 2,
+  "pop": 1,
+  "title": {
+   "en": "The Bear Who Could Not Wake Up",
+   "km": "ខ្លាឃ្មុំដែលក្រោកមិនកើត",
+   "zh": "醒不过来的小熊"
+  },
+  "text": {
+   "en": [
+    "Winter was over, but Little Bear kept sleeping. The birds sang, but he only snored.",
+    "A tiny bee buzzed in his ear. “Spring is here! The flowers are waiting!” Bear opened one sleepy eye.",
+    "He stretched, yawned, and followed the bee to a field of flowers. Spring was worth waking up for."
+   ]
+  },
+  "m": {
+   "en": "New days bring new things to enjoy."
+  },
+  "v": [
+   [
+    "snore",
+    "a noisy sound when sleeping"
+   ],
+   [
+    "stretch",
+    "to make your body long"
+   ]
+  ],
+  "qz": {
+   "q": "Who woke up Bear?",
+   "o": [
+    "The wind",
+    "A bee",
+    "A bird"
+   ],
+   "a": 1
+  },
+  "d": "A bee wakes a sleepy bear to enjoy the first day of spring.",
+  "tg": "New beginnings"
+ },
+ {
+  "id": "elephant-rain",
+  "e": "🐘",
+  "c": [
+   "#e6eefc",
+   "#c4d6f5"
+  ],
+  "cat": "animals",
+  "age": "4–7",
+  "min": 2,
+  "pop": 0,
+  "title": {
+   "en": "Ellie Elephant and the Rain",
+   "km": "ដំរីនិងភ្លៀង",
+   "zh": "大象艾莉和雨"
+  },
+  "text": {
+   "en": [
+    "Ellie Elephant loved to splash. When the rain finally came after a long dry season, she danced.",
+    "She used her trunk like a fountain and sprayed her friends. The monkeys giggled and the birds took a shower.",
+    "Soon the river was full again. Everyone shared the water, and no one was thirsty."
+   ]
+  },
+  "m": {
+   "en": "Sharing water, and joy, makes everyone happy."
+  },
+  "v": [
+   [
+    "trunk",
+    "an elephant’s long nose"
+   ],
+   [
+    "thirsty",
+    "needing water"
+   ]
+  ],
+  "qz": {
+   "q": "What did Ellie use her trunk for?",
+   "o": [
+    "Carrying logs",
+    "Playing a drum",
+    "Spraying water like a fountain"
+   ],
+   "a": 2
+  },
+  "d": "Ellie splashes in the first rain and shares it with everyone.",
+  "tg": "Sharing"
+ },
+ {
+  "id": "jungle-bridge",
+  "e": "🌉",
+  "c": [
+   "#d9ecff",
+   "#b5d6f7"
+  ],
+  "cat": "adventure",
+  "age": "6–10",
+  "min": 3,
+  "pop": 1,
+  "title": {
+   "en": "The Bridge Over the Jungle",
+   "km": "ស្ពានលើព្រៃ",
+   "zh": "丛林上的桥"
+  },
+  "text": {
+   "en": [
+    "Mia and her cousin Rith had to cross a swaying rope bridge to reach the waterfall.",
+    "Halfway across, Mia froze. “Don’t look down,” said Rith. “Look at me, and take one step at a time.”",
+    "They reached the other side and cheered. The waterfall sparkled, and Mia’s fear felt very small."
+   ]
+  },
+  "m": {
+   "en": "Courage grows when we take one step at a time."
+  },
+  "v": [
+   [
+    "sway",
+    "to move gently from side to side"
+   ],
+   [
+    "courage",
+    "being brave when afraid"
+   ]
+  ],
+  "qz": {
+   "q": "What did Rith tell Mia to do?",
+   "o": [
+    "Take one step at a time",
+    "Run fast",
+    "Turn back"
+   ],
+   "a": 0
+  },
+  "d": "Two cousins cross a swaying bridge one step at a time.",
+  "tg": "Courage"
+ },
+ {
+  "id": "boat-to-island",
+  "e": "⛵",
+  "c": [
+   "#d7f2ee",
+   "#a9e0d8"
+  ],
+  "cat": "adventure",
+  "age": "6–10",
+  "min": 3,
+  "pop": 0,
+  "title": {
+   "en": "The Boat to Secret Island",
+   "km": "ទូកទៅកោះសម្ងាត់",
+   "zh": "开往秘密岛的船"
+  },
+  "text": {
+   "en": [
+    "Captain Nari had a small blue boat and a big wish: to find Secret Island.",
+    "She sailed past whales and rainbow fish. When the fog came, she listened to the waves and kept going.",
+    "At last she saw palm trees. On the sand was a sign: “Welcome, brave sailor.” She had found it by never giving up."
+   ]
+  },
+  "m": {
+   "en": "Never giving up helps dreams come true."
+  },
+  "v": [
+   [
+    "fog",
+    "thick cloud near the ground or sea"
+   ],
+   [
+    "sailor",
+    "a person who travels by boat"
+   ]
+  ],
+  "qz": {
+   "q": "What did Nari do in the fog?",
+   "o": [
+    "Fell asleep",
+    "Listened to the waves and kept going",
+    "Went home"
+   ],
+   "a": 1
+  },
+  "d": "A small blue boat sails through fog to find Secret Island.",
+  "tg": "Never giving up"
+ },
+ {
+  "id": "mountain-lantern",
+  "e": "🏔️",
+  "c": [
+   "#e8e4d8",
+   "#d3cbb2"
+  ],
+  "cat": "adventure",
+  "age": "7–10",
+  "min": 3,
+  "pop": 0,
+  "title": {
+   "en": "The Lantern on the Mountain",
+   "km": "ចង្កៀងលើភ្នំ",
+   "zh": "山上的灯笼"
+  },
+  "text": {
+   "en": [
+    "Every evening, old Grandpa Chan lit a lantern on the mountain path so travelers would not get lost.",
+    "One night a storm blew it out. His grandson Vuth climbed up in the rain and lit it again with a small match.",
+    "The next morning, grateful travelers brought bread. Vuth learned that small lights guide many people."
+   ]
+  },
+  "m": {
+   "en": "A small light can guide many people."
+  },
+  "v": [
+   [
+    "traveler",
+    "a person on a journey"
+   ],
+   [
+    "grateful",
+    "feeling thankful"
+   ]
+  ],
+  "qz": {
+   "q": "Why did Vuth climb the mountain?",
+   "o": [
+    "To play",
+    "To find food",
+    "To light the lantern again"
+   ],
+   "a": 2
+  },
+  "d": "A boy relights the mountain lantern in the middle of a storm.",
+  "tg": "Kindness"
+ },
+ {
+  "id": "shapes-fox",
+  "e": "🦊",
+  "c": [
+   "#e6dcf7",
+   "#cdbbee"
+  ],
+  "cat": "learning",
+  "age": "3–6",
+  "min": 2,
+  "pop": 0,
+  "title": {
+   "en": "Fox Finds the Shapes",
+   "km": "កញ្ជ្រោងស្វែងរករូបរាង",
+   "zh": "狐狸找形状"
+  },
+  "text": {
+   "en": [
+    "Fox went for a walk to find shapes. “A circle!” he said, pointing to the sun.",
+    "He saw a square window, a triangle roof and a rectangle door. Each shape was part of a little house.",
+    "Fox drew them all in the sand. A circle, a square, a triangle: shapes are everywhere!"
+   ]
+  },
+  "m": {
+   "en": "Shapes are all around us."
+  },
+  "v": [
+   [
+    "triangle",
+    "a shape with three sides"
+   ],
+   [
+    "rectangle",
+    "a shape with four sides, two of them long"
+   ]
+  ],
+  "qz": {
+   "q": "What shape is the sun?",
+   "o": [
+    "Circle",
+    "Square",
+    "Triangle"
+   ],
+   "a": 0
+  },
+  "d": "A curious fox finds circles, squares and triangles on his walk.",
+  "tg": "Shapes"
+ },
+ {
+  "id": "rainbow-colors",
+  "e": "🌈",
+  "c": [
+   "#ffe6e0",
+   "#f8c3b8"
+  ],
+  "cat": "learning",
+  "age": "4–7",
+  "min": 3,
+  "pop": 1,
+  "title": {
+   "en": "Why the Rainbow Has Colors",
+   "km": "ពណ៌នៃឥន្ទធនូ",
+   "zh": "彩虹的颜色"
+  },
+  "text": {
+   "en": [
+    "After the rain, Pim saw a rainbow. “Why does it have so many colors?” she asked her teacher.",
+    "“Sunlight looks white, but it is made of many colors,” said the teacher. “Raindrops split the light into red, orange, yellow, green, blue and violet.”",
+    "Pim smiled. Now every rainbow felt like a little bit of science magic."
+   ]
+  },
+  "m": {
+   "en": "Curious questions lead to wonderful answers."
+  },
+  "v": [
+   [
+    "rainbow",
+    "an arch of colors in the sky"
+   ],
+   [
+    "split",
+    "to divide into parts"
+   ]
+  ],
+  "qz": {
+   "q": "What splits sunlight into colors?",
+   "o": [
+    "The wind",
+    "Raindrops",
+    "Clouds"
+   ],
+   "a": 1
+  },
+  "d": "Pim asks why a rainbow has so many colors and learns the secret.",
+  "tg": "Curiosity"
+ },
+ {
+  "id": "bee-numbers",
+  "e": "🐝",
+  "c": [
+   "#fff3cf",
+   "#f4dd8f"
+  ],
+  "cat": "learning",
+  "age": "3–6",
+  "min": 2,
+  "pop": 0,
+  "title": {
+   "en": "Bee Counts to Ten",
+   "km": "ឃ្មុំរាប់ដល់ដប់",
+   "zh": "小蜜蜂数到十"
+  },
+  "text": {
+   "en": [
+    "Little Bee flew to the garden. One flower, two flowers, three flowers! She counted every petal.",
+    "Four ladybugs, five butterflies, six snails. The garden was full of friends.",
+    "Seven, eight, nine, ten! Bee counted all the way to ten and buzzed a happy song."
+   ]
+  },
+  "m": {
+   "en": "Counting is fun, one number at a time."
+  },
+  "v": [
+   [
+    "petal",
+    "a soft part of a flower"
+   ],
+   [
+    "buzz",
+    "the sound a bee makes"
+   ]
+  ],
+  "qz": {
+   "q": "How high did Bee count?",
+   "o": [
+    "Five",
+    "Twenty",
+    "Ten"
+   ],
+   "a": 2
+  },
+  "d": "A busy bee counts flowers, friends and petals up to ten.",
+  "tg": "Numbers"
+ },
+ {
+  "id": "sleepy-star",
+  "e": "⭐",
+  "c": [
+   "#DEF0E9",
+   "#bfe3da"
+  ],
+  "cat": "bedtime",
+  "age": "3–6",
+  "min": 2,
+  "pop": 1,
+  "title": {
+   "en": "The Star Who Wanted a Nap",
+   "km": "ផ្កាយដែលចង់គេង",
+   "zh": "想睡觉的小星星"
+  },
+  "text": {
+   "en": [
+    "Little Star was tired. “All night I shine,” she yawned. “When can I rest?”",
+    "The Moon smiled. “Rest during the day, when the sun shines for us.” Star curled up inside a soft cloud.",
+    "Now every night she wakes up fresh and sparkles brightly for children who are falling asleep."
+   ]
+  },
+  "m": {
+   "en": "Rest helps us shine."
+  },
+  "v": [
+   [
+    "yawn",
+    "to open your mouth wide when sleepy"
+   ],
+   [
+    "sparkle",
+    "to shine with tiny flashes"
+   ]
+  ],
+  "qz": {
+   "q": "Where did Star rest?",
+   "o": [
+    "In a soft cloud",
+    "In the sea",
+    "In a tree"
+   ],
+   "a": 0
+  },
+  "d": "A tired little star finds a soft cloud to rest in.",
+  "tg": "Rest"
+ },
+ {
+  "id": "lullaby-whale",
+  "e": "🐋",
+  "c": [
+   "#e0e4f8",
+   "#bcc5ee"
+  ],
+  "cat": "bedtime",
+  "age": "3–6",
+  "min": 2,
+  "pop": 0,
+  "title": {
+   "en": "The Whale’s Lullaby",
+   "km": "បទចម្រៀងរបស់ត្រីបាឡែន",
+   "zh": "鲸鱼的摇篮曲"
+  },
+  "text": {
+   "en": [
+    "Far under the sea, a big blue whale sang a slow, soft song.",
+    "The fish stopped swimming. The turtles closed their eyes. Even the waves became quiet.",
+    "The whale’s lullaby floated up to the shore, and the children by the sea fell fast asleep."
+   ]
+  },
+  "m": {
+   "en": "A gentle song brings peaceful dreams."
+  },
+  "v": [
+   [
+    "lullaby",
+    "a soft song for sleep"
+   ],
+   [
+    "shore",
+    "the land next to the sea"
+   ]
+  ],
+  "qz": {
+   "q": "What did the whale sing?",
+   "o": [
+    "A birthday song",
+    "A lullaby",
+    "A loud rock song"
+   ],
+   "a": 1
+  },
+  "d": "A gentle whale song carries the whole sea to sleep.",
+  "tg": "Calm"
+ },
+ {
+  "id": "night-firefly",
+  "e": "✨",
+  "c": [
+   "#e9e0f4",
+   "#cdbde6"
+  ],
+  "cat": "bedtime",
+  "age": "3–6",
+  "min": 2,
+  "pop": 0,
+  "title": {
+   "en": "The Firefly Night Light",
+   "km": "ពន្លឺតូចៗនៃរាត្រី",
+   "zh": "萤火虫小夜灯"
+  },
+  "text": {
+   "en": [
+    "Nok was afraid of the dark. “I can’t see anything,” she whispered.",
+    "A firefly floated over. “I will be your night light,” it said, glowing softly.",
+    "Nok watched the little light dance until her eyes grew heavy. The dark was not so scary after all."
+   ]
+  },
+  "m": {
+   "en": "Even a tiny light can chase fear away."
+  },
+  "v": [
+   [
+    "firefly",
+    "an insect that glows at night"
+   ],
+   [
+    "dark",
+    "without light"
+   ]
+  ],
+  "qz": {
+   "q": "Who helped Nok?",
+   "o": [
+    "A bird",
+    "A cat",
+    "A firefly"
+   ],
+   "a": 2
+  },
+  "d": "A small firefly helps a girl feel safe in the dark.",
+  "tg": "Comfort"
+ }
 ]
