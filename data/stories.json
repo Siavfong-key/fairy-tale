@@ -56,8 +56,56 @@
    ],
    "a": 1
   },
-  "d": "A sleepless rabbit asks the Moon why it shines so bright.",
-  "tg": "Sharing"
+  "d": {
+   "en": "A sleepless rabbit asks the Moon why it shines so bright.",
+   "km": "ទន្សាយដែលដេកមិនលក់ សួរព្រះច័ន្ទថា ហេតុអ្វីបានជាភ្លឺម្ល៉េះ។",
+   "zh": "睡不着的小兔子问月亮为什么这么亮。"
+  },
+  "tg": {
+   "en": "Sharing",
+   "km": "ការចែករំលែក",
+   "zh": "分享"
+  },
+  "vl": {
+   "km": [
+    [
+     "ភ្លឺ",
+     "ផ្តល់ពន្លឺច្រើន"
+    ],
+    [
+     "ចែករំលែក",
+     "ឲ្យអ្វីមួយដល់អ្នកដទៃ"
+    ]
+   ],
+   "zh": [
+    [
+     "明亮",
+     "发出很多光"
+    ],
+    [
+     "分享",
+     "把一部分给别人"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "ហេតុអ្វីបានជាព្រះច័ន្ទភ្លឺម្ល៉េះ?",
+    "o": [
+     "ដើម្បីឲ្យគេមើលឃើញ",
+     "ដើម្បីចែករំលែកពន្លឺ ឲ្យអ្នកគ្រប់គ្នាមានអារម្មណ៍សុវត្ថិភាព",
+     "ដើម្បីធ្វើឲ្យទន្សាយភ័យ"
+    ]
+   },
+   "zh": {
+    "q": "月亮为什么这么亮？",
+    "o": [
+     "为了让大家都看见",
+     "为了分享光亮，让大家感到安全",
+     "为了吓唬小兔子"
+    ]
+   }
+  }
  },
  {
   "id": "tiny-turtle",
@@ -80,10 +128,22 @@
     "Tiny Turtle wanted to cross the wide river to see the sunny hill on the other side. The river looked very big.",
     "“I can’t swim that far,” sighed Tiny Turtle. A friendly duck said, “Take one small paddle at a time, and I will swim beside you.”",
     "Paddle by paddle, Tiny Turtle reached the other side. He learned that big journeys are made of small steps."
+   ],
+   "km": [
+    "អណ្តើកតូចចង់ឆ្លងទន្លេធំទូលាយ ដើម្បីទៅមើលភ្នំដែលមានពន្លឺថ្ងៃនៅត្រើយម្ខាង។ ទន្លេនោះមើលទៅធំណាស់។",
+    "«ខ្ញុំហែលទឹកឆ្ងាយម្ល៉េះមិនបានទេ» អណ្តើកតូចដកដង្ហើមធំ។ ទាមួយក្បាលដែលរួសរាយរាក់ទាក់និយាយថា «ចូរចែវម្តងតិចៗ ហើយខ្ញុំនឹងហែលនៅក្បែរអ្នក»។",
+    "ចែវម្តងមួយៗ អណ្តើកតូចក៏ទៅដល់ត្រើយម្ខាង។ វាបានរៀនថា ដំណើរធំៗ កើតឡើងពីជំហានតូចៗ។"
+   ],
+   "zh": [
+    "小乌龟想游过宽宽的河，去看对岸阳光明媚的小山。河看起来好大。",
+    "“我游不了那么远，”小乌龟叹了口气。一只友好的鸭子说：“一次划一小下，我会在你身边游。”",
+    "小乌龟一下一下地划，终于到了对岸。他明白了：大旅程是由小步子组成的。"
    ]
   },
   "m": {
-   "en": "Big goals are reached one small step at a time."
+   "en": "Big goals are reached one small step at a time.",
+   "km": "គោលដៅធំៗ សម្រេចបានដោយជំហានតូចៗម្តងមួយៗ។",
+   "zh": "大目标要一小步一小步地实现。"
   },
   "v": [
    [
@@ -104,8 +164,56 @@
    ],
    "a": 1
   },
-  "d": "A tiny turtle finds a way to cross a very big river.",
-  "tg": "Perseverance"
+  "d": {
+   "en": "A tiny turtle finds a way to cross a very big river.",
+   "km": "អណ្តើកតូចរកវិធីឆ្លងទន្លេដ៏ធំមួយ។",
+   "zh": "小乌龟想办法渡过一条大河。"
+  },
+  "tg": {
+   "en": "Perseverance",
+   "km": "ការព្យាយាម",
+   "zh": "坚持"
+  },
+  "vl": {
+   "km": [
+    [
+     "ធំទូលាយ",
+     "ឆ្ងាយពីផ្នែកម្ខាងទៅម្ខាង"
+    ],
+    [
+     "ចែវ",
+     "ច្រានទឹកដោយជើង ឬដៃ"
+    ]
+   ],
+   "zh": [
+    [
+     "宽",
+     "从一边到另一边很远"
+    ],
+    [
+     "划",
+     "用腿或手拨水"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "អណ្តើកតូចឆ្លងទន្លេដោយរបៀបណា?",
+    "o": [
+     "ដោយការហោះ",
+     "ចែវម្តងមួយៗ",
+     "ដោយការដេកលក់"
+    ]
+   },
+   "zh": {
+    "q": "小乌龟是怎样过河的？",
+    "o": [
+     "飞过去",
+     "一下一下地划",
+     "睡过去"
+    ]
+   }
+  }
  },
  {
   "id": "magic-seed",
@@ -128,10 +236,22 @@
     "A little fairy gave Mina a tiny seed. “Be kind to it, and it will grow something wonderful,” she whispered.",
     "Every day Mina gave the seed water, sunshine and a gentle song. Weeks passed, but nothing seemed to happen.",
     "One morning a golden flower opened, and butterflies danced around it. Mina smiled. Patience and kindness had made magic."
+   ],
+   "km": [
+    "ទេវតាតូចម្នាក់ឲ្យគ្រាប់ពូជតូចមួយដល់មីណា។ នាងខ្សឹបថា «សូមមានចិត្តល្អចំពោះវា នោះវានឹងដុះជាអ្វីដែលអស្ចារ្យ»។",
+    "រាល់ថ្ងៃ មីណាផ្តល់ទឹក ពន្លឺថ្ងៃ និងចម្រៀងទន់ភ្លន់ដល់គ្រាប់ពូជ។ ច្រើនសប្តាហ៍កន្លងផុតទៅ ប៉ុន្តែហាក់ដូចជាគ្មានអ្វីកើតឡើងទេ។",
+    "ព្រឹកមួយ ផ្កាមាសមួយបានរីក ហើយមេអំបៅរាំជុំវិញវា។ មីណាញញឹម។ ការអត់ធ្មត់ និងចិត្តល្អបានបង្កើតភាពអស្ចារ្យ។"
+   ],
+   "zh": [
+    "一位小仙女给了米娜一粒小种子。“好好对它，它会长出美妙的东西，”她轻声说。",
+    "米娜每天给种子浇水、晒太阳，还唱轻轻的歌。好几个星期过去了，似乎什么也没发生。",
+    "一天早晨，一朵金色的花开了，蝴蝶围着它跳舞。米娜笑了。耐心和善良创造了魔法。"
    ]
   },
   "m": {
-   "en": "Patience and kindness help good things grow."
+   "en": "Patience and kindness help good things grow.",
+   "km": "ការអត់ធ្មត់ និងចិត្តល្អ ជួយឲ្យរបស់ល្អៗលូតលាស់។",
+   "zh": "耐心和善良让美好的事物生长。"
   },
   "v": [
    [
@@ -152,8 +272,56 @@
    ],
    "a": 1
   },
-  "d": "A fairy’s tiny seed grows into something wonderful with patience and care.",
-  "tg": "Patience"
+  "d": {
+   "en": "A fairy’s tiny seed grows into something wonderful with patience and care.",
+   "km": "គ្រាប់ពូជតូចរបស់ទេវតា ដុះជាអ្វីអស្ចារ្យ ដោយការអត់ធ្មត់ និងការថែទាំ។",
+   "zh": "仙女给的小种子，在耐心和照料下长成了美好的事物。"
+  },
+  "tg": {
+   "en": "Patience",
+   "km": "ការអត់ធ្មត់",
+   "zh": "耐心"
+  },
+  "vl": {
+   "km": [
+    [
+     "គ្រាប់ពូជ",
+     "ការចាប់ផ្តើមតូចតាចនៃរុក្ខជាតិ"
+    ],
+    [
+     "ការអត់ធ្មត់",
+     "ការរង់ចាំដោយស្ងប់ស្ងាត់"
+    ]
+   ],
+   "zh": [
+    [
+     "种子",
+     "植物小小的开始"
+    ],
+    [
+     "耐心",
+     "平静地等待"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "អ្វីធ្វើឲ្យគ្រាប់ពូជដុះ?",
+    "o": [
+     "សំឡេងខ្លាំងៗ",
+     "ទឹក ពន្លឺថ្ងៃ និងចិត្តល្អ",
+     "ឆ្នាំងធំជាង"
+    ]
+   },
+   "zh": {
+    "q": "是什么让种子长大？",
+    "o": [
+     "很大的噪音",
+     "水、阳光和善良",
+     "更大的花盆"
+    ]
+   }
+  }
  },
  {
   "id": "treasure-map",
@@ -176,10 +344,22 @@
     "Sam and his sister Lina found an old map under the stairs. A red X marked a spot near the big oak tree.",
     "They followed the path past the pond and over the little bridge, helping each other at every step.",
     "Under the oak they found a box of old books. “The real treasure,” laughed Lina, “is stories, and finding them together.”"
+   ],
+   "km": [
+    "សាំ និងប្អូនស្រីឈ្មោះលីណា បានរកឃើញផែនទីចាស់មួយនៅក្រោមជណ្តើរ។ សញ្ញា X ពណ៌ក្រហមចង្អុលទៅកន្លែងមួយក្បែរដើមអូកធំ។",
+    "ពួកគេដើរតាមផ្លូវកាត់ក្បែរស្រះ ហើយឆ្លងស្ពានតូច ដោយជួយគ្នានៅគ្រប់ជំហាន។",
+    "នៅក្រោមដើមអូក ពួកគេរកឃើញប្រអប់សៀវភៅចាស់ៗ។ លីណាសើចថា «កំណប់ពិតប្រាកដ គឺរឿងនិទាន និងការរកឃើញវាជាមួយគ្នា»។"
+   ],
+   "zh": [
+    "山姆和妹妹莉娜在楼梯下发现了一张旧地图。一个红色的X标出了大橡树旁的一个地方。",
+    "他们沿着小路走过池塘，又走过小桥，每一步都互相帮助。",
+    "在橡树下，他们找到一箱旧书。莉娜笑着说：“真正的宝藏是故事，还有一起去发现它们。”"
    ]
   },
   "m": {
-   "en": "Working together makes every adventure better."
+   "en": "Working together makes every adventure better.",
+   "km": "ការធ្វើការជាមួយគ្នា ធ្វើឲ្យដំណើរផ្សងព្រេងទាំងអស់កាន់តែល្អ។",
+   "zh": "一起努力，让每次冒险都更美好。"
   },
   "v": [
    [
@@ -200,8 +380,56 @@
    ],
    "a": 1
   },
-  "d": "Two siblings follow an old map and find a treasure that is not gold.",
-  "tg": "Teamwork"
+  "d": {
+   "en": "Two siblings follow an old map and find a treasure that is not gold.",
+   "km": "បងប្អូនពីរនាក់ដើរតាមផែនទីចាស់ ហើយរកឃើញកំណប់ដែលមិនមែនជាមាស។",
+   "zh": "两个兄妹跟着旧地图，找到了不是黄金的宝藏。"
+  },
+  "tg": {
+   "en": "Teamwork",
+   "km": "ការធ្វើការជាក្រុម",
+   "zh": "团队合作"
+  },
+  "vl": {
+   "km": [
+    [
+     "ផែនទី",
+     "គំនូរបង្ហាញកន្លែងនានា"
+    ],
+    [
+     "កំណប់",
+     "អ្វីមួយដែលពិសេសខ្លាំង"
+    ]
+   ],
+   "zh": [
+    [
+     "地图",
+     "显示各个地方位置的图"
+    ],
+    [
+     "宝藏",
+     "非常特别的东西"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើពួកគេរកឃើញអ្វីនៅក្រោមដើមអូក?",
+    "o": [
+     "កាក់មាស",
+     "ប្រអប់សៀវភៅចាស់ៗ",
+     "ឆ្មាកំពុងដេក"
+    ]
+   },
+   "zh": {
+    "q": "他们在橡树下找到了什么？",
+    "o": [
+     "金币",
+     "一箱旧书",
+     "一只睡觉的猫"
+    ]
+   }
+  }
  },
  {
   "id": "count-stars",
@@ -224,10 +452,22 @@
     "Owl sat on a branch and looked up at the night sky. “Let’s count the stars together,” he said.",
     "Three stars twinkled near the moon. Two more shone over the hills. “How many is that?” asked Owl. “Five!” cried the little mouse.",
     "They counted until the sky turned pink. Counting together was fun, and the night did not feel lonely."
+   ],
+   "km": [
+    "ទីទុយអង្គុយលើមែកឈើ ហើយក្រឡេកមើលមេឃពេលយប់។ វាថា «យើងរាប់ផ្កាយជាមួយគ្នាចុះ»។",
+    "ផ្កាយបីដួងបញ្ចេញពន្លឺក្បែរព្រះច័ន្ទ។ ពីរដួងទៀតភ្លឺលើភ្នំ។ ទីទុយសួរថា «សរុបប៉ុន្មាន?» កណ្តុរតូចស្រែកថា «ប្រាំ!»",
+    "ពួកគេរាប់រហូតដល់មេឃប្រែជាពណ៌ផ្កាឈូក។ ការរាប់ជាមួយគ្នាសប្បាយណាស់ ហើយយប់ក៏មិនឯកាទេ។"
+   ],
+   "zh": [
+    "猫头鹰坐在树枝上，抬头看着夜空。“我们一起数星星吧，”他说。",
+    "三颗星星在月亮旁闪烁，另外两颗在山上闪亮。“一共几颗？”猫头鹰问。“五颗！”小老鼠喊道。",
+    "他们一直数到天空变成粉红色。一起数数真有趣，夜晚也不再孤单。"
    ]
   },
   "m": {
-   "en": "Counting is more fun when we do it together."
+   "en": "Counting is more fun when we do it together.",
+   "km": "ការរាប់កាន់តែសប្បាយ នៅពេលយើងធ្វើជាមួយគ្នា។",
+   "zh": "一起数数更有趣。"
   },
   "v": [
    [
@@ -248,8 +488,56 @@
    ],
    "a": 1
   },
-  "d": "Owl and a little mouse count the stars until the sky turns pink.",
-  "tg": "Counting"
+  "d": {
+   "en": "Owl and a little mouse count the stars until the sky turns pink.",
+   "km": "ទីទុយ និងកណ្តុរតូចរាប់ផ្កាយ រហូតដល់មេឃប្រែជាពណ៌ផ្កាឈូក។",
+   "zh": "猫头鹰和小老鼠一起数星星，直到天空变成粉红色。"
+  },
+  "tg": {
+   "en": "Counting",
+   "km": "ការរាប់",
+   "zh": "数数"
+  },
+  "vl": {
+   "km": [
+    [
+     "ភ្លឹបភ្លែតៗ",
+     "ភ្លឺដោយពន្លឺតូចៗរះៗរលត់ៗ"
+    ],
+    [
+     "មែកឈើ",
+     "ផ្នែកនៃដើមឈើដែលលាតចេញមក"
+    ]
+   ],
+   "zh": [
+    [
+     "闪烁",
+     "发出一闪一闪的小光"
+    ],
+    [
+     "树枝",
+     "从树上长出来的部分"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើពួកគេរាប់ផ្កាយបានសរុបប៉ុន្មាន?",
+    "o": [
+     "បី",
+     "ប្រាំ",
+     "ដប់"
+    ]
+   },
+   "zh": {
+    "q": "他们一共数了多少颗星星？",
+    "o": [
+     "三颗",
+     "五颗",
+     "十颗"
+    ]
+   }
+  }
  },
  {
   "id": "dragon-tea",
@@ -272,10 +560,22 @@
     "Little Dragon was shy about his fire. Whenever he sneezed, sparks flew and the villagers ran away.",
     "One day a kind girl named Sopha offered him a warm cup of tea. “Tea is gentle,” she smiled. “Maybe fire can be gentle too.”",
     "Dragon learned to puff small, warm breaths that lit the village lanterns. Soon everyone welcomed him."
+   ],
+   "km": [
+    "នាគតូចខ្មាសអៀនអំពីភ្លើងរបស់វា។ រាល់ពេលវាកណ្តាស់ ផ្កាភ្លើងលោតចេញ ហើយអ្នកភូមិរត់ចេញទាំងអស់។",
+    "ថ្ងៃមួយ ក្មេងស្រីចិត្តល្អឈ្មោះសុផា បានជូនតែក្តៅមួយកែវដល់វា។ នាងញញឹមថា «តែទន់ភ្លន់ ប្រហែលជាភ្លើងក៏អាចទន់ភ្លន់បានដែរ»។",
+    "នាគរៀនផ្លុំខ្យល់ក្តៅតិចៗ ដែលអាចអុជចង្កៀងក្នុងភូមិ។ មិនយូរ អ្នកទាំងអស់ក៏ស្វាគមន៍វា។"
+   ],
+   "zh": [
+    "小龙为自己的火感到害羞。每次他打喷嚏，火星四溅，村民们就吓得跑开。",
+    "一天，一个善良的女孩苏法递给他一杯热茶。她笑着说：“茶是温柔的，也许火也可以很温柔。”",
+    "小龙学会了吹出小小的暖气，点亮村里的灯笼。很快，大家都欢迎他。"
    ]
   },
   "m": {
-   "en": "Being gentle with our gifts helps everyone."
+   "en": "Being gentle with our gifts helps everyone.",
+   "km": "ការទន់ភ្លន់ជាមួយទេពកោសល្យរបស់យើង ជួយអ្នកគ្រប់គ្នា។",
+   "zh": "温柔地使用自己的天赋，能帮助每个人。"
   },
   "v": [
    [
@@ -296,8 +596,56 @@
    ],
    "a": 0
   },
-  "d": "A shy dragon learns that fire can be as gentle as a cup of tea.",
-  "tg": "Gentleness"
+  "d": {
+   "en": "A shy dragon learns that fire can be as gentle as a cup of tea.",
+   "km": "នាគខ្មាសអៀនរៀនថា ភ្លើងអាចទន់ភ្លន់ដូចតែមួយកែវ។",
+   "zh": "害羞的小龙明白了，火也可以像一杯茶一样温柔。"
+  },
+  "tg": {
+   "en": "Gentleness",
+   "km": "ភាពទន់ភ្លន់",
+   "zh": "温柔"
+  },
+  "vl": {
+   "km": [
+    [
+     "ខ្មាសអៀន",
+     "ភ័យ ឬមិនទុកចិត្តនៅចំពោះអ្នកដទៃ"
+    ],
+    [
+     "ចង្កៀង",
+     "ពន្លឺដែលអាចយកទៅជាមួយបាន"
+    ]
+   ],
+   "zh": [
+    [
+     "害羞",
+     "在别人面前紧张"
+    ],
+    [
+     "灯笼",
+     "可以提着走的灯"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើនាគជួយភូមិដោយរបៀបណា?",
+    "o": [
+     "វាអុជចង្កៀងដោយខ្យល់ក្តៅ",
+     "វាផឹកតែទាំងអស់",
+     "វាហោះចេញទៅ"
+    ]
+   },
+   "zh": {
+    "q": "小龙是怎样帮助村子的？",
+    "o": [
+     "用暖气点亮灯笼",
+     "把茶都喝光",
+     "飞走了"
+    ]
+   }
+  }
  },
  {
   "id": "cloud-castle",
@@ -320,10 +668,22 @@
     "Every night Princess Lina saw a shining castle in the clouds. “I want to visit it,” she said. A friendly wind whispered, “Follow me.”",
     "The wind lifted her on a soft cloud. Inside the castle, the stars were busy polishing themselves. “We shine for those who look up,” they said.",
     "Lina returned home before sunrise. Whenever she felt small, she looked up and remembered she was part of something big and bright."
+   ],
+   "km": [
+    "រាល់យប់ ម្ចាស់ក្សត្រីលីណាឃើញប្រាសាទភ្លឺនៅលើពពក។ នាងថា «ខ្ញុំចង់ទៅលេងវា»។ ខ្យល់រួសរាយខ្សឹបថា «តាមខ្ញុំមក»។",
+    "ខ្យល់លើកនាងឡើងលើពពកទន់ៗ។ ក្នុងប្រាសាទ ផ្កាយៗកំពុងរវល់ជូតខ្លួនឲ្យភ្លឺ។ ពួកវាថា «យើងភ្លឺសម្រាប់អ្នកដែលក្រឡេកមើលឡើងលើ»។",
+    "លីណាត្រឡប់មកផ្ទះមុនថ្ងៃរះ។ ពេលណាដែលនាងមានអារម្មណ៍តូចតាច នាងក្រឡេកមើលឡើងលើ ហើយចងចាំថា នាងជាផ្នែកមួយនៃអ្វីដ៏ធំ និងភ្លឺ។"
+   ],
+   "zh": [
+    "每天晚上，莉娜公主都看见云上有一座闪亮的城堡。“我想去看看，”她说。一阵友好的风轻声说：“跟我来。”",
+    "风把她托在一朵软软的云上。城堡里，星星们正忙着擦亮自己。“我们为抬头看的人发光，”它们说。",
+    "莉娜在日出前回到了家。以后每当她觉得自己很渺小，就抬头看看，想起自己是某种宏大而明亮的事物的一部分。"
    ]
   },
   "m": {
-   "en": "Look up: even small things can shine."
+   "en": "Look up: even small things can shine.",
+   "km": "ចូរក្រឡេកមើលឡើងលើ៖ សូម្បីអ្វីតូចៗក៏អាចភ្លឺបាន។",
+   "zh": "抬起头来：再小的东西也能发光。"
   },
   "v": [
    [
@@ -344,8 +704,56 @@
    ],
    "a": 1
   },
-  "d": "A princess follows the wind to a castle where the stars shine.",
-  "tg": "Wonder"
+  "d": {
+   "en": "A princess follows the wind to a castle where the stars shine.",
+   "km": "ម្ចាស់ក្សត្រីតាមខ្យល់ទៅប្រាសាទដែលមានផ្កាយភ្លឺ។",
+   "zh": "公主跟着风，来到一座有星星闪耀的城堡。"
+  },
+  "tg": {
+   "en": "Wonder",
+   "km": "ភាពអស្ចារ្យ",
+   "zh": "奇妙"
+  },
+  "vl": {
+   "km": [
+    [
+     "ជូត",
+     "ត្បុសរហូតភ្លឺរលោង"
+    ],
+    [
+     "ខ្សឹប",
+     "និយាយតិចៗណាស់"
+    ]
+   ],
+   "zh": [
+    [
+     "擦亮",
+     "擦到发亮"
+    ],
+    [
+     "低语",
+     "很轻很轻地说话"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើផ្កាយកំពុងធ្វើអ្វី?",
+    "o": [
+     "លេងលាក់ខ្លួន",
+     "ជូតខ្លួនឲ្យភ្លឺ",
+     "កំពុងដេក"
+    ]
+   },
+   "zh": {
+    "q": "星星们在做什么？",
+    "o": [
+     "玩捉迷藏",
+     "把自己擦亮",
+     "在睡觉"
+    ]
+   }
+  }
  },
  {
   "id": "wishing-well",
@@ -368,10 +776,22 @@
     "At the edge of the village was an old wishing well. People tossed coins and wished for toys and sweets.",
     "A boy named Dara wished instead for his sick neighbour to feel better. He carried her soup every day.",
     "The well glowed softly. The best wishes, it seemed, come true when we help them along."
+   ],
+   "km": [
+    "នៅជាយភូមិ មានអណ្តូងសុំពរចាស់មួយ។ មនុស្សបោះកាក់ ហើយសុំពរចង់បានប្រដាប់ក្មេងលេង និងនំ។",
+    "ក្មេងប្រុសឈ្មោះដារ៉ាបានសុំពរឲ្យអ្នកជិតខាងដែលឈឺ ជាសះស្បើយវិញ។ គាត់យកស៊ុបទៅឲ្យនាងរាល់ថ្ងៃ។",
+    "អណ្តូងនោះភ្លឺស្រាលៗ។ ហាក់ដូចជាពរដ៏ល្អបំផុតក្លាយជាការពិត នៅពេលយើងជួយឲ្យវាសម្រេច។"
+   ],
+   "zh": [
+    "村子边上有一口古老的许愿井。人们投下硬币，许愿要玩具和糖果。",
+    "一个叫达拉的男孩却许愿让生病的邻居好起来。他每天给她送汤。",
+    "井轻轻地发出光。看来，最好的愿望要靠我们帮忙才能实现。"
    ]
   },
   "m": {
-   "en": "The best wishes come true when we help."
+   "en": "The best wishes come true when we help.",
+   "km": "ពរដ៏ល្អបំផុតក្លាយជាការពិត នៅពេលយើងជួយ។",
+   "zh": "最好的愿望，要靠我们的帮助才会实现。"
   },
   "v": [
    [
@@ -392,8 +812,56 @@
    ],
    "a": 2
   },
-  "d": "A boy uses his wish to help a neighbour, not himself.",
-  "tg": "Helping others"
+  "d": {
+   "en": "A boy uses his wish to help a neighbour, not himself.",
+   "km": "ក្មេងប្រុសប្រើពររបស់ខ្លួនដើម្បីជួយអ្នកជិតខាង មិនមែនដើម្បីខ្លួនឯងទេ។",
+   "zh": "男孩把愿望用来帮助邻居，而不是自己。"
+  },
+  "tg": {
+   "en": "Helping others",
+   "km": "ការជួយអ្នកដទៃ",
+   "zh": "帮助他人"
+  },
+  "vl": {
+   "km": [
+    [
+     "សុំពរ",
+     "អ្វីមួយដែលយើងសង្ឃឹមចង់បាន"
+    ],
+    [
+     "អ្នកជិតខាង",
+     "អ្នកដែលរស់នៅក្បែរយើង"
+    ]
+   ],
+   "zh": [
+    [
+     "愿望",
+     "你希望得到的东西"
+    ],
+    [
+     "邻居",
+     "住在你附近的人"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើដារ៉ាជួយអ្នកជិតខាងដោយរបៀបណា?",
+    "o": [
+     "គាត់ទិញប្រដាប់ក្មេងលេង",
+     "គាត់បោះកាក់បន្ថែមទៀត",
+     "គាត់យកស៊ុបទៅឲ្យរាល់ថ្ងៃ"
+    ]
+   },
+   "zh": {
+    "q": "达拉是怎样帮助邻居的？",
+    "o": [
+     "给她买玩具",
+     "多投了些硬币",
+     "每天给她送汤"
+    ]
+   }
+  }
  },
  {
   "id": "frog-lily",
@@ -416,10 +884,22 @@
     "A little frog had a lily pad as his boat. “Plop!” went the water when he jumped.",
     "A storm came and the wind pushed the pad far away. Frog held on tight and sang a brave song.",
     "When the sun returned, he floated home, singing. Even storms pass, he thought."
+   ],
+   "km": [
+    "កង្កែបតូចមានស្លឹកឈូកជាទូករបស់វា។ ពេលវាលោត ទឹកលាន់ឡើងថា «ឆ្លុប!»",
+    "ព្យុះមកដល់ ហើយខ្យល់ច្រានស្លឹកឈូកទៅឆ្ងាយ។ កង្កែបតោងជាប់ណែន ហើយច្រៀងចម្រៀងក្លាហាន។",
+    "ពេលថ្ងៃរះវិញ វាអណ្តែតទៅផ្ទះដោយច្រៀង។ វាគិតថា ព្យុះក៏កន្លងផុតទៅដែរ។"
+   ],
+   "zh": [
+    "小青蛙把一片荷叶当作小船。他一跳，水就发出“扑通”一声。",
+    "暴风雨来了，风把荷叶吹得很远。青蛙紧紧抓住，唱起勇敢的歌。",
+    "太阳重新出来时，他唱着歌漂回了家。他想：再大的风暴也会过去。"
    ]
   },
   "m": {
-   "en": "Storms pass, and brave hearts keep singing."
+   "en": "Storms pass, and brave hearts keep singing.",
+   "km": "ព្យុះកន្លងផុតទៅ ហើយបេះដូងក្លាហានបន្តច្រៀង។",
+   "zh": "风暴会过去，勇敢的心继续歌唱。"
   },
   "v": [
    [
@@ -440,8 +920,56 @@
    ],
    "a": 0
   },
-  "d": "A little frog rides out a storm on his lily pad boat.",
-  "tg": "Bravery"
+  "d": {
+   "en": "A little frog rides out a storm on his lily pad boat.",
+   "km": "កង្កែបតូចឆ្លងកាត់ព្យុះលើទូកស្លឹកឈូករបស់វា។",
+   "zh": "小青蛙坐着荷叶船，熬过了一场暴风雨。"
+  },
+  "tg": {
+   "en": "Bravery",
+   "km": "ភាពក្លាហាន",
+   "zh": "勇敢"
+  },
+  "vl": {
+   "km": [
+    [
+     "ស្លឹកឈូក",
+     "ស្លឹកធំដែលអណ្តែតលើទឹក"
+    ],
+    [
+     "ក្លាហាន",
+     "មិនបោះបង់ពេលភ័យ"
+    ]
+   ],
+   "zh": [
+    [
+     "荷叶",
+     "浮在水面的大叶子"
+    ],
+    [
+     "勇敢",
+     "害怕时也不放弃"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើកង្កែបធ្វើអ្វីពេលមានព្យុះ?",
+    "o": [
+     "តោងជាប់ ហើយច្រៀងចម្រៀងក្លាហាន",
+     "លាក់ខ្លួនក្រោមទឹក",
+     "រត់ចេញ"
+    ]
+   },
+   "zh": {
+    "q": "暴风雨中青蛙做了什么？",
+    "o": [
+     "紧紧抓住，唱起勇敢的歌",
+     "躲到水下",
+     "跑掉了"
+    ]
+   }
+  }
  },
  {
   "id": "sleepy-bear",
@@ -464,10 +992,22 @@
     "Winter was over, but Little Bear kept sleeping. The birds sang, but he only snored.",
     "A tiny bee buzzed in his ear. “Spring is here! The flowers are waiting!” Bear opened one sleepy eye.",
     "He stretched, yawned, and followed the bee to a field of flowers. Spring was worth waking up for."
+   ],
+   "km": [
+    "រដូវរងារបានចប់ហើយ ប៉ុន្តែខ្លាឃ្មុំតូចនៅតែដេក។ សត្វបក្សីច្រៀង ប៉ុន្តែវាគ្រាន់តែស្រមុក។",
+    "ឃ្មុំតូចមួយហើរមកជិតត្រចៀកវា។ «រដូវផ្ការីកមកដល់ហើយ! ផ្កាកំពុងរង់ចាំ!» ខ្លាឃ្មុំបើកភ្នែកងងុយដេកម្ខាង។",
+    "វាលាតដៃជើង ហាវ ហើយតាមឃ្មុំទៅវាលផ្កា។ រដូវផ្ការីកសក្តិសមនឹងភ្ញាក់ឡើង។"
+   ],
+   "zh": [
+    "冬天已经过去，可小熊还在睡觉。小鸟在唱歌，他却只是打呼噜。",
+    "一只小蜜蜂在他耳边嗡嗡叫：“春天来啦！花儿在等你呢！”小熊睁开了一只迷迷糊糊的眼睛。",
+    "他伸了伸懒腰，打了个哈欠，跟着蜜蜂来到一片花田。春天，值得醒来。"
    ]
   },
   "m": {
-   "en": "New days bring new things to enjoy."
+   "en": "New days bring new things to enjoy.",
+   "km": "ថ្ងៃថ្មីនាំមកនូវរឿងថ្មីៗឲ្យយើងរីករាយ។",
+   "zh": "新的一天带来新的快乐。"
   },
   "v": [
    [
@@ -488,8 +1028,56 @@
    ],
    "a": 1
   },
-  "d": "A bee wakes a sleepy bear to enjoy the first day of spring.",
-  "tg": "New beginnings"
+  "d": {
+   "en": "A bee wakes a sleepy bear to enjoy the first day of spring.",
+   "km": "ឃ្មុំដាស់ខ្លាឃ្មុំដែលងងុយដេក ឲ្យរីករាយនឹងថ្ងៃដំបូងនៃរដូវផ្ការីក។",
+   "zh": "一只蜜蜂叫醒了贪睡的小熊，一起享受春天的第一天。"
+  },
+  "tg": {
+   "en": "New beginnings",
+   "km": "ការចាប់ផ្តើមថ្មី",
+   "zh": "新的开始"
+  },
+  "vl": {
+   "km": [
+    [
+     "ស្រមុក",
+     "សំឡេងខ្លាំងពេលដេក"
+    ],
+    [
+     "លាតដៃជើង",
+     "ធ្វើឲ្យរាងកាយលាតវែង"
+    ]
+   ],
+   "zh": [
+    [
+     "打呼噜",
+     "睡觉时发出的响声"
+    ],
+    [
+     "伸懒腰",
+     "把身体舒展开"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើអ្នកណាដាស់ខ្លាឃ្មុំ?",
+    "o": [
+     "ខ្យល់",
+     "ឃ្មុំ",
+     "សត្វបក្សី"
+    ]
+   },
+   "zh": {
+    "q": "是谁叫醒了小熊？",
+    "o": [
+     "风",
+     "一只蜜蜂",
+     "一只小鸟"
+    ]
+   }
+  }
  },
  {
   "id": "elephant-rain",
@@ -512,10 +1100,22 @@
     "Ellie Elephant loved to splash. When the rain finally came after a long dry season, she danced.",
     "She used her trunk like a fountain and sprayed her friends. The monkeys giggled and the birds took a shower.",
     "Soon the river was full again. Everyone shared the water, and no one was thirsty."
+   ],
+   "km": [
+    "ដំរីអេលីចូលចិត្តបាញ់ទឹក។ នៅពេលភ្លៀងធ្លាក់ទីបំផុតក្រោយរដូវប្រាំងដ៏វែង នាងរាំ។",
+    "នាងប្រើដងវាដូចប្រភពទឹក ហើយបាញ់ទៅមិត្តភក្តិ។ ស្វាសើចក្អាកក្អាយ ហើយបក្សីងូតទឹក។",
+    "មិនយូរ ទន្លេក៏ពេញវិញ។ អ្នកទាំងអស់ចែករំលែកទឹក ហើយគ្មាននរណាស្រេកទឹកទេ។"
+   ],
+   "zh": [
+    "大象艾莉最爱玩水。漫长的旱季过后，雨终于来了，她开心地跳起舞来。",
+    "她把鼻子当喷泉，向朋友们喷水。猴子咯咯地笑，小鸟也洗了个澡。",
+    "很快，河水又满了。大家一起分享水，没有谁再口渴。"
    ]
   },
   "m": {
-   "en": "Sharing water, and joy, makes everyone happy."
+   "en": "Sharing water, and joy, makes everyone happy.",
+   "km": "ការចែករំលែកទឹក និងសេចក្តីរីករាយ ធ្វើឲ្យអ្នកគ្រប់គ្នាសប្បាយ។",
+   "zh": "分享水，也分享快乐，让大家都开心。"
   },
   "v": [
    [
@@ -536,8 +1136,56 @@
    ],
    "a": 2
   },
-  "d": "Ellie splashes in the first rain and shares it with everyone.",
-  "tg": "Sharing"
+  "d": {
+   "en": "Ellie splashes in the first rain and shares it with everyone.",
+   "km": "អេលីលេងទឹកភ្លៀងដំបូង ហើយចែករំលែកវាជាមួយអ្នកទាំងអស់។",
+   "zh": "艾莉在第一场雨中玩耍，并和大家分享。"
+  },
+  "tg": {
+   "en": "Sharing",
+   "km": "ការចែករំលែក",
+   "zh": "分享"
+  },
+  "vl": {
+   "km": [
+    [
+     "ដងវា",
+     "ច្រមុះវែងរបស់ដំរី"
+    ],
+    [
+     "ស្រេកទឹក",
+     "ត្រូវការទឹក"
+    ]
+   ],
+   "zh": [
+    [
+     "象鼻",
+     "大象长长的鼻子"
+    ],
+    [
+     "口渴",
+     "需要喝水"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើអេលីប្រើដងវារបស់នាងធ្វើអ្វី?",
+    "o": [
+     "ដឹកឈើ",
+     "វាយស្គរ",
+     "បាញ់ទឹកដូចប្រភពទឹក"
+    ]
+   },
+   "zh": {
+    "q": "艾莉用象鼻做什么？",
+    "o": [
+     "搬木头",
+     "敲鼓",
+     "像喷泉一样喷水"
+    ]
+   }
+  }
  },
  {
   "id": "jungle-bridge",
@@ -560,10 +1208,22 @@
     "Mia and her cousin Rith had to cross a swaying rope bridge to reach the waterfall.",
     "Halfway across, Mia froze. “Don’t look down,” said Rith. “Look at me, and take one step at a time.”",
     "They reached the other side and cheered. The waterfall sparkled, and Mia’s fear felt very small."
+   ],
+   "km": [
+    "មៀ និងបងប្អូនជីដូនមួយរិទ្ធ ត្រូវឆ្លងស្ពានខ្សែពួរដែលយោលទៅមក ដើម្បីទៅដល់ទឹកធ្លាក់។",
+    "ពាក់កណ្តាលស្ពាន មៀឈរស្ទះ។ រិទ្ធថា «កុំមើលក្រោម។ មើលមកខ្ញុំ ហើយដើរម្តងមួយជំហានៗ»។",
+    "ពួកគេទៅដល់ត្រើយម្ខាង ហើយស្រែកអបអរ។ ទឹកធ្លាក់ភ្លឺរលោង ហើយការភ័យរបស់មៀហាក់តូចណាស់។"
+   ],
+   "zh": [
+    "米娅和表哥里斯要走过一座摇晃的绳桥，才能到达瀑布。",
+    "走到一半，米娅吓呆了。“别往下看，”里斯说，“看着我，一步一步走。”",
+    "他们到了对岸，欢呼起来。瀑布闪闪发光，米娅的害怕变得很小很小。"
    ]
   },
   "m": {
-   "en": "Courage grows when we take one step at a time."
+   "en": "Courage grows when we take one step at a time.",
+   "km": "ភាពក្លាហានលូតលាស់ នៅពេលយើងដើរម្តងមួយជំហានៗ។",
+   "zh": "一步一步走，勇气就会增长。"
   },
   "v": [
    [
@@ -584,8 +1244,56 @@
    ],
    "a": 0
   },
-  "d": "Two cousins cross a swaying bridge one step at a time.",
-  "tg": "Courage"
+  "d": {
+   "en": "Two cousins cross a swaying bridge one step at a time.",
+   "km": "បងប្អូនជីដូនមួយពីរនាក់ឆ្លងស្ពានយោលម្តងមួយជំហានៗ។",
+   "zh": "两个表兄妹一步一步走过摇晃的吊桥。"
+  },
+  "tg": {
+   "en": "Courage",
+   "km": "ភាពក្លាហាន",
+   "zh": "勇气"
+  },
+  "vl": {
+   "km": [
+    [
+     "យោល",
+     "ចលនាទន់ៗពីម្ខាងទៅម្ខាង"
+    ],
+    [
+     "ភាពក្លាហាន",
+     "ការហ៊ាននៅពេលភ័យ"
+    ]
+   ],
+   "zh": [
+    [
+     "摇晃",
+     "轻轻地左右摆动"
+    ],
+    [
+     "勇气",
+     "害怕时仍然敢于去做"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើរិទ្ធប្រាប់មៀឲ្យធ្វើអ្វី?",
+    "o": [
+     "ដើរម្តងមួយជំហានៗ",
+     "រត់លឿន",
+     "ត្រឡប់ក្រោយ"
+    ]
+   },
+   "zh": {
+    "q": "里斯让米娅怎么做？",
+    "o": [
+     "一步一步走",
+     "快跑",
+     "往回走"
+    ]
+   }
+  }
  },
  {
   "id": "boat-to-island",
@@ -608,10 +1316,22 @@
     "Captain Nari had a small blue boat and a big wish: to find Secret Island.",
     "She sailed past whales and rainbow fish. When the fog came, she listened to the waves and kept going.",
     "At last she saw palm trees. On the sand was a sign: “Welcome, brave sailor.” She had found it by never giving up."
+   ],
+   "km": [
+    "ប្រធាននាវាណារីមានទូកពណ៌ខៀវតូចមួយ និងបំណងធំមួយ គឺរកកោះសម្ងាត់ឲ្យឃើញ។",
+    "នាងចែវកាត់ត្រីបាឡែន និងត្រីឥន្ទធនូ។ ពេលអ័ព្ទមក នាងស្តាប់សំឡេងរលក ហើយបន្តទៅមុខ។",
+    "ទីបំផុតនាងឃើញដើមដូង។ លើខ្សាច់មានស្លាកមួយថា «សូមស្វាគមន៍ អ្នកជិះទូកក្លាហាន»។ នាងរកឃើញវា ដោយមិនបោះបង់។"
+   ],
+   "zh": [
+    "娜丽船长有一条蓝色的小船和一个大心愿：找到秘密岛。",
+    "她驶过鲸鱼和彩虹鱼。大雾来了，她听着海浪的声音，继续前进。",
+    "终于，她看见了棕榈树。沙滩上有块牌子：“欢迎你，勇敢的水手。”她靠永不放弃找到了这里。"
    ]
   },
   "m": {
-   "en": "Never giving up helps dreams come true."
+   "en": "Never giving up helps dreams come true.",
+   "km": "ការមិនបោះបង់ជួយឲ្យក្តីសុបិនក្លាយជាការពិត។",
+   "zh": "永不放弃，梦想就会成真。"
   },
   "v": [
    [
@@ -632,8 +1352,56 @@
    ],
    "a": 1
   },
-  "d": "A small blue boat sails through fog to find Secret Island.",
-  "tg": "Never giving up"
+  "d": {
+   "en": "A small blue boat sails through fog to find Secret Island.",
+   "km": "ទូកពណ៌ខៀវតូចមួយឆ្លងកាត់អ័ព្ទ ដើម្បីរកកោះសម្ងាត់។",
+   "zh": "蓝色的小船穿过大雾，寻找秘密岛。"
+  },
+  "tg": {
+   "en": "Never giving up",
+   "km": "មិនបោះបង់",
+   "zh": "永不放弃"
+  },
+  "vl": {
+   "km": [
+    [
+     "អ័ព្ទ",
+     "ពពកក្រាស់ជិតដី ឬសមុទ្រ"
+    ],
+    [
+     "អ្នកជិះទូក",
+     "មនុស្សដែលធ្វើដំណើរតាមទូក"
+    ]
+   ],
+   "zh": [
+    [
+     "雾",
+     "靠近地面或海面的浓云"
+    ],
+    [
+     "水手",
+     "乘船旅行的人"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើណារីធ្វើអ្វីពេលមានអ័ព្ទ?",
+    "o": [
+     "ដេកលក់",
+     "ស្តាប់សំឡេងរលក ហើយបន្តទៅមុខ",
+     "ត្រឡប់ទៅផ្ទះ"
+    ]
+   },
+   "zh": {
+    "q": "大雾中娜丽做了什么？",
+    "o": [
+     "睡着了",
+     "听着海浪声继续前进",
+     "掉头回家"
+    ]
+   }
+  }
  },
  {
   "id": "mountain-lantern",
@@ -656,10 +1424,22 @@
     "Every evening, old Grandpa Chan lit a lantern on the mountain path so travelers would not get lost.",
     "One night a storm blew it out. His grandson Vuth climbed up in the rain and lit it again with a small match.",
     "The next morning, grateful travelers brought bread. Vuth learned that small lights guide many people."
+   ],
+   "km": [
+    "រាល់ល្ងាច លោកតាចាន់អុជចង្កៀងនៅលើផ្លូវភ្នំ ដើម្បីកុំឲ្យអ្នកធ្វើដំណើរវង្វេង។",
+    "យប់មួយ ព្យុះបក់ពន្លត់ចង្កៀង។ ចៅប្រុសវុធឡើងភ្នំក្នុងភ្លៀង ហើយអុជវាឡើងវិញដោយឈើគូសភ្លើងតូចមួយ។",
+    "ព្រឹកបន្ទាប់ អ្នកធ្វើដំណើរដែលដឹងគុណបាននាំនំបុ័ងមក។ វុធរៀនថា ពន្លឺតូចៗអាចណែនាំមនុស្សច្រើន។"
+   ],
+   "zh": [
+    "每天傍晚，陈爷爷都在山路上点一盏灯笼，免得旅人迷路。",
+    "一天夜里，暴风雨吹灭了灯笼。孙子武斯冒雨爬上山，用一根小火柴把它重新点亮。",
+    "第二天早晨，心怀感激的旅人带来了面包。武斯明白了：小小的光可以为很多人指路。"
    ]
   },
   "m": {
-   "en": "A small light can guide many people."
+   "en": "A small light can guide many people.",
+   "km": "ពន្លឺតូចមួយអាចណែនាំមនុស្សជាច្រើន។",
+   "zh": "一点小小的光，也能为许多人指路。"
   },
   "v": [
    [
@@ -680,8 +1460,56 @@
    ],
    "a": 2
   },
-  "d": "A boy relights the mountain lantern in the middle of a storm.",
-  "tg": "Kindness"
+  "d": {
+   "en": "A boy relights the mountain lantern in the middle of a storm.",
+   "km": "ក្មេងប្រុសអុជចង្កៀងភ្នំឡើងវិញ ក្នុងកណ្តាលព្យុះ។",
+   "zh": "男孩在暴风雨中重新点亮了山上的灯笼。"
+  },
+  "tg": {
+   "en": "Kindness",
+   "km": "ចិត្តល្អ",
+   "zh": "善良"
+  },
+  "vl": {
+   "km": [
+    [
+     "អ្នកធ្វើដំណើរ",
+     "មនុស្សដែលកំពុងធ្វើដំណើរ"
+    ],
+    [
+     "ដឹងគុណ",
+     "មានអារម្មណ៍អរគុណ"
+    ]
+   ],
+   "zh": [
+    [
+     "旅人",
+     "在路上旅行的人"
+    ],
+    [
+     "感激",
+     "心里觉得感谢"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "ហេតុអ្វីបានជាវុធឡើងភ្នំ?",
+    "o": [
+     "ដើម្បីលេង",
+     "ដើម្បីរកអាហារ",
+     "ដើម្បីអុជចង្កៀងឡើងវិញ"
+    ]
+   },
+   "zh": {
+    "q": "武斯为什么爬上山？",
+    "o": [
+     "去玩",
+     "去找吃的",
+     "重新点亮灯笼"
+    ]
+   }
+  }
  },
  {
   "id": "shapes-fox",
@@ -704,10 +1532,22 @@
     "Fox went for a walk to find shapes. “A circle!” he said, pointing to the sun.",
     "He saw a square window, a triangle roof and a rectangle door. Each shape was part of a little house.",
     "Fox drew them all in the sand. A circle, a square, a triangle: shapes are everywhere!"
+   ],
+   "km": [
+    "កញ្ជ្រោងចេញទៅដើរលេង ដើម្បីរករូបរាង។ វាចង្អុលទៅព្រះអាទិត្យ ហើយថា «រង្វង់!»",
+    "វាឃើញបង្អួចរាងការ៉េ ដំបូលរាងត្រីកោណ និងទ្វាររាងចតុកោណកែង។ រូបរាងនីមួយៗជាផ្នែកនៃផ្ទះតូចមួយ។",
+    "កញ្ជ្រោងគូរវាទាំងអស់លើខ្សាច់។ រង្វង់ ការ៉េ ត្រីកោណ៖ រូបរាងមានគ្រប់ទីកន្លែង!"
+   ],
+   "zh": [
+    "狐狸出门散步，寻找各种形状。“圆形！”他指着太阳说。",
+    "他看见方形的窗户、三角形的屋顶和长方形的门。每个形状都是一座小房子的一部分。",
+    "狐狸把它们都画在沙地上。圆形、方形、三角形：到处都是形状！"
    ]
   },
   "m": {
-   "en": "Shapes are all around us."
+   "en": "Shapes are all around us.",
+   "km": "រូបរាងមានជុំវិញយើង។",
+   "zh": "形状就在我们身边。"
   },
   "v": [
    [
@@ -728,8 +1568,56 @@
    ],
    "a": 0
   },
-  "d": "A curious fox finds circles, squares and triangles on his walk.",
-  "tg": "Shapes"
+  "d": {
+   "en": "A curious fox finds circles, squares and triangles on his walk.",
+   "km": "កញ្ជ្រោងចង់ដឹងចង់ឃើញរករង្វង់ ការ៉េ និងត្រីកោណនៅតាមផ្លូវ។",
+   "zh": "好奇的狐狸在路上发现了圆形、方形和三角形。"
+  },
+  "tg": {
+   "en": "Shapes",
+   "km": "រូបរាង",
+   "zh": "形状"
+  },
+  "vl": {
+   "km": [
+    [
+     "ត្រីកោណ",
+     "រូបរាងមានបីជ្រុង"
+    ],
+    [
+     "ចតុកោណកែង",
+     "រូបរាងមានបួនជ្រុង ពីរជ្រុងវែង"
+    ]
+   ],
+   "zh": [
+    [
+     "三角形",
+     "有三条边的形状"
+    ],
+    [
+     "长方形",
+     "有四条边，两条边较长的形状"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើព្រះអាទិត្យមានរូបរាងអ្វី?",
+    "o": [
+     "រង្វង់",
+     "ការ៉េ",
+     "ត្រីកោណ"
+    ]
+   },
+   "zh": {
+    "q": "太阳是什么形状？",
+    "o": [
+     "圆形",
+     "方形",
+     "三角形"
+    ]
+   }
+  }
  },
  {
   "id": "rainbow-colors",
@@ -752,10 +1640,22 @@
     "After the rain, Pim saw a rainbow. “Why does it have so many colors?” she asked her teacher.",
     "“Sunlight looks white, but it is made of many colors,” said the teacher. “Raindrops split the light into red, orange, yellow, green, blue and violet.”",
     "Pim smiled. Now every rainbow felt like a little bit of science magic."
+   ],
+   "km": [
+    "ក្រោយភ្លៀង ភីមឃើញឥន្ទធនូ។ នាងសួរគ្រូថា «ហេតុអ្វីបានជាវាមានពណ៌ច្រើនម្ល៉េះ?»",
+    "គ្រូថា «ពន្លឺថ្ងៃមើលទៅពណ៌ស តែធ្វើពីពណ៌ច្រើន។ គ្រាប់ទឹកភ្លៀងបំបែកពន្លឺជាពណ៌ក្រហម ទឹកក្រូច លឿង បៃតង ខៀវ និងស្វាយ»។",
+    "ភីមញញឹម។ ឥឡូវ ឥន្ទធនូនីមួយៗហាក់ដូចជាវេទមន្តវិទ្យាសាស្ត្រតិចតួច។"
+   ],
+   "zh": [
+    "雨后，萍看见了彩虹。“它为什么有这么多颜色？”她问老师。",
+    "老师说：“阳光看起来是白色的，其实由很多种颜色组成。雨滴把光分成红、橙、黄、绿、蓝、紫。”",
+    "萍笑了。现在每一道彩虹，都像一点小小的科学魔法。"
    ]
   },
   "m": {
-   "en": "Curious questions lead to wonderful answers."
+   "en": "Curious questions lead to wonderful answers.",
+   "km": "សំណួរដែលចង់ដឹង នាំទៅរកចម្លើយដ៏អស្ចារ្យ។",
+   "zh": "好奇的问题会带来精彩的答案。"
   },
   "v": [
    [
@@ -776,8 +1676,56 @@
    ],
    "a": 1
   },
-  "d": "Pim asks why a rainbow has so many colors and learns the secret.",
-  "tg": "Curiosity"
+  "d": {
+   "en": "Pim asks why a rainbow has so many colors and learns the secret.",
+   "km": "ភីមសួរថា ហេតុអ្វីឥន្ទធនូមានពណ៌ច្រើន ហើយរៀនដឹងអាថ៌កំបាំង។",
+   "zh": "萍问彩虹为什么有这么多颜色，并发现了其中的秘密。"
+  },
+  "tg": {
+   "en": "Curiosity",
+   "km": "ចង់ដឹងចង់ឃើញ",
+   "zh": "好奇心"
+  },
+  "vl": {
+   "km": [
+    [
+     "ឥន្ទធនូ",
+     "ធ្នូពណ៌នៅលើមេឃ"
+    ],
+    [
+     "បំបែក",
+     "ចែកជាផ្នែកៗ"
+    ]
+   ],
+   "zh": [
+    [
+     "彩虹",
+     "天空中彩色的弧形"
+    ],
+    [
+     "分开",
+     "分成几个部分"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើអ្វីបំបែកពន្លឺថ្ងៃជាពណ៌ផ្សេងៗ?",
+    "o": [
+     "ខ្យល់",
+     "គ្រាប់ទឹកភ្លៀង",
+     "ពពក"
+    ]
+   },
+   "zh": {
+    "q": "是什么把阳光分成各种颜色？",
+    "o": [
+     "风",
+     "雨滴",
+     "云"
+    ]
+   }
+  }
  },
  {
   "id": "bee-numbers",
@@ -800,10 +1748,22 @@
     "Little Bee flew to the garden. One flower, two flowers, three flowers! She counted every petal.",
     "Four ladybugs, five butterflies, six snails. The garden was full of friends.",
     "Seven, eight, nine, ten! Bee counted all the way to ten and buzzed a happy song."
+   ],
+   "km": [
+    "ឃ្មុំតូចហើរទៅសួនច្បារ។ ផ្កាមួយ ផ្កាពីរ ផ្កាបី! នាងរាប់ផ្ការីកទាំងអស់។",
+    "សត្វល្អិតបួនក្បាល មេអំបៅប្រាំ ខ្យងប្រាំមួយ។ សួនច្បារពោរពេញដោយមិត្តភក្តិ។",
+    "ប្រាំពីរ ប្រាំបី ប្រាំបួន ដប់! ឃ្មុំរាប់ដល់ដប់ ហើយបន្លឺចម្រៀងរីករាយ។"
+   ],
+   "zh": [
+    "小蜜蜂飞到花园里。一朵花，两朵花，三朵花！她数了每一片花瓣。",
+    "四只小虫，五只蝴蝶，六只蜗牛。花园里满是朋友。",
+    "七、八、九、十！蜜蜂一直数到十，嗡嗡地唱起快乐的歌。"
    ]
   },
   "m": {
-   "en": "Counting is fun, one number at a time."
+   "en": "Counting is fun, one number at a time.",
+   "km": "ការរាប់សប្បាយ ម្តងមួយលេខៗ។",
+   "zh": "数数很有趣，一个数一个数来。"
   },
   "v": [
    [
@@ -824,8 +1784,56 @@
    ],
    "a": 2
   },
-  "d": "A busy bee counts flowers, friends and petals up to ten.",
-  "tg": "Numbers"
+  "d": {
+   "en": "A busy bee counts flowers, friends and petals up to ten.",
+   "km": "ឃ្មុំដែលរវល់រាប់ផ្កា មិត្តភក្តិ និងផ្ការីករហូតដល់ដប់។",
+   "zh": "忙碌的小蜜蜂数着花朵、朋友和花瓣，一直数到十。"
+  },
+  "tg": {
+   "en": "Numbers",
+   "km": "លេខ",
+   "zh": "数字"
+  },
+  "vl": {
+   "km": [
+    [
+     "ផ្ការីក",
+     "ផ្នែកទន់ៗនៃផ្កា"
+    ],
+    [
+     "អ៊ូ",
+     "សំឡេងដែលឃ្មុំធ្វើ"
+    ]
+   ],
+   "zh": [
+    [
+     "花瓣",
+     "花朵柔软的一部分"
+    ],
+    [
+     "嗡嗡",
+     "蜜蜂发出的声音"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើឃ្មុំរាប់បានដល់ប៉ុន្មាន?",
+    "o": [
+     "ប្រាំ",
+     "ម្ភៃ",
+     "ដប់"
+    ]
+   },
+   "zh": {
+    "q": "小蜜蜂数到了多少？",
+    "o": [
+     "五",
+     "二十",
+     "十"
+    ]
+   }
+  }
  },
  {
   "id": "sleepy-star",
@@ -848,10 +1856,22 @@
     "Little Star was tired. “All night I shine,” she yawned. “When can I rest?”",
     "The Moon smiled. “Rest during the day, when the sun shines for us.” Star curled up inside a soft cloud.",
     "Now every night she wakes up fresh and sparkles brightly for children who are falling asleep."
+   ],
+   "km": [
+    "ផ្កាយតូចហត់ណាស់។ នាងហាវថា «ខ្ញុំភ្លឺពេញមួយយប់។ តើពេលណាខ្ញុំបានសម្រាក?»",
+    "ព្រះច័ន្ទញញឹមថា «សម្រាកនៅពេលថ្ងៃចុះ ពេលព្រះអាទិត្យភ្លឺជំនួសយើង»។ ផ្កាយក្រួញខ្លួនក្នុងពពកទន់ៗ។",
+    "ឥឡូវរាល់យប់ នាងភ្ញាក់ឡើងស្រស់ស្រាយ ហើយបញ្ចេញពន្លឺភ្លឺចែងចាំងសម្រាប់ក្មេងៗដែលកំពុងដេកលក់។"
+   ],
+   "zh": [
+    "小星星累了。“我整夜都在发光，”她打着哈欠说，“我什么时候才能休息呀？”",
+    "月亮笑着说：“白天休息吧，那时太阳会替我们发光。”小星星蜷缩在一朵软软的云里。",
+    "现在每天晚上，她都精神饱满地醒来，为正在入睡的孩子们闪闪发光。"
    ]
   },
   "m": {
-   "en": "Rest helps us shine."
+   "en": "Rest helps us shine.",
+   "km": "ការសម្រាកជួយឲ្យយើងភ្លឺ។",
+   "zh": "休息能让我们更闪亮。"
   },
   "v": [
    [
@@ -872,8 +1892,56 @@
    ],
    "a": 0
   },
-  "d": "A tired little star finds a soft cloud to rest in.",
-  "tg": "Rest"
+  "d": {
+   "en": "A tired little star finds a soft cloud to rest in.",
+   "km": "ផ្កាយតូចដែលហត់នឿយរកឃើញពពកទន់ៗសម្រាប់សម្រាក។",
+   "zh": "一颗累了的小星星找到一朵软软的云休息。"
+  },
+  "tg": {
+   "en": "Rest",
+   "km": "ការសម្រាក",
+   "zh": "休息"
+  },
+  "vl": {
+   "km": [
+    [
+     "ហាវ",
+     "ហាមាត់ធំពេលងងុយដេក"
+    ],
+    [
+     "ភ្លឺចែងចាំង",
+     "បញ្ចេញពន្លឺភ្លឹបភ្លែតៗតូចៗ"
+    ]
+   ],
+   "zh": [
+    [
+     "哈欠",
+     "困的时候张大嘴巴"
+    ],
+    [
+     "闪耀",
+     "发出小小的闪光"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើផ្កាយសម្រាកនៅឯណា?",
+    "o": [
+     "ក្នុងពពកទន់ៗ",
+     "ក្នុងសមុទ្រ",
+     "លើដើមឈើ"
+    ]
+   },
+   "zh": {
+    "q": "小星星在哪里休息？",
+    "o": [
+     "在软软的云里",
+     "在海里",
+     "在树上"
+    ]
+   }
+  }
  },
  {
   "id": "lullaby-whale",
@@ -896,10 +1964,22 @@
     "Far under the sea, a big blue whale sang a slow, soft song.",
     "The fish stopped swimming. The turtles closed their eyes. Even the waves became quiet.",
     "The whale’s lullaby floated up to the shore, and the children by the sea fell fast asleep."
+   ],
+   "km": [
+    "នៅក្រោមសមុទ្រដ៏ឆ្ងាយ ត្រីបាឡែនធំពណ៌ខៀវច្រៀងចម្រៀងយឺតៗ និងទន់ភ្លន់។",
+    "ត្រីឈប់ហែល។ អណ្តើកបិទភ្នែក។ សូម្បីរលកក៏ស្ងាត់ដែរ។",
+    "បទចម្រៀងបំពេរបស់ត្រីបាឡែនអណ្តែតឡើងទៅត្រើយ ហើយក្មេងៗនៅមាត់សមុទ្រក៏ដេកលក់ស្កប់ស្កល់។"
+   ],
+   "zh": [
+    "在遥远的海底，一头蓝色的大鲸鱼唱着缓慢而轻柔的歌。",
+    "小鱼停止了游动，海龟闭上了眼睛，连海浪也安静下来。",
+    "鲸鱼的摇篮曲飘到了岸边，海边的孩子们都沉沉睡去。"
    ]
   },
   "m": {
-   "en": "A gentle song brings peaceful dreams."
+   "en": "A gentle song brings peaceful dreams.",
+   "km": "បទចម្រៀងទន់ភ្លន់នាំមកនូវសុបិនដ៏ស្ងប់ស្ងាត់។",
+   "zh": "温柔的歌声带来安稳的梦。"
   },
   "v": [
    [
@@ -920,8 +2000,56 @@
    ],
    "a": 1
   },
-  "d": "A gentle whale song carries the whole sea to sleep.",
-  "tg": "Calm"
+  "d": {
+   "en": "A gentle whale song carries the whole sea to sleep.",
+   "km": "បទចម្រៀងទន់ភ្លន់របស់ត្រីបាឡែនបង្ហូរសមុទ្រទាំងមូលទៅរកដំណេក។",
+   "zh": "鲸鱼温柔的歌声，让整片大海都进入梦乡。"
+  },
+  "tg": {
+   "en": "Calm",
+   "km": "ភាពស្ងប់ស្ងាត់",
+   "zh": "平静"
+  },
+  "vl": {
+   "km": [
+    [
+     "បទចម្រៀងបំពេ",
+     "ចម្រៀងទន់ៗសម្រាប់ដេកលក់"
+    ],
+    [
+     "ត្រើយ",
+     "ដីនៅជាប់សមុទ្រ"
+    ]
+   ],
+   "zh": [
+    [
+     "摇篮曲",
+     "哄人入睡的轻柔歌曲"
+    ],
+    [
+     "岸边",
+     "靠近大海的陆地"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើត្រីបាឡែនច្រៀងអ្វី?",
+    "o": [
+     "បទចម្រៀងថ្ងៃកំណើត",
+     "បទចម្រៀងបំពេ",
+     "បទរ៉ុកខ្លាំងៗ"
+    ]
+   },
+   "zh": {
+    "q": "鲸鱼唱的是什么？",
+    "o": [
+     "生日歌",
+     "摇篮曲",
+     "很响的摇滚歌"
+    ]
+   }
+  }
  },
  {
   "id": "night-firefly",
@@ -944,10 +2072,22 @@
     "Nok was afraid of the dark. “I can’t see anything,” she whispered.",
     "A firefly floated over. “I will be your night light,” it said, glowing softly.",
     "Nok watched the little light dance until her eyes grew heavy. The dark was not so scary after all."
+   ],
+   "km": [
+    "នុកខ្លាចភាពងងឹត។ នាងខ្សឹបថា «ខ្ញុំមើលអ្វីមិនឃើញសោះ»។",
+    "សត្វល្អិតភ្លឺមួយអណ្តែតមក។ វាថា «ខ្ញុំនឹងធ្វើជាភ្លើងពេលយប់របស់អ្នក» ហើយបញ្ចេញពន្លឺស្រាលៗ។",
+    "នុកមើលពន្លឺតូចរាំ រហូតដល់ភ្នែកនាងធ្ងន់។ ភាពងងឹតមិនគួរឲ្យខ្លាចប៉ុន្មានទេ។"
+   ],
+   "zh": [
+    "诺克怕黑。“我什么也看不见，”她小声说。",
+    "一只萤火虫飘了过来。“我来做你的小夜灯吧，”它说，轻轻地发着光。",
+    "诺克看着小小的光在跳舞，眼皮渐渐变沉。黑暗好像也没那么可怕了。"
    ]
   },
   "m": {
-   "en": "Even a tiny light can chase fear away."
+   "en": "Even a tiny light can chase fear away.",
+   "km": "សូម្បីពន្លឺតូចមួយក៏អាចបណ្តេញការភ័យខ្លាចបាន។",
+   "zh": "再小的光，也能赶走害怕。"
   },
   "v": [
    [
@@ -968,7 +2108,55 @@
    ],
    "a": 2
   },
-  "d": "A small firefly helps a girl feel safe in the dark.",
-  "tg": "Comfort"
+  "d": {
+   "en": "A small firefly helps a girl feel safe in the dark.",
+   "km": "សត្វល្អិតភ្លឺតូចមួយជួយក្មេងស្រីឲ្យមានអារម្មណ៍សុវត្ថិភាពក្នុងទីងងឹត។",
+   "zh": "一只小萤火虫帮助女孩在黑暗中感到安全。"
+  },
+  "tg": {
+   "en": "Comfort",
+   "km": "ការលួងលោម",
+   "zh": "安慰"
+  },
+  "vl": {
+   "km": [
+    [
+     "សត្វល្អិតភ្លឺ",
+     "សត្វល្អិតដែលបញ្ចេញពន្លឺពេលយប់"
+    ],
+    [
+     "ងងឹត",
+     "គ្មានពន្លឺ"
+    ]
+   ],
+   "zh": [
+    [
+     "萤火虫",
+     "夜里会发光的昆虫"
+    ],
+    [
+     "黑暗",
+     "没有光"
+    ]
+   ]
+  },
+  "ql": {
+   "km": {
+    "q": "តើអ្នកណាជួយនុក?",
+    "o": [
+     "បក្សី",
+     "ឆ្មា",
+     "សត្វល្អិតភ្លឺ"
+    ]
+   },
+   "zh": {
+    "q": "谁帮助了诺克？",
+    "o": [
+     "一只小鸟",
+     "一只猫",
+     "一只萤火虫"
+    ]
+   }
+  }
  }
 ]

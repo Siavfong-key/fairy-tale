@@ -189,39 +189,33 @@ body:before {
     line-height: 1.1
 }
 
-.hero {
+.hero,
+.site-ft {
     background: var(--sec)
 }
 
 .site-ft {
-    background: #1c645d url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath fill='%23fff' fill-opacity='.08' d='m40 33 2 5 5 2-5 2-2 5-2-5-5-2 5-2z'/%3E%3C/svg%3E");
-    color: #fff
+    border-top: 1px solid var(--line)
 }
 
-:root[data-theme=dark] .site-ft {
-    background-color: #13463f
-}
-
-@media(prefers-color-scheme:dark) {
-    :root:not([data-theme=light]) .site-ft {
-        background-color: #13463f
-    }
+.ftl,
+.site-ft {
+    color: var(--ink)
 }
 
 .ftl {
     display: block;
-    color: hsla(0, 0%, 100%, .82);
     padding: .3rem 0
 }
 
 .ftl:hover {
-    color: #fff;
+    color: var(--pri);
     text-decoration: underline
 }
 
 .ft-h {
     font-weight: 700;
-    color: #fff;
+    color: var(--pri);
     margin-bottom: .6rem
 }
 
@@ -236,8 +230,14 @@ body:before {
 }
 
 .soc {
-    background: hsla(0, 0%, 100%, .12);
-    color: #fff
+    background: var(--card);
+    color: var(--pri);
+    transition: background .15s, color .15s
+}
+
+.soc:hover {
+    background: var(--pri);
+    color: var(--on)
 }
 
 .top {
@@ -247,7 +247,7 @@ body:before {
 
 .lp {
     display: inline-flex;
-    background: hsla(0, 0%, 100%, .1);
+    background: var(--card);
     padding: 4px
 }
 
@@ -258,7 +258,7 @@ body:before {
 
 .lp button {
     padding: .3rem .9rem;
-    color: hsla(0, 0%, 100%, .85);
+    color: var(--ink);
     font-size: .8rem
 }
 
@@ -276,11 +276,6 @@ body:before {
 ::selection {
     background: var(--acc);
     color: #17332f
-}
-
-#app h2.text-xl {
-    border-left: 6px solid var(--acc);
-    padding-left: .6rem
 }
 
 #app h1.serif,
@@ -845,8 +840,8 @@ button,
 input:where([type=button]),
 input:where([type=reset]),
 input:where([type=submit]) {
-    appearance: button;
     -webkit-appearance: button;
+    appearance: button;
     background-color: transparent;
     background-image: none
 }
@@ -875,11 +870,13 @@ progress {
 }
 
 ::-webkit-search-decoration {
-    -webkit-appearance: none
+    -webkit-appearance: none;
+    appearance: none
 }
 
 ::-webkit-file-upload-button {
     -webkit-appearance: button;
+    appearance: button;
     font: inherit
 }
 
@@ -957,7 +954,7 @@ img,
 object,
 svg,
 video {
-    display: block;
+    display: block
 }
 
 img,
@@ -1386,11 +1383,6 @@ video {
 
 .tracking-widest {
     letter-spacing: .1em
-}
-
-.text-white {
-    --tw-text-opacity: 1;
-    color: rgb(255 255 255/var(--tw-text-opacity, 1))
 }
 
 .filter {

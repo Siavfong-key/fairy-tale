@@ -34,3 +34,5 @@ To change styles, edit `src/css/input.css` (or the classes in `index.html` / `sr
     npm run build      # writes tailwind.css  (use `npm run watch` while editing)
 
 Tailwind settings are in `tailwind.config.js`.
+
+Social links (footer): edit the `SOCIAL` addresses at the bottom of `src/js/ui.js` to your own Facebook, Instagram and YouTube pages.
