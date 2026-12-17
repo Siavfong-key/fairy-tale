@@ -870,13 +870,11 @@ progress {
 }
 
 ::-webkit-search-decoration {
-    -webkit-appearance: none;
-    appearance: none
+    -webkit-appearance: none
 }
 
 ::-webkit-file-upload-button {
     -webkit-appearance: button;
-    appearance: button;
     font: inherit
 }
 
@@ -1102,12 +1100,12 @@ video {
     height: .5rem
 }
 
-.h-40 {
-    height: 10rem
-}
-
 .h-5 {
     height: 1.25rem
+}
+
+.h-52 {
+    height: 13rem
 }
 
 .w-5 {

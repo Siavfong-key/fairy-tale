@@ -105,7 +105,8 @@
      "为了吓唬小兔子"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/moon-rabbit.svg"
  },
  {
   "id": "tiny-turtle",
@@ -213,7 +214,8 @@
      "睡过去"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/tiny-turtle.svg"
  },
  {
   "id": "magic-seed",
@@ -321,7 +323,8 @@
      "更大的花盆"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/magic-seed.svg"
  },
  {
   "id": "treasure-map",
@@ -429,7 +432,8 @@
      "一只睡觉的猫"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/treasure-map.svg"
  },
  {
   "id": "count-stars",
@@ -537,7 +541,8 @@
      "十颗"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/count-stars.svg"
  },
  {
   "id": "dragon-tea",
@@ -645,7 +650,8 @@
      "飞走了"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/dragon-tea.svg"
  },
  {
   "id": "cloud-castle",
@@ -753,7 +759,8 @@
      "在睡觉"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/cloud-castle.svg"
  },
  {
   "id": "wishing-well",
@@ -861,7 +868,8 @@
      "每天给她送汤"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/wishing-well.svg"
  },
  {
   "id": "frog-lily",
@@ -969,7 +977,8 @@
      "跑掉了"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/frog-lily.svg"
  },
  {
   "id": "sleepy-bear",
@@ -1077,7 +1086,8 @@
      "一只小鸟"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/sleepy-bear.svg"
  },
  {
   "id": "elephant-rain",
@@ -1185,7 +1195,8 @@
      "像喷泉一样喷水"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/elephant-rain.svg"
  },
  {
   "id": "jungle-bridge",
@@ -1293,7 +1304,8 @@
      "往回走"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/jungle-bridge.svg"
  },
  {
   "id": "boat-to-island",
@@ -1401,7 +1413,8 @@
      "掉头回家"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/boat-to-island.svg"
  },
  {
   "id": "mountain-lantern",
@@ -1509,7 +1522,8 @@
      "重新点亮灯笼"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/mountain-lantern.svg"
  },
  {
   "id": "shapes-fox",
@@ -1617,7 +1631,8 @@
      "三角形"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/shapes-fox.svg"
  },
  {
   "id": "rainbow-colors",
@@ -1725,7 +1740,8 @@
      "云"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/rainbow-colors.svg"
  },
  {
   "id": "bee-numbers",
@@ -1833,7 +1849,8 @@
      "十"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/bee-numbers.svg"
  },
  {
   "id": "sleepy-star",
@@ -1941,7 +1958,8 @@
      "在树上"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/sleepy-star.svg"
  },
  {
   "id": "lullaby-whale",
@@ -2049,7 +2067,8 @@
      "很响的摇滚歌"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/lullaby-whale.svg"
  },
  {
   "id": "night-firefly",
@@ -2157,6 +2176,7 @@
      "一只萤火虫"
     ]
    }
-  }
+  },
+  "img": "assets/images/stories/night-firefly.svg"
  }
 ]

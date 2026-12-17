@@ -36,3 +36,5 @@ To change styles, edit `src/css/input.css` (or the classes in `index.html` / `sr
 Tailwind settings are in `tailwind.config.js`.
 
 Social links (footer): edit the `SOCIAL` addresses at the bottom of `src/js/ui.js` to your own Facebook, Instagram and YouTube pages.
+
+Story pictures: assets/images/stories/<story-id>.svg. Each story in data/stories.json has an "img" path - replace a file (or point "img" to your own .jpg/.png) to change a picture.
