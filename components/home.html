@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Little Tales | A little wonder before lights out</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#1C645D",
+                        secondary: "#DEF0E9",
+                        accent: "#E6B856",
+                        background: "#F4FAF7",
+                    },
+
+                    fontFamily: {
+                        sans: [
+                            "Inter",
+                            "ui-sans-serif",
+                            "system-ui",
+                            "sans-serif"
+                        ],
+
+                        serif: [
+                            "Georgia",
+                            "Cambria",
+                            "Times New Roman",
+                            "serif"
+                        ]
+                    },
+
+                    boxShadow: {
+                        soft: "0 10px 30px rgba(28, 100, 93, 0.08)",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+        }
+
+        .story-card {
+            transition:
+                transform 0.25s ease,
+                box-shadow 0.25s ease,
+                border-color 0.25s ease;
+        }
+
+        .story-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .story-image {
+            transition: transform 0.5s ease;
+        }
+
+        .story-card:hover .story-image {
+            transform: scale(1.04);
+        }
+
+        .mobile-menu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .mobile-menu.active {
+            max-height: 400px;
+        }
+
+        .dark .dark-card {
+            background-color: #173c38;
+            border-color: rgba(222, 240, 233, 0.12);
+        }
+    </style>
+</head>
+
+
+<body class="bg-background text-slate-700 dark:bg-slate-950 dark:text-slate-200 transition-colors duration-300">
+
+  <!-------------------------  header --------------------------------------->
+
+    <header class="sticky top-0 z-50 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200/70 dark:border-slate-800">
+
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+
+            <div class="h-16 flex items-center justify-between">
+
+                <!-- LOGO -->
+                <a href="index.html" class="flex items-center gap-3">
+
+                    <div class="w-9 h-9 rounded-xl bg-primary text-white flex items-center justify-center">
+                        <i data-lucide="book-open" class="w-5 h-5"></i>
+                    </div>
+
+                    <div class="leading-tight">
+                        <h1 class="font-serif font-bold text-lg text-primary dark:text-secondary">
+                            Little Tales
+                        </h1>
+
+                        <p class="text-[10px] text-slate-500 dark:text-slate-400">
+                            A little wonder before lights out.
+                        </p>
+                    </div>
+
+                </a>
+
+
+                <!-- DESKTOP NAV -->
+                <nav class="hidden md:flex items-center gap-1">
+
+                    <a href="index.html"
+                       class="px-4 py-2 rounded-xl bg-secondary text-primary font-semibold text-sm">
+                        Home
+                    </a>
+
+                    <a href="#featured"
+                       class="px-4 py-2 rounded-xl hover:bg-secondary/70 dark:hover:bg-slate-800 text-sm font-medium transition">
+                        Explore Stories
+                    </a>
+
+                    <a href="#popular"
+                       class="px-4 py-2 rounded-xl hover:bg-secondary/70 dark:hover:bg-slate-800 text-sm font-medium transition">
+                        Favorites
+                    </a>
+
+                    <a href="#parents"
+                       class="px-4 py-2 rounded-xl hover:bg-secondary/70 dark:hover:bg-slate-800 text-sm font-medium transition">
+                        Subscription
+                    </a>
+
+                </nav>
+
+
+                <!-- RIGHT SIDE -->
+                <div class="flex items-center gap-2">
+
+                    <!-- LANGUAGE -->
+                    <div class="relative hidden sm:block">
+
+                        <button
+                            id="languageBtn"
+                            class="flex items-center gap-2 px-3 py-2 rounded-xl bg-secondary/70 dark:bg-slate-800 text-primary dark:text-secondary text-sm font-medium">
+
+                            <i data-lucide="globe-2" class="w-4 h-4"></i>
+
+                            <span id="languageText">English</span>
+
+                            <i data-lucide="chevron-down" class="w-3 h-3"></i>
+
+                        </button>
+
+                        <div
+                            id="languageMenu"
+                            class="hidden absolute right-0 mt-2 w-36 bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-700 overflow-hidden">
+
+                            <button
+                                onclick="changeLanguage('en')"
+                                class="language-option w-full text-left px-4 py-3 text-sm hover:bg-secondary dark:hover:bg-slate-800">
+                                English
+                            </button>
+
+                            <button
+                                onclick="changeLanguage('km')"
+                                class="language-option w-full text-left px-4 py-3 text-sm hover:bg-secondary dark:hover:bg-slate-800">
+                                ខ្មែរ
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- DARK MODE -->
+                    <button
+                        id="themeBtn"
+                        aria-label="Toggle dark mode"
+                        class="w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:bg-secondary/60 dark:hover:bg-slate-800 transition">
+
+                        <i id="themeIcon" data-lucide="moon" class="w-4 h-4"></i>
+
+                    </button>
+
+
+                    <!-- MOBILE BUTTON -->
+                    <button
+                        id="mobileBtn"
+                        class="md:hidden w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center">
+
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOBILE MENU -->
+            <div id="mobileMenu" class="mobile-menu md:hidden">
+
+                <nav class="py-4 border-t border-slate-200 dark:border-slate-800 flex flex-col gap-1">
+
+                    <a href="index.html"
+                       class="px-4 py-3 rounded-xl bg-secondary text-primary font-semibold">
+                        Home
+                    </a>
+
+                    <a href="#featured"
+                       class="px-4 py-3 rounded-xl hover:bg-secondary dark:hover:bg-slate-800">
+                        Explore Stories
+                    </a>
+
+                    <a href="#popular"
+                       class="px-4 py-3 rounded-xl hover:bg-secondary dark:hover:bg-slate-800">
+                        Favorites
+                    </a>
+
+                    <a href="#parents"
+                       class="px-4 py-3 rounded-xl hover:bg-secondary dark:hover:bg-slate-800">
+                        Subscription
+                    </a>
+
+                    <button
+                        onclick="changeLanguage('km')"
+                        class="text-left px-4 py-3 rounded-xl hover:bg-secondary dark:hover:bg-slate-800">
+                        🌐 ខ្មែរ
+                    </button>
+
+                </nav>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================================
+         MAIN
+    ========================================================== -->
+
+    <main>
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 pt-5 sm:pt-8">
+
+            <div class="bg-secondary dark:bg-[#173c38] rounded-3xl overflow-hidden">
+
+                <div class="grid lg:grid-cols-2 items-center">
+
+                    <!-- HERO TEXT -->
+                    <div class="p-7 sm:p-10 lg:p-14">
+
+                        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/80 dark:bg-white/10 text-primary dark:text-secondary text-xs font-bold uppercase tracking-wide mb-5">
+
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+
+                            <span data-i18n="library">
+                                The Little Tales Library
+                            </span>
+
+                        </div>
+
+
+                        <h2
+                            data-i18n="heroTitle"
+                            class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-800 dark:text-white leading-[1.05]">
+                            Big adventures for little readers.
+                        </h2>
+
+
+                        <p
+                            data-i18n="heroDescription"
+                            class="mt-5 max-w-xl text-sm sm:text-base leading-7 text-slate-600 dark:text-slate-300">
+                            Find magical stories for curious minds.
+                            Read together, or listen along at bedtime.
+                        </p>
+
+
+                        <a
+                            href="#featured"
+                            class="inline-flex items-center gap-2 mt-7 px-5 py-3 rounded-xl bg-primary hover:bg-[#15534e] text-white font-semibold text-sm transition shadow-lg shadow-primary/20">
+
+                            <span data-i18n="exploreStories">
+                                Explore stories
+                            </span>
+
+                            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <!-- HERO IMAGE -->
+                    <div class="p-4 sm:p-6 lg:p-7">
+
+                        <div class="h-64 sm:h-80 lg:h-[360px] rounded-2xl overflow-hidden">
+
+                            <!-- CHANGE THIS IMAGE -->
+                            <img
+                                src="/assets/img/hero-fox.jpg"
+                                alt="Magical story book"
+                                class="w-full h-full object-cover">
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             CATEGORY
+        ====================================================== -->
+
+        <section class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 mt-8">
+
+            <div class="mb-4">
+
+                <p class="text-[10px] uppercase tracking-[0.18em] text-primary font-bold">
+                    Find your next tale
+                </p>
+
+                <h2 class="font-serif text-3xl font-bold text-slate-800 dark:text-white mt-1">
+                    Browse by category
+                </h2>
+
+            </div>
+
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+
+                <button class="category-btn flex items-center gap-2 px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary transition text-sm font-medium">
+
+                    <i data-lucide="moon" class="w-4 h-4 text-primary"></i>
+
+                    Bedtime
+
+                </button>
+
+
+                <button class="category-btn flex items-center gap-2 px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary transition text-sm font-medium">
+
+                    <i data-lucide="sparkles" class="w-4 h-4 text-primary"></i>
+
+                    Magic
+
+                </button>
+
+
+                <button class="category-btn flex items-center gap-2 px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-primary transition text-sm font-medium">
+
+                    <i data-lucide="mountain" class="w-4 h-4 text-primary"></i>
+
+                    Adventure
+
+                </button>
+
+
+                <button class="category-btn active flex items-center gap-2 px-4 py-3 rounded-xl bg-accent text-slate-800 border border-accent font-semibold text-sm">
+
+                    <i data-lucide="heart" class="w-4 h-4"></i>
+
+                    Kindness
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             FEATURED STORIES
+        ====================================================== -->
+
+        <section id="featured" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 mt-10">
+
+            <div class="mb-5">
+
+                <p class="text-[10px] uppercase tracking-[0.18em] text-primary font-bold">
+                    Editor's picks
+                </p>
+
+                <h2 class="font-serif text-3xl font-bold text-slate-800 dark:text-white">
+                    Featured stories
+                </h2>
+
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                    Three lovely places to begin.
+                </p>
+
+            </div>
+
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                <!-- STORY 1 -->
+                <article class="story-card dark-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-soft">
+
+                    <a href="story.html?story=fox-and-moon" class="block overflow-hidden">
+
+                        <div class="h-48 overflow-hidden">
+
+                            <img
+                                src="/assets/img/fox-moon.jpg"
+                                alt="The Fox and the Moon"
+                                class="story-image w-full h-full object-cover">
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="p-4">
+
+                        <div class="flex justify-between items-center text-[10px] font-bold uppercase tracking-wide">
+
+                            <span class="text-primary">
+                                Bedtime
+                            </span>
+
+                            <span class="text-slate-400">
+                                4 min read
+                            </span>
+
+                        </div>
+
+
+                        <a href="story.html?story=fox-and-moon">
+
+                            <h3 class="font-serif text-xl font-bold text-slate-800 dark:text-white mt-2 hover:text-primary transition">
+                                The Fox and the Moon
+                            </h3>
+
+                        </a>
+
+
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 leading-6">
+                            A curious fox follows a silver glow into the quiet woods.
+                        </p>
+
+
+                        <div class="flex gap-2 mt-3">
+
+                            <span class="px-2 py-1 rounded-full bg-accent/25 text-[10px] font-bold">
+                                Ages 5–7
+                            </span>
+
+                            <span class="px-2 py-1 rounded-full bg-secondary dark:bg-slate-800 text-primary dark:text-secondary text-[10px] font-bold">
+                                Curiosity
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex items-center justify-between mt-4">
+
+                            <a
+                                href="story.html?story=fox-and-moon"
+                                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:bg-secondary dark:hover:bg-slate-800 transition">
+
+                                Read story
+
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                            </a>
+
+
+                            <button
+                                onclick="toggleFavorite(this)"
+                                aria-label="Add to favorites"
+                                class="favorite-btn w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:text-red-500 hover:border-red-200 transition">
+
+                                <i data-lucide="heart" class="w-4 h-4"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- STORY 2 -->
+                <article class="story-card dark-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-soft">
+
+                    <a href="story.html?story=lantern-in-rain" class="block overflow-hidden">
+
+                        <div class="h-48 overflow-hidden">
+
+                            <img
+                                src="/assets/img/lantern-duck.jpg"
+                                alt="The Lantern in the Rain"
+                                class="story-image w-full h-full object-cover">
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="p-4">
+
+                        <div class="flex justify-between items-center text-[10px] font-bold uppercase tracking-wide">
+
+                            <span class="text-primary">
+                                Kindness
+                            </span>
+
+                            <span class="text-slate-400">
+                                3 min read
+                            </span>
+
+                        </div>
+
+
+                        <a href="story.html?story=lantern-in-rain">
+
+                            <h3 class="font-serif text-xl font-bold text-slate-800 dark:text-white mt-2 hover:text-primary transition">
+                                The Lantern in the Rain
+                            </h3>
+
+                        </a>
+
+
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 leading-6">
+                            A little lantern helps a lost duckling find its way home.
+                        </p>
+
+
+                        <div class="flex gap-2 mt-3">
+
+                            <span class="px-2 py-1 rounded-full bg-accent/25 text-[10px] font-bold">
+                                Ages 4–6
+                            </span>
+
+                            <span class="px-2 py-1 rounded-full bg-secondary dark:bg-slate-800 text-primary dark:text-secondary text-[10px] font-bold">
+                                Helping others
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex items-center justify-between mt-4">
+
+                            <a
+                                href="story.html?story=lantern-in-rain"
+                                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:bg-secondary dark:hover:bg-slate-800 transition">
+
+                                Read story
+
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                            </a>
+
+
+                            <button
+                                onclick="toggleFavorite(this)"
+                                class="favorite-btn w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:text-red-500 transition">
+
+                                <i data-lucide="heart" class="w-4 h-4"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- STORY 3 -->
+                <article class="story-card dark-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-soft">
+
+                    <a href="story.html?story=mina-cloud-garden" class="block overflow-hidden">
+
+                        <div class="h-48 overflow-hidden">
+
+                            <img
+                                src="/assets/img/mina-garden.jpg"
+                                alt="Mina and the Cloud Garden"
+                                class="story-image w-full h-full object-cover">
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="p-4">
+
+                        <div class="flex justify-between items-center text-[10px] font-bold uppercase tracking-wide">
+
+                            <span class="text-primary">
+                                Magic
+                            </span>
+
+                            <span class="text-slate-400">
+                                5 min read
+                            </span>
+
+                        </div>
+
+
+                        <a href="story.html?story=mina-cloud-garden">
+
+                            <h3 class="font-serif text-xl font-bold text-slate-800 dark:text-white mt-2 hover:text-primary transition">
+                                Mina and the Cloud Garden
+                            </h3>
+
+                        </a>
+
+
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 leading-6">
+                            Mina plants a tiny seed and finds a garden above the clouds.
+                        </p>
+
+
+                        <div class="flex gap-2 mt-3">
+
+                            <span class="px-2 py-1 rounded-full bg-accent/25 text-[10px] font-bold">
+                                Ages 6–8
+                            </span>
+
+                            <span class="px-2 py-1 rounded-full bg-secondary dark:bg-slate-800 text-primary dark:text-secondary text-[10px] font-bold">
+                                Patience
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex items-center justify-between mt-4">
+
+                            <a
+                                href="story.html?story=mina-cloud-garden"
+                                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:bg-secondary dark:hover:bg-slate-800 transition">
+
+                                Read story
+
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                            </a>
+
+
+                            <button
+                                onclick="toggleFavorite(this)"
+                                class="favorite-btn w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center hover:text-red-500 transition">
+
+                                <i data-lucide="heart" class="w-4 h-4"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             POPULAR STORIES
+        ====================================================== -->
+
+        <section id="popular" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 mt-12">
+
+            <div class="mb-5">
+
+                <p class="text-[10px] uppercase tracking-[0.18em] text-primary font-bold">
+                    Reader favorites
+                </p>
+
+                <h2 class="font-serif text-3xl font-bold text-slate-800 dark:text-white">
+                    Popular stories
+                </h2>
+
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                    The ones little readers come back to again and again.
+                </p>
+
+            </div>
+
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+                <!-- POPULAR 1 -->
+                <article class="story-card dark-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-soft">
+
+                    <a href="story.html?story=rabbit-river" class="block overflow-hidden">
+
+                        <div class="h-48 overflow-hidden">
+
+                            <img
+                                src="/assets/img/rabbit-river.jpg"
+                                alt="The Rabbit and the River"
+                                class="story-image w-full h-full object-cover">
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="p-4">
+
+                        <div class="flex justify-between text-[10px] font-bold uppercase">
+
+                            <span class="text-primary">
+                                Adventure
+                            </span>
+
+                            <span class="text-slate-400">
+                                4 min read
+                            </span>
+
+                        </div>
+
+
+                        <h3 class="font-serif text-xl font-bold mt-2 text-slate-800 dark:text-white">
+                            The Rabbit and the River
+                        </h3>
+
+
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 leading-6">
+                            A brave little rabbit looks for a way across a rushing river.
+                        </p>
+
+
+                        <div class="flex gap-2 mt-3">
+
+                            <span class="px-2 py-1 rounded-full bg-accent/25 text-[10px] font-bold">
+                                Ages 5–7
+                            </span>
+
+                            <span class="px-2 py-1 rounded-full bg-secondary dark:bg-slate-800 text-primary dark:text-secondary text-[10px] font-bold">
+                                Courage
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex justify-between mt-4">
+
+                            <a
+                                href="story.html?story=rabbit-river"
+                                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold">
+
+                                Read story
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                            </a>
+
+                            <button
+                                onclick="toggleFavorite(this)"
+                                class="favorite-btn w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center">
+
+                                <i data-lucide="heart" class="w-4 h-4"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- POPULAR 2 -->
+                <article class="story-card dark-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-soft">
+
+                    <a href="story.html?story=bear-sleep" class="block overflow-hidden">
+
+                        <div class="h-48 overflow-hidden">
+
+                            <img
+                                src="/assets/img/bear-sleep.jpg"
+                                alt="The Bear Who Couldn't Sleep"
+                                class="story-image w-full h-full object-cover">
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="p-4">
+
+                        <div class="flex justify-between text-[10px] font-bold uppercase">
+
+                            <span class="text-primary">
+                                Bedtime
+                            </span>
+
+                            <span class="text-slate-400">
+                                3 min read
+                            </span>
+
+                        </div>
+
+
+                        <h3 class="font-serif text-xl font-bold mt-2 text-slate-800 dark:text-white">
+                            The Bear Who Couldn't Sleep
+                        </h3>
+
+
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 leading-6">
+                            A tired bear learns to listen to the soft sounds of the forest.
+                        </p>
+
+
+                        <div class="flex gap-2 mt-3">
+
+                            <span class="px-2 py-1 rounded-full bg-accent/25 text-[10px] font-bold">
+                                Ages 4–6
+                            </span>
+
+                            <span class="px-2 py-1 rounded-full bg-secondary dark:bg-slate-800 text-primary dark:text-secondary text-[10px] font-bold">
+                                Finding calm
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex justify-between mt-4">
+
+                            <a
+                                href="story.html?story=bear-sleep"
+                                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold">
+
+                                Read story
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                            </a>
+
+                            <button
+                                onclick="toggleFavorite(this)"
+                                class="favorite-btn w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center">
+
+                                <i data-lucide="heart" class="w-4 h-4"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- POPULAR 3 -->
+                <article class="story-card dark-card bg-white rounded-2xl overflow-hidden border border-slate-200 shadow-soft">
+
+                    <a href="story.html?story=dragon-pocket" class="block overflow-hidden">
+
+                        <div class="h-48 overflow-hidden">
+
+                            <img
+                                src="/assets/img/dragon-pocket.jpg"
+                                alt="The Dragon's Pocket"
+                                class="story-image w-full h-full object-cover">
+
+                        </div>
+
+                    </a>
+
+
+                    <div class="p-4">
+
+                        <div class="flex justify-between text-[10px] font-bold uppercase">
+
+                            <span class="text-primary">
+                                Magic
+                            </span>
+
+                            <span class="text-slate-400">
+                                5 min read
+                            </span>
+
+                        </div>
+
+
+                        <h3 class="font-serif text-xl font-bold mt-2 text-slate-800 dark:text-white">
+                            The Dragon's Pocket
+                        </h3>
+
+
+                        <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 leading-6">
+                            A shy dragon discovers that sharing can be its own kind of magic.
+                        </p>
+
+
+                        <div class="flex gap-2 mt-3">
+
+                            <span class="px-2 py-1 rounded-full bg-accent/25 text-[10px] font-bold">
+                                Ages 6–8
+                            </span>
+
+                            <span class="px-2 py-1 rounded-full bg-secondary dark:bg-slate-800 text-primary dark:text-secondary text-[10px] font-bold">
+                                Sharing
+                            </span>
+
+                        </div>
+
+
+                        <div class="flex justify-between mt-4">
+
+                            <a
+                                href="story.html?story=dragon-pocket"
+                                class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold">
+
+                                Read story
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                            </a>
+
+                            <button
+                                onclick="toggleFavorite(this)"
+                                class="favorite-btn w-10 h-10 rounded-xl border border-slate-200 dark:border-slate-700 flex items-center justify-center">
+
+                                <i data-lucide="heart" class="w-4 h-4"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             PARENTS CTA
+        ====================================================== -->
+
+        <section id="parents" class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 mt-10 mb-12">
+
+            <div class="bg-accent rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+
+                <div>
+
+                    <h2 class="font-serif text-2xl font-bold text-slate-800">
+                        A little help for grown-ups
+                    </h2>
+
+                    <p class="text-sm text-slate-700 mt-1">
+                        Age ranges and lesson makes it easier to pick a story to read together.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="#"
+                    class="shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-primary font-bold text-sm hover:bg-slate-50 transition">
+
+                    For parents
+
+                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================================
+         FOOTER
+    ========================================================== -->
+
+    <footer class="border-t border-slate-200 dark:border-slate-800 bg-secondary/70 dark:bg-slate-900">
+
+        <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8 py-8">
+
+            <div class="flex flex-col md:flex-row items-center justify-between gap-5">
+
+                <div class="flex items-center gap-3">
+
+                    <div class="w-8 h-8 rounded-lg bg-primary text-white flex items-center justify-center">
+
+                        <i data-lucide="book-open" class="w-4 h-4"></i>
+
+                    </div>
+
+                    <div>
+
+                        <p class="font-serif font-bold text-primary dark:text-secondary">
+                            Little Tales
+                        </p>
+
+                        <p class="text-xs text-slate-500 dark:text-slate-400">
+                            A little wonder before lights out.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flex gap-5 text-sm font-medium">
+
+                    <a href="index.html" class="hover:text-primary">
+                        Home
+                    </a>
+
+                    <a href="#featured" class="hover:text-primary">
+                        Stories
+                    </a>
+
+                    <a href="#popular" class="hover:text-primary">
+                        Favorites
+                    </a>
+
+                </div>
+
+
+                <div class="text-sm text-slate-500 dark:text-slate-400">
+                    English &nbsp; ខ្មែរ &nbsp; 中文
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script>
+
+        /* =====================================================
+           LUCIDE ICONS
+        ====================================================== */
+
+        lucide.createIcons();
+
+
+
+        /* =====================================================
+           MOBILE MENU
+        ====================================================== */
+
+        const mobileBtn = document.getElementById("mobileBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        mobileBtn.addEventListener("click", () => {
+
+            mobileMenu.classList.toggle("active");
+
+        });
+
+
+
+        /* =====================================================
+           LANGUAGE MENU
+        ====================================================== */
+
+        const languageBtn = document.getElementById("languageBtn");
+        const languageMenu = document.getElementById("languageMenu");
+
+        if (languageBtn) {
+
+            languageBtn.addEventListener("click", () => {
+
+                languageMenu.classList.toggle("hidden");
+
+            });
+
+        }
+
+
+        /* Close language menu */
+
+        document.addEventListener("click", (event) => {
+
+            if (
+                languageBtn &&
+                !languageBtn.contains(event.target) &&
+                !languageMenu.contains(event.target)
+            ) {
+
+                languageMenu.classList.add("hidden");
+
+            }
+
+        });
+
+
+
+        /* =====================================================
+           LANGUAGE DATA
+        ====================================================== */
+
+        const translations = {
+
+            en: {
+
+                library: "The Little Tales Library",
+
+                heroTitle: "Big adventures for little readers.",
+
+                heroDescription:
+                    "Find magical stories for curious minds. Read together, or listen along at bedtime.",
+
+                exploreStories: "Explore stories"
+
+            },
+
+            km: {
+
+                library: "បណ្ណាល័យ Little Tales",
+
+                heroTitle: "ដំណើរផ្សងព្រេងដ៏ធំ សម្រាប់អ្នកអានតូចៗ",
+
+                heroDescription:
+                    "ស្វែងរករឿងនិទានដ៏អស្ចារ្យសម្រាប់កុមារដែលចូលចិត្តស្វែងយល់។ អានជាមួយគ្នា ឬស្តាប់មុនពេលចូលគេង។",
+
+                exploreStories: "ស្វែងរករឿង"
+
+            }
+
+        };
+
+
+        function changeLanguage(language) {
+
+            const elements = document.querySelectorAll("[data-i18n]");
+
+            elements.forEach(element => {
+
+                const key = element.getAttribute("data-i18n");
+
+                if (translations[language][key]) {
+
+                    element.textContent = translations[language][key];
+
+                }
+
+            });
+
+
+            document.getElementById("languageText").textContent =
+                language === "en" ? "English" : "ខ្មែរ";
+
+
+            languageMenu.classList.add("hidden");
+
+            localStorage.setItem("littleTalesLanguage", language);
+
+        }
+
+
+        /* Load saved language */
+
+        const savedLanguage =
+            localStorage.getItem("littleTalesLanguage") || "en";
+
+        changeLanguage(savedLanguage);
+
+
+
+        /* =====================================================
+           DARK MODE
+        ====================================================== */
+
+        const themeBtn = document.getElementById("themeBtn");
+        const themeIcon = document.getElementById("themeIcon");
+
+
+        function updateThemeIcon() {
+
+            const isDark =
+                document.documentElement.classList.contains("dark");
+
+            themeIcon.setAttribute(
+                "data-lucide",
+                isDark ? "sun" : "moon"
+            );
+
+            lucide.createIcons();
+
+        }
+
+
+        themeBtn.addEventListener("click", () => {
+
+            document.documentElement.classList.toggle("dark");
+
+            const isDark =
+                document.documentElement.classList.contains("dark");
+
+            localStorage.setItem(
+                "littleTalesTheme",
+                isDark ? "dark" : "light"
+            );
+
+            updateThemeIcon();
+
+        });
+
+
+        /* Load saved theme */
+
+        const savedTheme =
+            localStorage.getItem("littleTalesTheme");
+
+        if (savedTheme === "dark") {
+
+            document.documentElement.classList.add("dark");
+
+        }
+
+        updateThemeIcon();
+
+
+
+        /* =====================================================
+           FAVORITE BUTTON
+        ====================================================== */
+
+        function toggleFavorite(button) {
+
+            button.classList.toggle("text-red-500");
+            button.classList.toggle("border-red-300");
+
+            const icon = button.querySelector("svg");
+
+            if (button.classList.contains("text-red-500")) {
+
+                icon.setAttribute("fill", "currentColor");
+
+            } else {
+
+                icon.setAttribute("fill", "none");
+
+            }
+
+        }
+
+
+
+        /* =====================================================
+           CATEGORY BUTTON
+        ====================================================== */
+
+        const categoryButtons =
+            document.querySelectorAll(".category-btn");
+
+        categoryButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                categoryButtons.forEach(btn => {
+
+                    btn.classList.remove(
+                        "bg-accent",
+                        "border-accent",
+                        "font-semibold"
+                    );
+
+                    btn.classList.add(
+                        "bg-white",
+                        "dark:bg-slate-900"
+                    );
+
+                });
+
+
+                button.classList.remove(
+                    "bg-white",
+                    "dark:bg-slate-900"
+                );
+
+                button.classList.add(
+                    "bg-accent",
+                    "border-accent",
+                    "font-semibold"
+                );
+
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>
