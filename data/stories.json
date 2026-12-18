@@ -106,7 +106,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/moon-rabbit.svg"
+  "img": "assets/images/stories/rabbit.jpg",
+  "ipos": "center 38%"
  },
  {
   "id": "tiny-turtle",
@@ -215,7 +216,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/tiny-turtle.svg"
+  "img": "assets/images/stories/turtle.jpg",
+  "ipos": "center 35%"
  },
  {
   "id": "magic-seed",
@@ -324,7 +326,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/magic-seed.svg"
+  "img": "assets/images/stories/seed.jpg",
+  "ipos": "center 45%"
  },
  {
   "id": "treasure-map",
@@ -433,7 +436,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/treasure-map.svg"
+  "img": "assets/images/stories/treasure-map.jpg",
+  "ipos": "center 40%"
  },
  {
   "id": "count-stars",
@@ -542,7 +546,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/count-stars.svg"
+  "img": "assets/images/stories/owl.jpg",
+  "ipos": "center 45%"
  },
  {
   "id": "dragon-tea",
@@ -651,7 +656,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/dragon-tea.svg"
+  "img": "assets/images/stories/dragon.jpg",
+  "ipos": "center 35%"
  },
  {
   "id": "cloud-castle",
@@ -760,7 +766,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/cloud-castle.svg"
+  "img": "assets/images/stories/cloud-castle.jpg",
+  "ipos": "center 25%"
  },
  {
   "id": "wishing-well",
@@ -869,7 +876,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/wishing-well.svg"
+  "img": "assets/images/stories/wishing-well.jpg",
+  "ipos": "center 62%"
  },
  {
   "id": "frog-lily",
@@ -978,7 +986,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/frog-lily.svg"
+  "img": "assets/images/stories/frog.jpg",
+  "ipos": "center 55%"
  },
  {
   "id": "sleepy-bear",
@@ -1087,7 +1096,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/sleepy-bear.svg"
+  "img": "assets/images/stories/sleepy-bear.jpg",
+  "ipos": "center 55%"
  },
  {
   "id": "elephant-rain",
@@ -1196,7 +1206,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/elephant-rain.svg"
+  "img": "assets/images/stories/elephant.jpg",
+  "ipos": "center 22%"
  },
  {
   "id": "jungle-bridge",
@@ -1305,7 +1316,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/jungle-bridge.svg"
+  "img": "assets/images/stories/bridge.jpg",
+  "ipos": "center 55%"
  },
  {
   "id": "boat-to-island",
@@ -1414,7 +1426,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/boat-to-island.svg"
+  "img": "assets/images/stories/boat-to-island.jpg",
+  "ipos": "center 50%"
  },
  {
   "id": "mountain-lantern",
@@ -1523,7 +1536,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/mountain-lantern.svg"
+  "img": "assets/images/stories/mountain-lantern.jpg",
+  "ipos": "center 38%"
  },
  {
   "id": "shapes-fox",
@@ -1632,7 +1646,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/shapes-fox.svg"
+  "img": "assets/images/stories/shapes-fox.jpg",
+  "ipos": "center 50%"
  },
  {
   "id": "rainbow-colors",
@@ -1741,7 +1756,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/rainbow-colors.svg"
+  "img": "assets/images/stories/rainbow-colors.jpg",
+  "ipos": "center 40%"
  },
  {
   "id": "bee-numbers",
@@ -1850,7 +1866,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/bee-numbers.svg"
+  "img": "assets/images/stories/bee-numbers.jpg",
+  "ipos": "center 38%"
  },
  {
   "id": "sleepy-star",
@@ -1959,7 +1976,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/sleepy-star.svg"
+  "img": "assets/images/stories/bear.jpg",
+  "ipos": "center 40%"
  },
  {
   "id": "lullaby-whale",
@@ -2068,7 +2086,8 @@
     ]
    }
   },
-  "img": "assets/images/stories/lullaby-whale.svg"
+  "img": "assets/images/stories/lullaby-whale.jpg",
+  "ipos": "center 42%"
  },
  {
   "id": "night-firefly",
@@ -2177,6 +2196,7 @@
     ]
    }
   },
-  "img": "assets/images/stories/night-firefly.svg"
+  "img": "assets/images/stories/night-firefly.jpg",
+  "ipos": "center 42%"
  }
 ]

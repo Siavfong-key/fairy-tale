@@ -10,15 +10,16 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600;700&family=Kantumruy+Pro:wght@400;600;700&family=Noto+Sans+SC:wght@400;700&display=swap"
         rel="stylesheet">
+    <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="tailwind.css">
 </head>
 
 <body>
     <header class="sticky z-40 nav-bar" style="top:env(safe-area-inset-top,0px)">
         <div class="max-w-5xl mx-auto px-4 py-3 flex items-center gap-3">
-            <a href="#home" class="flex items-center gap-2 mr-auto"><span class="text-2xl">📖</span><span><b
-                        class="serif text-xl block leading-5">Little Tales</b><small class="mut hidden sm:block"
-                        id="tag"></small></span></a>
+            <a href="#home" class="logo flex items-center gap-3 mr-auto" aria-label="Little Tales"><span id="logoMark"
+                    class="logo-mark"></span><span><b class="display text-xl block leading-5">Little Tales</b><small
+                        class="mut hidden sm:block" id="tag"></small></span></a>
             <nav id="nav" class="hidden md:flex gap-6 items-center font-semibold"></nav>
             <select id="lang" aria-label="Language" class="px-2 py-1">
                 <option value="en">🌐 English</option>

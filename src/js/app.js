@@ -31,8 +31,9 @@ const t = k => (T[lang] && T[lang][k]) || T.en[k];
 const pick = o => o[lang] || o.en;
 const NAV = [['home', 'home'], ['stories', 'explore'], ['favorites', 'favs'], ['subscription', 'subs']];
 function setUI() {
+    $('#logoMark').innerHTML = LOGO;
     document.documentElement.lang = lang; $('#lang').value = lang; $('#tag').textContent = t('tag'); $('#ft').innerHTML = footerHTML(); $('#restT').textContent = t('rest'); $('#restB').textContent = t('ok');
-    const c2 = location.hash.slice(1) || 'home'; const h = NAV.map(n => { const on = c2 === n[0] || (n[0] === 'stories' && c2.startsWith('read-')); return `<a href="#${n[0]}" class="${n[0] === 'subscription' ? 'sub-btn' : 'nav-a'}${on ? ' on' : ''}">${t(n[1])}</a>` }).join(''); $('#nav').innerHTML = h; $('#mnav').innerHTML = h
+    const c2 = location.hash.slice(1) || 'home'; const h = NAV.map(n => { const on = c2 === n[0] || (n[0] === 'stories' && c2.startsWith('read-')); return `<a href="#${n[0]}" class="nav-a${on ? ' on' : ''}">${t(n[1])}</a>` }).join(''); $('#nav').innerHTML = h; $('#mnav').innerHTML = h
 }
 function render() {
     const h = location.hash.slice(1) || 'home';

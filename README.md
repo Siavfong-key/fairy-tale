@@ -38,3 +38,11 @@ Tailwind settings are in `tailwind.config.js`.
 Social links (footer): edit the `SOCIAL` addresses at the bottom of `src/js/ui.js` to your own Facebook, Instagram and YouTube pages.
 
 Story pictures: assets/images/stories/<story-id>.svg. Each story in data/stories.json has an "img" path - replace a file (or point "img" to your own .jpg/.png) to change a picture.
+
+### Changing a story picture
+Pictures live in `assets/images/stories/`. Each story in `data/stories.json` has an `"img"` path.
+To swap a picture: replace the file with one of the same name, or change `"img"`. Refresh the page; no build needed.
+Pictures are shown in full (not cropped) on a blurred copy of themselves; the sizes are `.story-art` (cards) and `.hero-art` (story page) in `src/css/input.css`.
+
+## Logo
+`assets/logo/`: `logo-mark.svg` (the icon), `logo.svg` (icon + name), `favicon.svg`, and two other ideas (`logo-concept-b.svg` star, `logo-concept-c.svg` rabbit). The site draws the logo from the `LOGO` constant at the bottom of `src/js/ui.js`; paste another concept's SVG there to switch it in the navbar and footer. `logo.svg` uses the Playfair Display font for the name.
